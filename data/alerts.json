@@ -1640,5 +1640,6 @@
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-11-29T12:42:56.749Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-11-29T12:42:56.749Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-11-29T13:06:00.343Z"},
-{"road":"Genichesk-Novogrigorovka","status":"busy","from":"neutral","at":"2026-11-29T13:09:52.478Z"}
+{"road":"Genichesk-Novogrigorovka","status":"busy","from":"neutral","at":"2026-11-29T13:09:52.478Z"},
+{"road":"Genichesk-Novogrigorovka","status":"neutral","from":"busy","at":"2026-11-29T13:24:52.909Z"}
 ]}

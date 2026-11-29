@@ -648,7 +648,9 @@
 {"id":"LYOq9syiI7SObQOioSiXDQdAEj2UNqTl","intent":"threat","at":"2026-11-29T09:23:37.572114Z","roads":["Berdyansk-Mariupl"]},
 {"id":"6twSTmhs8LF7ArbvBCMJJ30pRuxcN-UC","intent":"clear","at":"2026-11-29T09:26:30.619356Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"QfLPFs0Dkr27gfEN2fl0C00CZY0OUui7","intent":"clear","at":"2026-11-29T09:27:34.927127Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"w18Bl1HnmCG_YlRWv8YCXWQ4NjwIQv0l","intent":"clear","at":"2026-11-29T09:27:38.626193Z","roads":["Artemovsk-Debalcevo"]}
+{"id":"w18Bl1HnmCG_YlRWv8YCXWQ4NjwIQv0l","intent":"clear","at":"2026-11-29T09:27:38.626193Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"7fw-GblgLv9pdGiiPeTCvp41bUr_i7c9","intent":"threat","at":"2026-11-29T09:31:13.197769Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"3L9vv2ZxKPHLXTDdeiF7AZ5h1OJIno5w","intent":"threat","at":"2026-11-29T09:31:33.075966Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -1596,5 +1598,8 @@
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-11-29T09:26:31.419Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-11-29T09:26:31.419Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-11-29T09:27:35.325Z"},
-{"road":"Artemovsk-Debalcevo","status":"clear","from":"busy","at":"2026-11-29T09:27:39.292Z"}
+{"road":"Artemovsk-Debalcevo","status":"clear","from":"busy","at":"2026-11-29T09:27:39.292Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"clear","at":"2026-11-29T09:31:13.439Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"clear","at":"2026-11-29T09:31:13.439Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"clear","at":"2026-11-29T09:31:33.629Z"}
 ]}

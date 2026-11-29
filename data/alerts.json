@@ -1571,5 +1571,6 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-11-29T05:10:10.572Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-11-29T05:25:49.054Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-11-29T06:45:00.070Z"},
-{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-11-29T06:45:28.950Z"}
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-11-29T06:45:28.950Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-11-29T07:00:00.277Z"}
 ]}

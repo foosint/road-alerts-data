@@ -641,7 +641,10 @@
 {"id":"aYmgqleOo7EsCSD_DBYfZCki0L5z_j6S","intent":"clear","at":"2026-11-29T06:45:28.859758Z","roads":["Harcisk-Shahtersk"]},
 {"id":"KvIFZe0uLzcaJ9mggKPn_WVVE0h9MuDJ","intent":"threat","at":"2026-11-29T07:01:41.016661Z","roads":["Melitopl-Inzovka"]},
 {"id":"Z4gQElBUWxHjvIxpfROMuJ1cR4FTMRrv","intent":"threat","at":"2026-11-29T07:14:41.655825Z","roads":["Melitopl-Inzovka"]},
-{"id":"w0s6FdEyBRvCqoQDjZ3WcfKUpEgdbgjg","intent":"threat","at":"2026-11-29T07:24:16.961165Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"w0s6FdEyBRvCqoQDjZ3WcfKUpEgdbgjg","intent":"threat","at":"2026-11-29T07:24:16.961165Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"wYvCWF2m65M-JjeMkrYEmBL7kl8boZGT","intent":"threat","at":"2026-11-29T08:33:23.945944Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"pCzH6qpV7eqOfINCbtpM0LZa3Nx25pT-","intent":"threat","at":"2026-11-29T08:33:29.144927Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"7rqIWrJHLLqqRZ3_W5G6gefizkS_x3Yx","intent":"threat","at":"2026-11-29T08:33:44.974088Z","roads":["Artemovsk-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -1580,5 +1583,9 @@
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-11-29T07:01:41.331Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-11-29T07:24:17.946Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-11-29T07:29:42.054Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-11-29T07:39:17.270Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-11-29T07:39:17.270Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-29T08:33:24.828Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-29T08:33:24.828Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-11-29T08:33:29.835Z"},
+{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-11-29T08:33:45.910Z"}
 ]}

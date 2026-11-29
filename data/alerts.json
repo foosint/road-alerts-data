@@ -1608,5 +1608,6 @@
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-11-29T09:44:46.005Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-11-29T09:46:00.958Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-11-29T09:54:55.092Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-11-29T09:55:35.098Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-11-29T09:55:35.098Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-11-29T10:09:54.449Z"}
 ]}

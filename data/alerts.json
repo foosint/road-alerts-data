@@ -1768,5 +1768,6 @@
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-30T08:43:59.791Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-30T08:43:59.791Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-11-30T08:44:06.784Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-11-30T08:57:55.056Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-11-30T08:57:55.056Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-11-30T09:12:54.597Z"}
 ]}

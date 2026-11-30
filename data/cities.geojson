@@ -4,21 +4,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "Alyshta",
-    "name": "Алушта",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.409539,
-     44.677112
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "Armyansk",
     "name": "Армянск",
     "overridden": false
@@ -43,21 +28,6 @@
     "coordinates": [
      38.07141,
      48.604138
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Belogorsk",
-    "name": "Белогорск",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.594959,
-     45.058439
     ]
    }
   },
@@ -169,36 +139,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "Evpatoria",
-    "name": "Евпатория",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     33.369129,
-     45.199693
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Feodosia",
-    "name": "Феодосия",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     35.375363,
-     45.033669
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "Genichesk",
     "name": "Геническ",
     "overridden": true
@@ -268,21 +208,6 @@
     "coordinates": [
      33.274572,
      46.281186
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Kerch",
-    "name": "Керчь",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     36.467061,
-     45.356341
     ]
    }
   },
@@ -484,21 +409,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "Sevastopol",
-    "name": "Севастополь",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     33.522084,
-     44.605443
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "Shahtersk",
     "name": "Шахтёрск",
     "overridden": true
@@ -508,36 +418,6 @@
     "coordinates": [
      38.481512,
      48.034252
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Simferopol",
-    "name": "Симферополь",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.102486,
-     44.952146
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Sydak",
-    "name": "Судак",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.971099,
-     44.848837
     ]
    }
   },
@@ -628,21 +508,6 @@
     "coordinates": [
      37.518498,
      47.587713
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "Yalta",
-    "name": "Ялта",
-    "overridden": false
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.168936,
-     44.498787
     ]
    }
   }

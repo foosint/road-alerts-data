@@ -1853,5 +1853,11 @@
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-11-30T23:09:30.929Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-11-30T23:09:32.987Z"},
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-11-30T23:09:36.969Z"},
-{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-11-30T23:09:41.960Z"}
+{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-11-30T23:09:41.960Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-11-30T23:46:00.063Z"}
 ]}

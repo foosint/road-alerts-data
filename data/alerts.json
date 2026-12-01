@@ -1917,5 +1917,8 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-01T08:35:48.059Z"},
 {"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-01T08:47:22.322Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-01T08:49:49.418Z"},
-{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-01T09:04:48.884Z"}
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-01T09:04:48.884Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-01T09:26:00.303Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-01T09:26:00.303Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-01T09:26:00.303Z"}
 ]}

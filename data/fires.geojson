@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [{"type": "Feature", "properties": {"id": "495cc642b67a", "t": "2026-11-30T10:57:00Z", "sat": "NOAA-21 (VIIRS)", "conf": "nominal", "frp": 4.81, "day": true, "road": "Mariupl-Volnovaha", "km": 1.81}, "geometry": {"type": "Point", "coordinates": [37.51601, 47.18863]}}], "updatedAt": "2026-11-30T13:45:09Z"}
+{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [], "updatedAt": "2026-12-01T11:00:02Z"}

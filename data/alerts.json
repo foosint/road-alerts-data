@@ -1928,5 +1928,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-01T09:56:02.139Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-01T09:59:45.218Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-01T10:14:45.661Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"neutral","at":"2026-12-01T11:54:47.284Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"neutral","at":"2026-12-01T11:54:47.284Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-01T11:55:13.285Z"}
 ]}

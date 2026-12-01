@@ -1953,5 +1953,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-01T12:54:04.906Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-01T13:03:59.091Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-01T13:05:54.104Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-01T13:06:44.208Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-01T13:06:44.208Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-01T13:18:59.466Z"}
 ]}

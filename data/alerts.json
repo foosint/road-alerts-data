@@ -1912,5 +1912,6 @@
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-01T07:41:58.730Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-01T07:56:58.067Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-01T08:20:48.670Z"},
-{"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-01T08:32:22.054Z"}
+{"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-01T08:32:22.054Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-01T08:35:48.059Z"}
 ]}

@@ -1991,5 +1991,7 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-01T19:47:37.922Z"},
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-01T19:50:10.996Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-01T20:29:35.044Z"},
-{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-01T20:37:25.258Z"}
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-01T20:37:25.258Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-01T21:16:04.196Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-01T21:16:04.196Z"}
 ]}

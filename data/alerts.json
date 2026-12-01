@@ -1882,5 +1882,11 @@
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-01T02:02:38.911Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-01T02:02:40.712Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-01T02:02:44.713Z"},
-{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-01T02:02:53.719Z"}
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-01T02:02:53.719Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"},
+{"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"},
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-01T02:26:00.292Z"}
 ]}

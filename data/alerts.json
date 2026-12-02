@@ -2043,5 +2043,11 @@
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-02T03:38:04.939Z"},
 {"road":"Artemovsk-Debalcevo","status":"clear","from":"busy","at":"2026-12-02T03:38:31.814Z"},
 {"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-02T03:39:04.060Z"},
-{"road":"Debalcevo-Mius","status":"clear","from":"neutral","at":"2026-12-02T03:39:35.876Z"}
+{"road":"Debalcevo-Mius","status":"clear","from":"neutral","at":"2026-12-02T03:39:35.876Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-02T03:52:33.152Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-02T03:52:33.152Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-02T03:53:04.165Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-12-02T03:53:31.177Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-02T03:54:04.196Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-02T03:54:36.203Z"}
 ]}

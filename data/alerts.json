@@ -2123,5 +2123,7 @@
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-02T08:50:29.944Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-02T08:59:53.117Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-02T09:16:41.550Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-02T09:17:07.612Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-02T09:17:07.612Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-02T09:31:40.908Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-02T09:32:07.114Z"}
 ]}

@@ -2205,5 +2205,7 @@
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-02T19:19:59.643Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-02T19:20:04.640Z"},
 {"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-02T19:46:00.226Z"},
-{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T21:46:00.170Z"}
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T21:46:00.170Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-02T22:06:00.734Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"busy","at":"2026-12-02T22:06:00.734Z"}
 ]}

@@ -2219,5 +2219,7 @@
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-02T23:06:00.198Z"},
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"busy","at":"2026-12-02T23:06:00.198Z"},
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"busy","at":"2026-12-02T23:06:00.198Z"},
-{"road":"Torez-Mius","status":"neutral","from":"busy","at":"2026-12-02T23:06:00.198Z"}
+{"road":"Torez-Mius","status":"neutral","from":"busy","at":"2026-12-02T23:06:00.198Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T23:10:34.312Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-02T23:10:42.300Z"}
 ]}

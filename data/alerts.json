@@ -2187,5 +2187,6 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T17:04:56.200Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-02T17:45:48.225Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-02T18:22:18.115Z"},
-{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-02T18:23:07.159Z"}
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-02T18:23:07.159Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-02T18:51:33.949Z"}
 ]}

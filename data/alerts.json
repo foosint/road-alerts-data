@@ -2170,5 +2170,6 @@
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-02T12:59:10.021Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-02T12:59:10.021Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T13:16:47.423Z"},
-{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-02T14:31:32.199Z"}
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-02T14:31:32.199Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-02T14:46:32.627Z"}
 ]}

@@ -2116,5 +2116,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-02T08:27:07.261Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-02T08:31:53.516Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-02T08:35:29.699Z"},
-{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-02T08:44:53.822Z"}
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-02T08:44:53.822Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-02T08:46:53.827Z"}
 ]}

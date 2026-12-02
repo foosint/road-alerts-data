@@ -2074,5 +2074,6 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-02T05:33:06.378Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-02T05:33:12.325Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-02T05:35:30.479Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-02T06:00:16.124Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-02T06:00:16.124Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-02T06:15:16.561Z"}
 ]}

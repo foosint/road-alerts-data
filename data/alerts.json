@@ -838,7 +838,8 @@
 {"id":"hwZOzW5KxVmnQ6e6lVKNnTkUzivNc85a","intent":"clear","at":"2026-12-02T06:33:22.090740Z","roads":["Doneck-Harcisk"]},
 {"id":"OsEuPUEyvTtsYGop2hAtMddyHT_zQQFg","intent":"clear","at":"2026-12-02T06:33:51.201003Z","roads":["Torez-Mius"]},
 {"id":"WlHU3BHo78GW0MEmG4ty8YuQo3-Oo6YY","intent":"clear","at":"2026-12-02T06:34:19.185955Z","roads":["Harcisk-Shahtersk"]},
-{"id":"t3QGjgyHakJMfiXNQdJRlvFij1_W8n-B","intent":"clear","at":"2026-12-02T06:34:53.538782Z","roads":["Shahtersk-Torez"]}
+{"id":"t3QGjgyHakJMfiXNQdJRlvFij1_W8n-B","intent":"clear","at":"2026-12-02T06:34:53.538782Z","roads":["Shahtersk-Torez"]},
+{"id":"AeiZ3gJ22zUL1jtl9OTH7ow_AWUIyRYc","intent":"threat","at":"2026-12-02T06:46:19.340620Z","roads":["Enakievo-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2089,5 +2090,12 @@
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-02T06:33:22.150Z"},
 {"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-02T06:33:52.150Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-02T06:34:20.309Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-02T06:34:54.344Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-02T06:34:54.344Z"},
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-02T06:46:00.452Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"clear","at":"2026-12-02T06:46:19.478Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-02T06:47:37.506Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-02T06:47:56.518Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-02T06:48:22.532Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-02T06:49:19.553Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-02T06:49:53.574Z"}
 ]}

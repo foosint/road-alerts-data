@@ -2180,5 +2180,6 @@
 {"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-02T15:55:46.395Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-02T16:07:05.723Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-02T16:08:40.758Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-02T16:58:41.045Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-02T16:58:41.045Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-02T17:04:56.200Z"}
 ]}

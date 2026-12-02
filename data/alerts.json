@@ -2203,5 +2203,6 @@
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-02T19:19:50.638Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-02T19:19:56.613Z"},
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-02T19:19:59.643Z"},
-{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-02T19:20:04.640Z"}
+{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-02T19:20:04.640Z"},
+{"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-02T19:46:00.226Z"}
 ]}

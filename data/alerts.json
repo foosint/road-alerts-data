@@ -851,7 +851,10 @@
 {"id":"MjA9y-OEanPYl2-ybWwAIkUj4lf2BEKu","intent":"threat","at":"2026-12-02T09:17:06.924854Z","roads":["Melitopl-Inzovka"]},
 {"id":"qZoYzxrJvmCgKo4FMiwQ7dIq4Cai-S0V","intent":"threat","at":"2026-12-02T10:13:24.480422Z","roads":["Melitopl-Veseloe"]},
 {"id":"KcN9bhNLQegHh25NHBd77_A_XHSX6SiA","intent":"clear","at":"2026-12-02T10:23:30.582665Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"Ve-5HJwYlbYSO5RTumn17OIrRtxcEUtT","intent":"clear","at":"2026-12-02T10:23:46.842561Z","roads":["Enakievo-Shahtersk"]}
+{"id":"Ve-5HJwYlbYSO5RTumn17OIrRtxcEUtT","intent":"clear","at":"2026-12-02T10:23:46.842561Z","roads":["Enakievo-Shahtersk"]},
+{"id":"eTwF2HpK4QbrFscZAg7F1BtfCTeDc6fh","intent":"threat","at":"2026-12-02T10:30:21.771397Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"oPtYEFgDQ7v8ezppF4ECuvtu_1NMoCEq","intent":"threat","at":"2026-12-02T10:30:47.510397Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"3Xx6Zw43mII3VI3C7rUxor52jNQ3lf2S","intent":"threat","at":"2026-12-02T10:31:03.889583Z","roads":["Enakievo-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2133,5 +2136,9 @@
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-02T10:23:31.219Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-02T10:23:31.219Z"},
 {"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-02T10:23:47.233Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-02T10:28:25.242Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-02T10:28:25.242Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"clear","at":"2026-12-02T10:30:22.425Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"clear","at":"2026-12-02T10:30:22.425Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-02T10:30:48.449Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"clear","at":"2026-12-02T10:31:04.384Z"}
 ]}

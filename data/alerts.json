@@ -2165,5 +2165,7 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-02T12:13:04.830Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-02T12:13:37.854Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-02T12:20:42.059Z"},
-{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-02T12:35:42.351Z"}
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-02T12:35:42.351Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-02T12:59:10.021Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-02T12:59:10.021Z"}
 ]}

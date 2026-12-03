@@ -940,7 +940,10 @@
 {"id":"xbf1ZD_9QOv4nNQGl5DwlGAacX3bgivG","intent":"threat","at":"2026-12-03T21:12:08.333206Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"fuoQ0QEOr3NfhuGrSpTrnbz2pVCqhpvA","intent":"threat","at":"2026-12-03T21:14:45.932106Z","roads":["Enakievo-Shahtersk"]},
 {"id":"lfopiaaUr0ZfVz3MU0she7HiRNLIB-Fh","intent":"threat","at":"2026-12-03T21:15:23.911475Z","roads":["Doneck-Harcisk"]},
-{"id":"Lcyr4TdnEOV00W81sMR1SECiBnFsVWDz","intent":"threat","at":"2026-12-03T21:15:26.295605Z","roads":["Harcisk-Shahtersk"]}
+{"id":"Lcyr4TdnEOV00W81sMR1SECiBnFsVWDz","intent":"threat","at":"2026-12-03T21:15:26.295605Z","roads":["Harcisk-Shahtersk"]},
+{"id":"d2XEf2MKpVsQ5qtxrNMNNK2uCNiSGr_Q","intent":"clear","at":"2026-12-03T22:55:44.168170Z","roads":["Doneck-Harcisk"]},
+{"id":"HtikVVAt_jx22FWLrRtMmunFKiH-rbV0","intent":"clear","at":"2026-12-03T22:55:46.441725Z","roads":["Harcisk-Shahtersk"]},
+{"id":"yPMaaMzFArvCbHn0AjLws0wxRcbsYvgl","intent":"clear","at":"2026-12-03T22:55:50.944292Z","roads":["Shahtersk-Torez"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2385,5 +2388,8 @@
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-03T21:15:26.593Z"},
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-03T22:13:35.019Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-03T22:13:44.042Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-03T22:13:44.042Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-03T22:13:44.042Z"},
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-03T22:55:45.086Z"},
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-03T22:55:47.115Z"},
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-03T22:55:51.197Z"}
 ]}

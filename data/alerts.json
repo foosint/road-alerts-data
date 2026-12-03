@@ -896,7 +896,11 @@
 {"id":"LxEm4lAHenMi6WLe8-XL2LyJcTVtikls","intent":"clear","at":"2026-12-03T06:07:52.133646Z","roads":["Enakievo-Shahtersk"]},
 {"id":"lKUlgm3jSeyoojnKW01rIB-SwA0U6JgO","intent":"clear","at":"2026-12-03T06:36:20.174932Z","roads":["Debalcevo-Lugansk"]},
 {"id":"iuU9VYQTlQDyZJgjoU4JH3EXrKZPhtek","intent":"threat","at":"2026-12-03T07:08:16.231999Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"11U7b7_R9hYjMqC6m5hczmFd04K8sA6x","intent":"threat","at":"2026-12-03T07:08:42.426311Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"11U7b7_R9hYjMqC6m5hczmFd04K8sA6x","intent":"threat","at":"2026-12-03T07:08:42.426311Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"XrJW5NjguV-3xle4NLIiMhNF_cz5HQub","intent":"threat","at":"2026-12-03T07:41:15.570756Z","roads":["Enakievo-Shahtersk"]},
+{"id":"hUWm8PxDx7QtvjBjILwsiINQCViV9NyP","intent":"threat","at":"2026-12-03T07:41:40.006271Z","roads":["Doneck-Harcisk"]},
+{"id":"75UG9V9E2U50tYCdLVKeHQwYCDOm4hoV","intent":"threat","at":"2026-12-03T07:42:07.001644Z","roads":["Harcisk-Shahtersk"]},
+{"id":"5cypNMcE91UToHeNzjoTxTluxOxKGZSn","intent":"threat","at":"2026-12-03T07:43:25.147466Z","roads":["Berdyansk-Mariupl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2270,5 +2274,9 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-03T06:51:20.206Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-03T07:08:16.782Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-03T07:08:16.782Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-03T07:08:42.793Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-03T07:08:42.793Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-03T07:41:16.475Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-03T07:41:40.477Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-03T07:42:07.515Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-03T07:43:25.542Z"}
 ]}

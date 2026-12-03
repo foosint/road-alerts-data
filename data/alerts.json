@@ -2258,5 +2258,9 @@
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-03T06:07:00.180Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"neutral","at":"2026-12-03T06:07:11.251Z"},
 {"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-03T06:07:52.229Z"},
-{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-03T06:11:33.282Z"}
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-03T06:11:33.282Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-03T06:21:59.607Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-03T06:21:59.607Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-03T06:22:11.613Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-03T06:22:52.626Z"}
 ]}

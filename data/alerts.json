@@ -2393,5 +2393,8 @@
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-03T22:55:45.086Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-03T22:55:47.115Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-03T22:55:51.197Z"},
-{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-03T23:17:52.875Z"}
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-03T23:17:52.875Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-03T23:26:00.038Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-03T23:26:00.038Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-03T23:26:00.038Z"}
 ]}

@@ -2278,5 +2278,6 @@
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-03T07:41:16.475Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-03T07:41:40.477Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-03T07:42:07.515Z"},
-{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-03T07:43:25.542Z"}
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-03T07:43:25.542Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-03T07:58:25.966Z"}
 ]}

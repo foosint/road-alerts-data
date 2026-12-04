@@ -2482,5 +2482,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-04T13:16:24.106Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-04T14:06:00.256Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-04T14:14:02.500Z"},
-{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-04T14:31:38.965Z"}
+{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-04T14:31:38.965Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-04T14:46:39.351Z"}
 ]}

@@ -2461,5 +2461,6 @@
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-04T10:42:06.622Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-04T11:02:53.567Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-04T11:06:51.060Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-04T11:19:01.272Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-04T11:19:01.272Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-04T11:21:51.339Z"}
 ]}

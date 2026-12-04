@@ -2401,5 +2401,6 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-03T23:26:00.038Z"},
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-04T00:30:13.647Z"},
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-04T00:46:00.067Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-04T05:29:41.446Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-04T05:29:41.446Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-04T05:44:40.963Z"}
 ]}

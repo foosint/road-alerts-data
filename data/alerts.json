@@ -2496,5 +2496,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-04T16:00:59.130Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-04T16:01:16.169Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-04T17:35:04.656Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-04T18:19:42.694Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-04T18:19:42.694Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-04T18:46:00.315Z"}
 ]}

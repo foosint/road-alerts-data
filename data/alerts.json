@@ -2489,5 +2489,8 @@
 {"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-04T14:46:39.351Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-04T15:45:44.812Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-04T15:45:58.804Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-04T15:46:15.815Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-04T15:46:15.815Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-04T16:00:45.121Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-04T16:00:59.130Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-04T16:01:16.169Z"}
 ]}

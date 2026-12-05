@@ -991,7 +991,10 @@
 {"id":"66VZ-xuDO6ye8pMfOCTay9P1Ol3s--4E","intent":"clear","at":"2026-12-05T08:24:40.568213Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"8GlesML_NdHYZQfHa_eb-VB2R2KRKSGW","intent":"clear","at":"2026-12-05T08:25:07.932541Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"TvBkItGo48vNvuaVEbSGh-aP7QYFZVaU","intent":"threat","at":"2026-12-05T09:14:44.796604Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"mFe6su6qttK6s5BIAFcdjP0TosjCEn8q","intent":"threat","at":"2026-12-05T09:15:12.330129Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"mFe6su6qttK6s5BIAFcdjP0TosjCEn8q","intent":"threat","at":"2026-12-05T09:15:12.330129Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"0_tAhTSF-tU4EPLBQnIf84CBLt3fYCL6","intent":"threat","at":"2026-12-05T11:02:08.089969Z","roads":["Debalcevo-Lugansk"]},
+{"id":"WWtmFvibgKDt_tU0GOFlhRi_slj5QZeM","intent":"clear","at":"2026-12-05T11:02:39.908454Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"76Y_U1KABxFYaClu2wjRC1jXecSF13Fu","intent":"clear","at":"2026-12-05T11:03:07.904681Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2515,5 +2518,9 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-05T08:40:08.589Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-05T09:14:45.475Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-05T09:14:45.475Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-05T09:15:12.563Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-05T09:15:12.563Z"},
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-05T11:02:09.061Z"},
+{"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-05T11:02:40.073Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-05T11:02:40.073Z"},
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-05T11:03:08.102Z"}
 ]}

@@ -2606,5 +2606,6 @@
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-05T22:40:37.535Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"clear","at":"2026-12-05T22:59:10.056Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-05T23:10:58.267Z"},
-{"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-05T23:14:09.345Z"}
+{"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-05T23:14:09.345Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-05T23:25:57.690Z"}
 ]}

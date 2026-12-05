@@ -2537,5 +2537,6 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-05T11:56:10.349Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-05T12:06:40.655Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-12-05T12:10:00.841Z"},
-{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-05T12:13:58.993Z"}
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-05T12:13:58.993Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-05T12:21:40.135Z"}
 ]}

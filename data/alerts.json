@@ -1015,7 +1015,10 @@
 {"id":"BGEhq42y1GHOIODysmmHGmU_oZGW65Ia","intent":"threat","at":"2026-12-05T18:41:17.820151Z","roads":["Harcisk-Shahtersk"]},
 {"id":"1GbYXgAphz_V5apxFt6DdeECNjoyrg94","intent":"threat","at":"2026-12-05T18:42:05.306256Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"n8fvSX1vSUkJ54mPZ9YQ9pbyT-L3XM5j","intent":"clear","at":"2026-12-05T19:51:11.290794Z","roads":["Doneck-Harcisk"]},
-{"id":"-37SLfDC98sEjPEeV2vXM-TIYLTTessV","intent":"clear","at":"2026-12-05T19:51:14.039776Z","roads":["Harcisk-Shahtersk"]}
+{"id":"-37SLfDC98sEjPEeV2vXM-TIYLTTessV","intent":"clear","at":"2026-12-05T19:51:14.039776Z","roads":["Harcisk-Shahtersk"]},
+{"id":"lBifOOek2_lKr9hgRISHxds_NuBu0EWC","intent":"threat","at":"2026-12-05T20:39:08.902376Z","roads":["Doneck-Harcisk"]},
+{"id":"uRWV7Kzh7oo_u7ezZogB70Ttj-LaVVx1","intent":"threat","at":"2026-12-05T20:39:25.989385Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"5SD4AViZWa4MC8mq3kvmC_70hZPBUQpD","intent":"threat","at":"2026-12-05T20:39:40.124431Z","roads":["Doneck-Harcisk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2591,5 +2594,8 @@
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-05T19:51:30.260Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-05T19:51:30.260Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-05T20:06:00.601Z"},
-{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-05T20:06:00.601Z"}
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-05T20:06:00.601Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-05T20:39:26.378Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-05T20:39:26.378Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-05T20:39:40.386Z"}
 ]}

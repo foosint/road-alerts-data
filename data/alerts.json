@@ -2689,5 +2689,7 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-06T12:49:54.221Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-06T12:54:12.319Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-06T12:59:12.456Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-06T13:16:20.026Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-06T13:16:20.026Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-06T13:21:10.071Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-06T13:21:10.071Z"}
 ]}

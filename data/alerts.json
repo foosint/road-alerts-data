@@ -2643,5 +2643,6 @@
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-06T07:55:28.960Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-06T08:07:33.191Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-06T08:41:12.086Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-06T09:06:08.741Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-06T09:06:08.741Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-06T09:11:57.925Z"}
 ]}

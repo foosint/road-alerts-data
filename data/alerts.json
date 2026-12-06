@@ -1059,7 +1059,9 @@
 {"id":"dr7M-5eha16jffNtm16JaHaKaEQVIBcB","intent":"threat","at":"2026-12-06T13:59:23.848262Z","roads":["Inzovka-Berdyansk"]},
 {"id":"EKZ5DYUqEFnV8gMcag5aBLkuI6aHCOoK","intent":"threat","at":"2026-12-06T14:01:07.447178Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"RQ8deNSxHOUjFCywh0NAQo_iHiw-6aC8","intent":"threat","at":"2026-12-06T14:01:36.832015Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"BURH9BQj_1i1wxGG1qOW_e-om1xl6wN6","intent":"threat","at":"2026-12-06T14:16:51.224152Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
+{"id":"BURH9BQj_1i1wxGG1qOW_e-om1xl6wN6","intent":"threat","at":"2026-12-06T14:16:51.224152Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"FF3bJcmirf6lUjB0D23ZTW7nk0phw7Dm","intent":"threat","at":"2026-12-06T15:02:32.200985Z","roads":["Doneck-Harcisk"]},
+{"id":"zW7luzXAKjReV1BXsubla70AvmIrXqUn","intent":"threat","at":"2026-12-06T15:03:55.061133Z","roads":["Harcisk-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2701,5 +2703,7 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-06T14:14:24.318Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-06T14:16:37.379Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-06T14:16:51.448Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-06T14:16:51.448Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-06T14:16:51.448Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-06T15:02:32.577Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-06T15:03:55.613Z"}
 ]}

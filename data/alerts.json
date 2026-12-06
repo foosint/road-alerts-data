@@ -2620,5 +2620,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-06T06:09:12.256Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-06T06:24:11.644Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-06T06:39:15.032Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-06T06:46:41.155Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-06T06:46:41.155Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-06T06:54:15.396Z"}
 ]}

@@ -2705,5 +2705,7 @@
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-06T14:16:51.448Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-06T14:16:51.448Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-06T15:02:32.577Z"},
-{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-06T15:03:55.613Z"}
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-06T15:03:55.613Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-06T15:14:01.944Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-06T15:14:01.944Z"}
 ]}

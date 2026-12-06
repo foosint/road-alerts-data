@@ -2637,5 +2637,6 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-06T07:37:35.452Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-06T07:38:00.459Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-06T07:38:32.472Z"},
-{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-06T07:55:28.960Z"}
+{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-06T07:55:28.960Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-06T08:07:33.191Z"}
 ]}

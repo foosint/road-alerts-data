@@ -1146,7 +1146,8 @@
 {"id":"XMR9Nv5HWfnqfx5KxnHDA0Iu7byiyl0k","intent":"threat","at":"2026-12-07T18:33:06.154166Z","roads":["Melitopl-Veseloe"]},
 {"id":"GqfvB9YouP79PVd7W9kMEQEmYCJBeK5C","intent":"threat","at":"2026-12-07T18:38:38.036036Z","roads":["Volnovaha-Doneck"]},
 {"id":"fybn0907DmC9llcUn8R9_UTF4bgrTs0v","intent":"threat","at":"2026-12-07T18:38:39.983385Z","roads":["Debalcevo-Lugansk"]},
-{"id":"hQOzWiGltBpRiWfvUU-eKuRZewvDmmx0","intent":"threat","at":"2026-12-07T18:38:51.009462Z","roads":["Doneck-Telmanovo"]}
+{"id":"hQOzWiGltBpRiWfvUU-eKuRZewvDmmx0","intent":"threat","at":"2026-12-07T18:38:51.009462Z","roads":["Doneck-Telmanovo"]},
+{"id":"5wT82rYh9rfQsrO4nyaJ-STkUtIgQmS3","intent":"threat","at":"2026-12-07T19:05:30.090571Z","roads":["Melitopl-Inzovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2937,5 +2938,6 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-07T18:44:13.011Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T18:48:07.061Z"},
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-07T18:53:38.250Z"},
-{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-07T18:53:51.267Z"}
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-07T18:53:51.267Z"},
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-07T19:05:30.656Z"}
 ]}

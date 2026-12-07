@@ -2876,5 +2876,7 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-07T13:33:05.559Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-07T13:50:43.119Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-07T13:50:43.119Z"},
-{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-07T13:50:45.184Z"}
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-07T13:50:45.184Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-07T14:40:06.370Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-07T14:40:06.370Z"}
 ]}

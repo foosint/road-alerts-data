@@ -2959,5 +2959,6 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-07T19:48:33.914Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-07T20:06:24.184Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-07T20:11:45.291Z"},
-{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-07T20:15:20.443Z"}
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-07T20:15:20.443Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T20:26:44.667Z"}
 ]}

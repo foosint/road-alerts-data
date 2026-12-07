@@ -1095,7 +1095,9 @@
 {"id":"KrW1-qVQrZzBpinFhv1wrl9WHpUD7jvO","intent":"threat","at":"2026-12-07T05:58:42.361382Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"H2jiAyJNZVJ8mKj0MY4c-uisrOTYfJw7","intent":"clear","at":"2026-12-07T07:37:58.892628Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"dZID12UCgrCF0UQkKQ74eDkYWC-FVMfv","intent":"threat","at":"2026-12-07T07:38:07.716461Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"lWUrsP4TroA5USyIdxOyqPQUw3OQ2lW0","intent":"threat","at":"2026-12-07T07:38:09.650644Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"lWUrsP4TroA5USyIdxOyqPQUw3OQ2lW0","intent":"threat","at":"2026-12-07T07:38:09.650644Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"DJJOOE2xBF6zRx4-g71HiKiBJpmOpXAK","intent":"clear","at":"2026-12-07T08:43:57.339372Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"CJomgWH96mPDBilP-QDN9gSb71BTknS1","intent":"clear","at":"2026-12-07T08:44:49.966013Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2816,5 +2818,8 @@
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-07T07:53:08.650Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-07T07:53:08.650Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-07T08:06:00.025Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-07T08:06:00.025Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-07T08:06:00.025Z"},
+{"road":"Doneck-Panteleimonovka","status":"clear","from":"neutral","at":"2026-12-07T08:43:57.859Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"neutral","at":"2026-12-07T08:43:57.859Z"},
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-07T08:44:50.887Z"}
 ]}

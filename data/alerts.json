@@ -2964,5 +2964,6 @@
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-07T20:15:20.443Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T20:26:44.667Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-07T20:38:25.114Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-07T20:38:50.042Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-07T20:38:50.042Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T20:53:49.325Z"}
 ]}

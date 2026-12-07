@@ -2894,5 +2894,6 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-07T15:34:29.029Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-07T15:35:07.975Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-07T15:46:52.293Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-07T16:02:53.797Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-07T16:02:53.797Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-07T16:14:44.077Z"}
 ]}

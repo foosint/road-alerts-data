@@ -2969,5 +2969,6 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T20:53:49.325Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-07T21:00:44.562Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-07T21:00:44.562Z"},
-{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-07T21:03:05.570Z"}
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-07T21:03:05.570Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-07T21:13:57.947Z"}
 ]}

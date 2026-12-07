@@ -1160,7 +1160,10 @@
 {"id":"FwlCJJqsW4HJGMD2sL2ZjOJhlYHKkbek","intent":"threat","at":"2026-12-07T20:38:49.294731Z","roads":["Melitopl-Veseloe"]},
 {"id":"3KbJmqn_y3_D_VmZlCuNZ2ECgrSPZEBq","intent":"clear","at":"2026-12-07T21:03:05.364309Z","roads":["Doneck-Harcisk"]},
 {"id":"abay5iwRqGYVwpKlGDpT0DsUw8sU4YNK","intent":"clear","at":"2026-12-07T21:33:17.698105Z","roads":["Harcisk-Shahtersk"]},
-{"id":"0dUDeFYUn8kN4PUywdCg80ppbduNjAeL","intent":"clear","at":"2026-12-07T21:33:23.164174Z","roads":["Shahtersk-Torez"]}
+{"id":"0dUDeFYUn8kN4PUywdCg80ppbduNjAeL","intent":"clear","at":"2026-12-07T21:33:23.164174Z","roads":["Shahtersk-Torez"]},
+{"id":"3Iwr2Ac_l4T72QfBPSji3fzp9IJb2gWh","intent":"threat","at":"2026-12-07T22:38:59.846147Z","roads":["Doneck-Telmanovo"]},
+{"id":"MpIjTOoUtViIqyn6QRNL2awho0Mok38d","intent":"threat","at":"2026-12-07T22:39:08.686015Z","roads":["Volnovaha-Doneck"]},
+{"id":"lRMx_UbhE0pYOuJiDSFjNRZncsKVmcyG","intent":"threat","at":"2026-12-07T22:39:15.373125Z","roads":["Mariupl-Volnovaha"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2977,5 +2980,8 @@
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-07T21:33:18.412Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-07T21:33:23.498Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-07T21:46:00.807Z"},
-{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-07T21:46:00.807Z"}
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-07T21:46:00.807Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-07T22:39:00.353Z"},
+{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-07T22:39:09.307Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-07T22:39:16.308Z"}
 ]}

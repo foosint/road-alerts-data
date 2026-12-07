@@ -2908,5 +2908,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-07T16:27:17.396Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-07T16:33:25.537Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-07T16:48:24.947Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-07T16:51:46.036Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-07T16:51:46.036Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-07T17:26:47.865Z"}
 ]}

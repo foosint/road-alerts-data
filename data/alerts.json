@@ -1116,7 +1116,10 @@
 {"id":"Aua_O0UiqzpMIuF86sY9jnFmt7yzrI-w","intent":"threat","at":"2026-12-07T12:07:01.856834Z","roads":["Debalcevo-Lugansk"]},
 {"id":"LNPXxCIjqLOO-lRedexdfH21gZvwiohn","intent":"threat","at":"2026-12-07T12:16:03.798389Z","roads":["Enakievo-Shahtersk"]},
 {"id":"B4E7CMYK0AG9jxeP6_bsoiQWZCqFtook","intent":"threat","at":"2026-12-07T13:33:05.437133Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"md5RHqn7TtbnWPVfw5GZ1l-6ICJx5YF-","intent":"threat","at":"2026-12-07T13:50:42.534563Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
+{"id":"md5RHqn7TtbnWPVfw5GZ1l-6ICJx5YF-","intent":"threat","at":"2026-12-07T13:50:42.534563Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"bClHG4i6a6aT3qSbz0Hg07P_jwldDBmA","intent":"threat","at":"2026-12-07T15:31:52.069060Z","roads":["Inzovka-Berdyansk"]},
+{"id":"-bWb5i2irkuwrGxUqKtSb-DQAtVmwwBk","intent":"threat","at":"2026-12-07T15:33:20.914312Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"q9zqSORT7i_4YU10g2JVNUAhRCj4Mj04","intent":"threat","at":"2026-12-07T15:34:28.176228Z","roads":["Doneck-Harcisk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -2878,5 +2881,8 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-07T13:50:43.119Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-07T13:50:45.184Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-07T14:40:06.370Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-07T14:40:06.370Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-07T14:40:06.370Z"},
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-07T15:31:52.885Z"},
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-07T15:33:21.926Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-07T15:34:29.029Z"}
 ]}

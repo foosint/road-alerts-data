@@ -2995,5 +2995,7 @@
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-07T22:54:08.690Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-07T22:54:15.689Z"},
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-07T22:56:53.768Z"},
-{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-07T22:57:01.771Z"}
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-07T22:57:01.771Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-07T23:11:53.120Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-07T23:12:01.122Z"}
 ]}

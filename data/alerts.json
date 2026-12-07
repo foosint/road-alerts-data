@@ -2935,5 +2935,7 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-07T18:38:40.850Z"},
 {"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-07T18:38:52.168Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-07T18:44:13.011Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T18:48:07.061Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-07T18:48:07.061Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-07T18:53:38.250Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-07T18:53:51.267Z"}
 ]}

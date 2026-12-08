@@ -3023,5 +3023,6 @@
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-08T04:48:28.535Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-08T04:51:18.598Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-08T05:03:28.922Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-08T06:33:43.342Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-08T06:33:43.342Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-08T06:48:43.758Z"}
 ]}

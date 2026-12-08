@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [{"type": "Feature", "properties": {"id": "f82449c9ac09", "t": "2026-12-07T23:39:00Z", "sat": "NOAA-20 (VIIRS)", "conf": "nominal", "frp": 4.21, "day": false, "road": "Molochansk-Tokmak", "km": 0.22}, "geometry": {"type": "Point", "coordinates": [35.71559, 47.26317]}}], "updatedAt": "2026-12-08T22:45:02Z"}
+{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [], "updatedAt": "2026-12-08T23:40:07Z"}

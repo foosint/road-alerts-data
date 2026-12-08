@@ -214,6 +214,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "KamyshZarya",
+    "name": "Камыш-Заря",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.698714,
+     47.329033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "KrasniyLuch",
     "name": "Красный Луч",
     "overridden": false
@@ -379,6 +394,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Osipenko",
+    "name": "Осипенко",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.788762,
+     46.755678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Panteleimonovka",
     "name": "Пантелеймоновка",
     "overridden": true
@@ -388,6 +418,21 @@
     "coordinates": [
      37.954917,
      48.212372
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Pologi",
+    "name": "Пологи",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.253141,
+     47.47848
     ]
    }
   },

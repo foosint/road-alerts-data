@@ -3004,5 +3004,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-07T23:23:29.417Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-07T23:23:33.425Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-07T23:50:29.194Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-07T23:59:04.455Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-07T23:59:04.455Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-08T00:01:34.551Z"}
 ]}

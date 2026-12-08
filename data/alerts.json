@@ -1181,7 +1181,9 @@
 {"id":"kr4_pJd1U2zAQtppj3EGlZ5tvsce7xSR","intent":"threat","at":"2026-12-08T07:33:56.781473Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"JIyAA9xWYRPzJJKodcaGy7BNy_olBq3e","intent":"clear","at":"2026-12-08T08:32:56.900423Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"DQFt5JxBMeViYvS5bNDIYoSyzXux-QnI","intent":"clear","at":"2026-12-08T08:33:38.300311Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"jnxpdY1RkWuqdJ5Z6VyjviRbUjauYPvI","intent":"threat","at":"2026-12-08T10:25:53.558727Z","roads":["Mariupl-Novoazovsk","Novoazovsk-Veselovoznesenka"]}
+{"id":"jnxpdY1RkWuqdJ5Z6VyjviRbUjauYPvI","intent":"threat","at":"2026-12-08T10:25:53.558727Z","roads":["Mariupl-Novoazovsk","Novoazovsk-Veselovoznesenka"]},
+{"id":"8dq072IFGptE6ubgaA-iyvJ1aWAHzY92","intent":"threat","at":"2026-12-08T11:35:16.777173Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"e4WighFkPFJf3I_g_Od8SxrQQdVz5gbP","intent":"threat","at":"2026-12-08T11:35:43.159624Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3042,5 +3044,8 @@
 {"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-08T10:25:54.058Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-08T10:25:54.058Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-08T10:40:54.438Z"},
-{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-08T10:40:54.438Z"}
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-08T10:40:54.438Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-08T11:35:16.985Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-08T11:35:16.985Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-08T11:35:44.079Z"}
 ]}

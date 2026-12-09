@@ -1229,7 +1229,10 @@
 {"id":"lTbShystj4g1LOKNInwnKNl5qUiDu8O6","intent":"threat","at":"2026-12-09T19:50:52.000680Z","roads":["Simferopol-Sevastopol"]},
 {"id":"Uf_sytSHAKiNshQE_BG4rugfrQLdKpVK","intent":"threat","at":"2026-12-09T19:51:00.326921Z","roads":["Sevastopol-Yalta"]},
 {"id":"EszHsW4G3NRsG1ScLruwJrK3B0q8NF96","intent":"threat","at":"2026-12-09T19:54:40.128147Z","roads":["Gjankoi-Simferopol"]},
-{"id":"5dNCV_qqinUW-4FJKyBt4XFZzLukHt3u","intent":"threat","at":"2026-12-09T19:54:58.945834Z","roads":["Simferopol-Belogorsk"]}
+{"id":"5dNCV_qqinUW-4FJKyBt4XFZzLukHt3u","intent":"threat","at":"2026-12-09T19:54:58.945834Z","roads":["Simferopol-Belogorsk"]},
+{"id":"D3z52Gq62qpft26Xp2USTUamNmzZRbzI","intent":"threat","at":"2026-12-09T19:55:11.658109Z","roads":["Djankoi-Feodosia"]},
+{"id":"lJNqGDo3Tp90nJoPCdRCvxXOVTsPaVXC","intent":"threat","at":"2026-12-09T19:55:18.293043Z","roads":["Belogorsk-Feodosia"]},
+{"id":"FTdCFw8S79VNJ82aTscyRilMwLOMdvi7","intent":"threat","at":"2026-12-09T19:55:24.584121Z","roads":["Sydak-Feodosia"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3173,5 +3176,8 @@
 {"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-09T19:51:01.149Z"},
 {"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-09T19:51:34.111Z"},
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-09T19:54:40.184Z"},
-{"road":"Simferopol-Belogorsk","status":"busy","from":"neutral","at":"2026-12-09T19:54:59.192Z"}
+{"road":"Simferopol-Belogorsk","status":"busy","from":"neutral","at":"2026-12-09T19:54:59.192Z"},
+{"road":"Djankoi-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T19:55:12.190Z"},
+{"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T19:55:19.194Z"},
+{"road":"Sydak-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T19:55:25.195Z"}
 ]}

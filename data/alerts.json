@@ -1222,7 +1222,8 @@
 {"id":"MS-9opxPiqXuGpKIfxyr7N4y4ZU-J8V5","intent":"threat","at":"2026-12-09T18:08:51.648563Z","roads":["Feodosia-Kerch"]},
 {"id":"-ir5JGBswNU8n7CiaQyqyK1dGghzOAcI","intent":"threat","at":"2026-12-09T18:46:10.038253Z","roads":["Berdyansk-Mariupl"]},
 {"id":"4p9uhs6AXhzDEQRM3Rrsuv3V4YryEM6h","intent":"threat","at":"2026-12-09T18:46:56.260869Z","roads":["Berdyansk-Tokmak"]},
-{"id":"6SaKpdNdQqkazYmVAXBfwtM5xQFl3DGr","intent":"threat","at":"2026-12-09T18:47:07.015905Z","roads":["Inzovka-Berdyansk"]}
+{"id":"6SaKpdNdQqkazYmVAXBfwtM5xQFl3DGr","intent":"threat","at":"2026-12-09T18:47:07.015905Z","roads":["Inzovka-Berdyansk"]},
+{"id":"WmocdfmvcVYF3vLpWWwXJTdPH6S76XFh","intent":"clear","at":"2026-12-09T19:36:33.392974Z","roads":["Feodosia-Kerch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3158,5 +3159,6 @@
 {"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-09T18:46:57.208Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-09T18:47:07.217Z"},
 {"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-09T19:01:56.662Z"},
-{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-09T19:02:07.666Z"}
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-09T19:02:07.666Z"},
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-09T19:36:33.529Z"}
 ]}

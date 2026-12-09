@@ -1250,7 +1250,9 @@
 {"id":"vK6jHEvD-ug6kTvZzpilojfzTl2b7B5N","intent":"clear","at":"2026-12-09T21:46:17.864936Z","roads":["Djankoi-Feodosia"]},
 {"id":"VQJZapXW18tgj2yAhb9x22n-XvgWdQmU","intent":"clear","at":"2026-12-09T21:46:46.593015Z","roads":["Belogorsk-Feodosia"]},
 {"id":"Xx7cPShO4BFAlNcm8NoJ9qerzduXOik2","intent":"clear","at":"2026-12-09T21:47:14.323010Z","roads":["Gjankoi-Simferopol"]},
-{"id":"DiL077H-1BBbdMWnIH4dAdTp_HwLdp3o","intent":"clear","at":"2026-12-09T21:47:43.838918Z","roads":["Simferopol-Belogorsk"]}
+{"id":"DiL077H-1BBbdMWnIH4dAdTp_HwLdp3o","intent":"clear","at":"2026-12-09T21:47:43.838918Z","roads":["Simferopol-Belogorsk"]},
+{"id":"WtLL__kfU3QpoipNtFbOalftgLvxh8qn","intent":"clear","at":"2026-12-09T21:48:13.699256Z","roads":["Evpatoria-Simferopol"]},
+{"id":"7xY0JfyCA28GMHun5LvYp8n--d6blDbY","intent":"clear","at":"2026-12-09T21:48:45.418172Z","roads":["Simferopol-Alyshta"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3218,5 +3220,7 @@
 {"road":"Djankoi-Feodosia","status":"clear","from":"busy","at":"2026-12-09T21:46:18.428Z"},
 {"road":"Belogorsk-Feodosia","status":"clear","from":"busy","at":"2026-12-09T21:46:47.413Z"},
 {"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-09T21:47:14.433Z"},
-{"road":"Simferopol-Belogorsk","status":"clear","from":"busy","at":"2026-12-09T21:47:44.444Z"}
+{"road":"Simferopol-Belogorsk","status":"clear","from":"busy","at":"2026-12-09T21:47:44.444Z"},
+{"road":"Evpatoria-Simferopol","status":"clear","from":"busy","at":"2026-12-09T21:48:14.452Z"},
+{"road":"Simferopol-Alyshta","status":"clear","from":"busy","at":"2026-12-09T21:48:45.470Z"}
 ]}

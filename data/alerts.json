@@ -3088,5 +3088,6 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-09T11:03:43.521Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-09T11:17:13.851Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-09T11:32:12.970Z"},
-{"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-09T12:02:58.773Z"}
+{"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-09T12:02:58.773Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-09T12:17:58.144Z"}
 ]}

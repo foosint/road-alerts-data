@@ -3183,5 +3183,7 @@
 {"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T19:55:19.194Z"},
 {"road":"Sydak-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T19:55:25.195Z"},
 {"road":"Simferopol-Sevastopol","status":"clear","from":"busy","at":"2026-12-09T20:21:59.055Z"},
-{"road":"Sevastopol-Yalta","status":"clear","from":"busy","at":"2026-12-09T20:22:52.066Z"}
+{"road":"Sevastopol-Yalta","status":"clear","from":"busy","at":"2026-12-09T20:22:52.066Z"},
+{"road":"Simferopol-Sevastopol","status":"neutral","from":"clear","at":"2026-12-09T20:36:58.368Z"},
+{"road":"Sevastopol-Yalta","status":"neutral","from":"clear","at":"2026-12-09T20:37:52.408Z"}
 ]}

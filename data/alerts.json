@@ -3245,5 +3245,6 @@
 {"road":"Djankoi-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T22:36:28.057Z"},
 {"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T22:36:35.047Z"},
 {"road":"Sydak-Feodosia","status":"busy","from":"neutral","at":"2026-12-09T22:36:42.070Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-09T22:42:10.148Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-09T22:42:10.148Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-09T22:46:00.247Z"}
 ]}

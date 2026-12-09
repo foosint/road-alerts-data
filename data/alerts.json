@@ -3142,5 +3142,11 @@
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-09T15:41:10.155Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-09T15:41:40.165Z"},
 {"road":"Torez-Kuibyshevo","status":"clear","from":"busy","at":"2026-12-09T15:42:27.174Z"},
-{"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-09T15:42:58.188Z"}
+{"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-09T15:42:58.188Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-09T15:55:34.521Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-09T15:55:45.529Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-09T15:56:10.544Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-09T15:56:40.553Z"},
+{"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-09T15:57:26.592Z"},
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-09T15:57:57.614Z"}
 ]}

@@ -3227,5 +3227,7 @@
 {"road":"Djankoi-Feodosia","status":"neutral","from":"clear","at":"2026-12-09T22:01:18.840Z"},
 {"road":"Belogorsk-Feodosia","status":"neutral","from":"clear","at":"2026-12-09T22:01:46.857Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-09T22:02:14.865Z"},
-{"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2026-12-09T22:02:43.886Z"}
+{"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2026-12-09T22:02:43.886Z"},
+{"road":"Evpatoria-Simferopol","status":"neutral","from":"clear","at":"2026-12-09T22:03:13.892Z"},
+{"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-09T22:03:45.902Z"}
 ]}

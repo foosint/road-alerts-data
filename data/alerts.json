@@ -3098,5 +3098,9 @@
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-09T13:33:30.158Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-09T13:33:30.158Z"},
 {"road":"Gjankoi-Simferopol","status":"clear","from":"neutral","at":"2026-12-09T14:13:18.016Z"},
-{"road":"Djankoi-Feodosia","status":"clear","from":"neutral","at":"2026-12-09T14:13:51.020Z"}
+{"road":"Djankoi-Feodosia","status":"clear","from":"neutral","at":"2026-12-09T14:13:51.020Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-09T14:25:42.182Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-09T14:25:42.182Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-09T14:28:17.207Z"},
+{"road":"Djankoi-Feodosia","status":"neutral","from":"clear","at":"2026-12-09T14:28:50.227Z"}
 ]}

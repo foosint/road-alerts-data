@@ -3156,5 +3156,7 @@
 {"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-09T18:08:52.194Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-09T18:46:10.149Z"},
 {"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-09T18:46:57.208Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-09T18:47:07.217Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-09T18:47:07.217Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-09T19:01:56.662Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-09T19:02:07.666Z"}
 ]}

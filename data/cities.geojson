@@ -6,13 +6,13 @@
    "properties": {
     "id": "Alyshta",
     "name": "Алушта",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     34.409539,
-     44.677112
+     34.400548,
+     44.673915
     ]
    }
   },
@@ -96,13 +96,13 @@
    "properties": {
     "id": "Chongar",
     "name": "Чонгар",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     34.545402,
-     46.031183
+     34.557171,
+     46.025872
     ]
    }
   },
@@ -126,13 +126,13 @@
    "properties": {
     "id": "Djankoi",
     "name": "Джанкой",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     34.392739,
-     45.711975
+     34.411819,
+     45.710856
     ]
    }
   },
@@ -186,13 +186,13 @@
    "properties": {
     "id": "Feodosia",
     "name": "Феодосия",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     35.375363,
-     45.033669
+     35.384617,
+     45.06998
     ]
    }
   },
@@ -321,13 +321,13 @@
    "properties": {
     "id": "Krasnoperekopsk",
     "name": "Красноперекопск",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     33.797491,
-     45.95684
+     33.791183,
+     45.95449
     ]
    }
   },
@@ -471,13 +471,13 @@
    "properties": {
     "id": "Osipenko",
     "name": "Осипенко",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     36.788762,
-     46.755678
+     36.800706,
+     46.940883
     ]
    }
   },
@@ -531,13 +531,13 @@
    "properties": {
     "id": "Sevastopol",
     "name": "Севастополь",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     33.522084,
-     44.605443
+     33.593891,
+     44.542398
     ]
    }
   },
@@ -576,13 +576,13 @@
    "properties": {
     "id": "Sydak",
     "name": "Судак",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     34.971099,
-     44.848837
+     34.973133,
+     44.861154
     ]
    }
   },
@@ -681,13 +681,13 @@
    "properties": {
     "id": "Yalta",
     "name": "Ялта",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     34.168936,
-     44.498787
+     34.157364,
+     44.502458
     ]
    }
   }

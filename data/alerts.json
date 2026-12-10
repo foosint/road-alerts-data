@@ -3486,5 +3486,6 @@
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-10T13:46:00.406Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-10T14:08:25.958Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-10T14:23:30.214Z"},
-{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-10T14:24:10.280Z"}
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-10T14:24:10.280Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-10T14:46:00.752Z"}
 ]}

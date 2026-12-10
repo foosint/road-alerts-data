@@ -3405,5 +3405,6 @@
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-10T08:39:15.327Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-10T08:42:04.360Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-10T08:46:41.520Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-10T08:57:03.724Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-10T08:57:03.724Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-10T09:01:41.810Z"}
 ]}

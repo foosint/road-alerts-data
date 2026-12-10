@@ -3391,5 +3391,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-10T08:08:40.279Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-10T08:13:34.441Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-10T08:14:53.474Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-10T08:14:53.474Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-10T08:14:53.474Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-10T08:15:26.484Z"}
 ]}

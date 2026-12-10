@@ -3448,5 +3448,6 @@
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-10T10:46:00.651Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-10T10:48:49.699Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-10T10:49:16.705Z"},
-{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-10T10:52:23.783Z"}
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-10T10:52:23.783Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-10T11:06:00.074Z"}
 ]}

@@ -3462,5 +3462,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-10T11:15:47.346Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-10T11:15:59.463Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-10T11:16:20.509Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-10T11:38:33.279Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-10T11:38:33.279Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-10T12:26:00.375Z"}
 ]}

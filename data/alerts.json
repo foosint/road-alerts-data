@@ -3469,5 +3469,6 @@
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-10T12:26:00.375Z"},
 {"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-10T12:31:05.630Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-10T12:42:14.923Z"},
-{"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-10T12:43:07.323Z"}
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-10T12:43:07.323Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-10T12:46:05.222Z"}
 ]}

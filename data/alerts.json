@@ -1287,7 +1287,10 @@
 {"id":"eCnW36hZYlN0Tbn_Z_5YYpGL37_ZFyIM","intent":"threat","at":"2026-12-10T03:35:13.963478Z","roads":["Melitopol-Molochansk"]},
 {"id":"EtZK6qnDo9SeYmZOrhNEgHlp7uuj7dYe","intent":"threat","at":"2026-12-10T03:40:12.618205Z","roads":["Gjankoi-Simferopol"]},
 {"id":"nAi7higf6quDiMchcquaseSDhxQ3ystg","intent":"threat","at":"2026-12-10T03:40:19.009528Z","roads":["Krasnoperekopsk-Simferopol"]},
-{"id":"5v0qgC_qqWrduffwLynPxjXxllXYCCkY","intent":"threat","at":"2026-12-10T04:11:22.558571Z","roads":["Evpatoria-Simferopol"]}
+{"id":"5v0qgC_qqWrduffwLynPxjXxllXYCCkY","intent":"threat","at":"2026-12-10T04:11:22.558571Z","roads":["Evpatoria-Simferopol"]},
+{"id":"zaOSi9RYFYH1jsRVdN-35_T4sMdVAtkH","intent":"clear","at":"2026-12-10T05:46:45.424227Z","roads":["Gjankoi-Simferopol"]},
+{"id":"bkcc42Lm8k_K7NW64AD4ZHdJkNDhYMoU","intent":"clear","at":"2026-12-10T05:47:16.768871Z","roads":["Evpatoria-Simferopol"]},
+{"id":"fPp01NhJnOZm8JVSSmNWARk4k65PKYyg","intent":"clear","at":"2026-12-10T05:47:50.911450Z","roads":["Krasnoperekopsk-Simferopol"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3335,5 +3338,8 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-10T03:40:19.333Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-10T03:50:01.598Z"},
 {"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-10T03:50:14.591Z"},
-{"road":"Evpatoria-Simferopol","status":"busy","from":"neutral","at":"2026-12-10T04:11:23.310Z"}
+{"road":"Evpatoria-Simferopol","status":"busy","from":"neutral","at":"2026-12-10T04:11:23.310Z"},
+{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-10T05:46:45.709Z"},
+{"road":"Evpatoria-Simferopol","status":"clear","from":"busy","at":"2026-12-10T05:47:17.714Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-10T05:47:51.729Z"}
 ]}

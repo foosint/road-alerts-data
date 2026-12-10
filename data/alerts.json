@@ -3278,5 +3278,14 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-10T00:27:00.031Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-10T01:06:00.097Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-10T01:06:00.097Z"},
-{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-10T01:11:00.245Z"}
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-10T01:11:00.245Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Torez-Kuibyshevo","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"},
+{"road":"Torez-Mius","status":"neutral","from":"busy","at":"2026-12-10T01:26:00.771Z"}
 ]}

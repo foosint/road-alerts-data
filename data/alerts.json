@@ -3370,5 +3370,7 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"clear","at":"2026-12-10T07:00:08.190Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-10T07:01:27.112Z"},
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-10T07:04:37.228Z"},
-{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-10T07:10:51.414Z"}
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-10T07:10:51.414Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-10T07:15:05.570Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-10T07:15:08.571Z"}
 ]}

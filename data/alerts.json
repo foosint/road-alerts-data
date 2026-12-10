@@ -1294,7 +1294,9 @@
 {"id":"kclWC8hcY5-5o6bWn1Xw9Q-Z8oh7PILK","intent":"threat","at":"2026-12-10T05:57:53.558172Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"wNLSIOoJROGkJw5kG-6TIWHfhknI71nk","intent":"threat","at":"2026-12-10T05:58:18.714527Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"1c-9iKCE6H5dj3X9y4mCMlcrrkIMfWJo","intent":"threat","at":"2026-12-10T06:25:49.956102Z","roads":["Debalcevo-Lugansk"]},
-{"id":"E-AJkbV4j48ntQNZVyQnNJdq6FOJlFaa","intent":"clear","at":"2026-12-10T06:56:42.404769Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
+{"id":"E-AJkbV4j48ntQNZVyQnNJdq6FOJlFaa","intent":"clear","at":"2026-12-10T06:56:42.404769Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"Lp2VxN6iXYi_nx4lY0Jroc9-uv51Unwu","intent":"clear","at":"2026-12-10T06:57:15.660641Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"rdj6rOFJdg-pzShr8-ms-puL08hWKVqg","intent":"threat","at":"2026-12-10T06:59:33.652190Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3354,5 +3356,8 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-10T06:06:00.390Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-10T06:25:50.104Z"},
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-10T06:56:42.764Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-10T06:56:42.764Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-10T06:56:42.764Z"},
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-10T06:57:15.803Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"clear","at":"2026-12-10T06:59:33.994Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"clear","at":"2026-12-10T06:59:33.994Z"}
 ]}

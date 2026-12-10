@@ -3311,5 +3311,10 @@
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"neutral","at":"2026-12-10T02:01:29.798Z"},
 {"road":"Debalcevo-Lugansk","status":"clear","from":"neutral","at":"2026-12-10T02:01:58.923Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"neutral","at":"2026-12-10T02:02:07.902Z"},
-{"road":"Enakievo-Shahtersk","status":"clear","from":"neutral","at":"2026-12-10T02:02:22.918Z"}
+{"road":"Enakievo-Shahtersk","status":"clear","from":"neutral","at":"2026-12-10T02:02:22.918Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-10T02:16:16.192Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-10T02:16:29.201Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-10T02:16:29.201Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-10T02:17:08.206Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-10T02:17:22.216Z"}
 ]}

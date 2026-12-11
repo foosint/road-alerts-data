@@ -3608,5 +3608,6 @@
 {"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-11T05:18:48.887Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T05:20:52.027Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-11T05:31:27.267Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-11T05:36:51.389Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-11T05:36:51.389Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-11T05:51:50.781Z"}
 ]}

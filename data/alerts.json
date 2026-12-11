@@ -3713,5 +3713,9 @@
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-11T11:15:59.381Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-11T11:21:03.134Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-11T11:21:03.134Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-11T11:22:36.162Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-11T11:22:36.162Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-11T11:26:00.253Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-11T11:26:00.253Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-11T11:26:00.253Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-11T11:26:00.253Z"}
 ]}

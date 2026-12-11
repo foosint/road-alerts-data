@@ -3601,5 +3601,9 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-11T05:17:17.857Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-11T05:17:21.855Z"},
 {"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-11T05:17:44.864Z"},
-{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-11T05:17:50.858Z"}
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-11T05:17:50.858Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-11T05:18:12.873Z"},
+{"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-11T05:18:19.876Z"},
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-11T05:18:48.887Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T05:20:52.027Z"}
 ]}

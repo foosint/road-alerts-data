@@ -3831,5 +3831,7 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T19:42:51.015Z"},
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T19:42:56.160Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-11T19:44:28.169Z"},
-{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-11T20:06:00.799Z"}
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-11T20:06:00.799Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-11T20:46:33.030Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-11T20:46:36.000Z"}
 ]}

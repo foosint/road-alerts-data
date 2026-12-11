@@ -3755,5 +3755,6 @@
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-11T12:18:50.931Z"},
 {"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-11T12:19:11.912Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-11T12:19:49.880Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-11T12:28:41.092Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-11T12:28:41.092Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-11T12:34:12.188Z"}
 ]}

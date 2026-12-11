@@ -1386,7 +1386,11 @@
 {"id":"zZfbN1wZRPW5nbqgQwueeIMw1tkC_CdZ","intent":"clear","at":"2026-12-11T05:03:48.202158Z","roads":["Torez-Mius"]},
 {"id":"gz0U-ZzdjWlXk9-VdWQCJaIxuBkC1Fj_","intent":"threat","at":"2026-12-11T05:05:52.010859Z","roads":["Inzovka-Berdyansk"]},
 {"id":"qy-KSiKhwsapI73odSWETmFdUVMgzpW0","intent":"threat","at":"2026-12-11T05:16:26.658753Z","roads":["Melitopl-Inzovka"]},
-{"id":"0zV9zh5il14XNlG4DPg69DRrC0MtQ5BK","intent":"threat","at":"2026-12-11T05:36:50.419467Z","roads":["Melitopl-Veseloe"]}
+{"id":"0zV9zh5il14XNlG4DPg69DRrC0MtQ5BK","intent":"threat","at":"2026-12-11T05:36:50.419467Z","roads":["Melitopl-Veseloe"]},
+{"id":"tLtU2GsVPo0_p8sw3TZCyLZ56UrYTL9V","intent":"threat","at":"2026-12-11T06:06:26.481362Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"LP5AwJSPPUuSK8ic4WYpwGTEm7lmAt0k","intent":"threat","at":"2026-12-11T06:06:48.963103Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"AbFqR7u6nXRRQPijg2Xi7ug4L6Qer3J9","intent":"threat","at":"2026-12-11T06:07:10.919532Z","roads":["Enakievo-Shahtersk"]},
+{"id":"JpmpCrMsTxDcH-j1lt10q2ImQY5NwIak","intent":"threat","at":"2026-12-11T06:08:27.080409Z","roads":["Debalcevo-Lugansk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3609,5 +3613,10 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T05:20:52.027Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-11T05:31:27.267Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-11T05:36:51.389Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-11T05:51:50.781Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-11T05:51:50.781Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-11T06:06:27.126Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-11T06:06:27.126Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T06:06:49.213Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-11T06:07:11.142Z"},
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-11T06:08:27.174Z"}
 ]}

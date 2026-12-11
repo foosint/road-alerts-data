@@ -1434,7 +1434,10 @@
 {"id":"IqCpTl4wQlSA5rTz1BzlrGX6w7gwXSmc","intent":"threat","at":"2026-12-11T11:22:36.008451Z","roads":["Melitopl-Inzovka"]},
 {"id":"EfgFqZqYjC0VaAm4J8n7Al4cy7kgtVdr","intent":"threat","at":"2026-12-11T11:32:27.641040Z","roads":["Berdyansk-Mariupl"]},
 {"id":"abgPLb7w5-vN7SM2crfWiziCT-N3oDkB","intent":"clear","at":"2026-12-11T11:34:26.083611Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"9FYGqpeA-l_gsCN9o6GF1iGQOZALKrxy","intent":"threat","at":"2026-12-11T11:42:21.644572Z","roads":["Inzovka-Berdyansk"]}
+{"id":"9FYGqpeA-l_gsCN9o6GF1iGQOZALKrxy","intent":"threat","at":"2026-12-11T11:42:21.644572Z","roads":["Inzovka-Berdyansk"]},
+{"id":"o5xMsPT1BH9_DMtXaAla3w9ptQu3crb-","intent":"threat","at":"2026-12-11T11:57:39.390772Z","roads":["Gjankoi-Simferopol"]},
+{"id":"2fn-lyb9SBQq1ZMDqTdqNHljxmaF4Mx-","intent":"threat","at":"2026-12-11T11:57:52.370102Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"bhccQ-rNAGt2yWAvgERwCEydyZ3xcszu","intent":"threat","at":"2026-12-11T11:58:12.518830Z","roads":["Feodosia-Kerch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3730,5 +3733,9 @@
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-11T11:43:00.935Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-11T11:47:28.075Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-11T11:49:26.105Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-11T11:49:26.105Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-11T11:49:26.105Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T11:57:22.260Z"},
+{"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-11T11:57:40.271Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-11T11:57:53.350Z"},
+{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-11T11:58:13.354Z"}
 ]}

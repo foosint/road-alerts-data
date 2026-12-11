@@ -3626,5 +3626,7 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-11T06:08:27.174Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-11T06:09:07.160Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-11T06:15:32.282Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-11T06:28:37.575Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-11T06:28:37.575Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-11T06:43:38.056Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T06:44:08.066Z"}
 ]}

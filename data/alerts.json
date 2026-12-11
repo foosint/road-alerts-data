@@ -1416,7 +1416,11 @@
 {"id":"i6ieUVXhDEIxWihAQR_7lQZLbV1xuPVG","intent":"threat","at":"2026-12-11T07:57:47.375542Z","roads":["Berdyansk-Mariupl"]},
 {"id":"iucLIN3bdzipnEgg_xgeRkwwzwh0YAj_","intent":"threat","at":"2026-12-11T07:59:44.821022Z","roads":["Berdyansk-Mariupl"]},
 {"id":"FFG1DXhz9f0X5kbGNYsbR0lqACAzo44t","intent":"threat","at":"2026-12-11T08:01:57.271805Z","roads":["Berdyansk-Mariupl"]},
-{"id":"wxf-e7UvoYozALpPn9qCKFFGThfozuVS","intent":"threat","at":"2026-12-11T08:15:38.988333Z","roads":["Artemovsk-Debalcevo"]}
+{"id":"wxf-e7UvoYozALpPn9qCKFFGThfozuVS","intent":"threat","at":"2026-12-11T08:15:38.988333Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"U-OVfSIFlpc_ENKSPhegmuQZ7YTLAylC","intent":"threat","at":"2026-12-11T08:24:14.159383Z","roads":["Berdyansk-Mariupl"]},
+{"id":"amSUjCfxbgMV0BPIpNz2rJIHITvF8ayF","intent":"threat","at":"2026-12-11T08:25:17.408417Z","roads":["Berdyansk-Mariupl"]},
+{"id":"Y_uJA4B1PjmpGWUuUE5wrzb8Bl0aoCwN","intent":"clear","at":"2026-12-11T08:25:58.431367Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"GP9FX2nerbfCBmvnWaU0oyVJk6fZ_l7I","intent":"clear","at":"2026-12-11T08:26:26.646771Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3673,5 +3677,8 @@
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-11T07:44:52.753Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-11T07:48:47.657Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-11T08:03:47.129Z"},
-{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T08:15:39.537Z"}
+{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T08:15:39.537Z"},
+{"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-11T08:25:58.894Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-11T08:25:58.894Z"},
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-11T08:26:26.972Z"}
 ]}

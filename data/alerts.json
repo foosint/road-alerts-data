@@ -3759,5 +3759,8 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-11T12:34:12.188Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-11T12:36:07.227Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-11T12:36:36.240Z"},
-{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T12:43:41.494Z"}
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T12:43:41.494Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-11T12:46:00.560Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-11T12:46:00.560Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-11T12:46:00.560Z"}
 ]}

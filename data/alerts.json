@@ -1380,7 +1380,11 @@
 {"id":"7Msgl8C9wsedgGZcbAtg8QyOL2y8UdDe","intent":"clear","at":"2026-12-11T05:02:17.152917Z","roads":["Debalcevo-Lugansk"]},
 {"id":"z7dBIKhN0Mb4oM6aeFg3xCy4Q5pbVlHO","intent":"clear","at":"2026-12-11T05:02:21.277824Z","roads":["Shahtersk-Torez"]},
 {"id":"zQP2XawVh8d_MYio_APZc6uBrSEKB21G","intent":"clear","at":"2026-12-11T05:02:44.055718Z","roads":["Debalcevo-Mius"]},
-{"id":"OaNC46X_RkjLNaltWS0xFkyAIGh3v2ij","intent":"clear","at":"2026-12-11T05:02:49.924921Z","roads":["Torez-KrasniyLuch"]}
+{"id":"OaNC46X_RkjLNaltWS0xFkyAIGh3v2ij","intent":"clear","at":"2026-12-11T05:02:49.924921Z","roads":["Torez-KrasniyLuch"]},
+{"id":"jIkc-cZJEMGoT5bXP-Ztbcdlz0FiTn3F","intent":"clear","at":"2026-12-11T05:03:12.767215Z","roads":["Enakievo-Shahtersk"]},
+{"id":"TvVtVScMx6TdJ8JPA7OhfeXFDg0Ow_hS","intent":"clear","at":"2026-12-11T05:03:19.490141Z","roads":["Torez-Kuibyshevo"]},
+{"id":"zZfbN1wZRPW5nbqgQwueeIMw1tkC_CdZ","intent":"clear","at":"2026-12-11T05:03:48.202158Z","roads":["Torez-Mius"]},
+{"id":"gz0U-ZzdjWlXk9-VdWQCJaIxuBkC1Fj_","intent":"threat","at":"2026-12-11T05:05:52.010859Z","roads":["Inzovka-Berdyansk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3581,5 +3585,9 @@
 {"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-11T05:02:17.469Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-11T05:02:21.490Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-11T05:02:44.488Z"},
-{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-11T05:02:50.602Z"}
+{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-11T05:02:50.602Z"},
+{"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-11T05:03:13.504Z"},
+{"road":"Torez-Kuibyshevo","status":"clear","from":"busy","at":"2026-12-11T05:03:20.517Z"},
+{"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-11T05:03:48.521Z"},
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-11T05:05:52.553Z"}
 ]}

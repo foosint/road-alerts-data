@@ -1440,7 +1440,11 @@
 {"id":"bhccQ-rNAGt2yWAvgERwCEydyZ3xcszu","intent":"threat","at":"2026-12-11T11:58:12.518830Z","roads":["Feodosia-Kerch"]},
 {"id":"1DnfwRHYL_u3tDlZzjPcAZ7sbDqKNmT8","intent":"threat","at":"2026-12-11T12:10:31.526602Z","roads":["Debalcevo-Lugansk"]},
 {"id":"QVGzk1yX18EfyMl184isxCbNIiXZ1mGI","intent":"threat","at":"2026-12-11T12:16:31.527683Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"twmxubYka82QSUf9KjduagXVk0DeMw7u","intent":"clear","at":"2026-12-11T12:17:41.272128Z","roads":["Gjankoi-Simferopol"]}
+{"id":"twmxubYka82QSUf9KjduagXVk0DeMw7u","intent":"clear","at":"2026-12-11T12:17:41.272128Z","roads":["Gjankoi-Simferopol"]},
+{"id":"LMYxybtn84HDw_PLc60ShLdgTZZezjxM","intent":"clear","at":"2026-12-11T12:18:17.102102Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"YmPPSuNaoJFGRq36obALT488i7ZDd36g","intent":"clear","at":"2026-12-11T12:18:50.720620Z","roads":["Feodosia-Kerch"]},
+{"id":"wUqSZzH-lti799t0PBRLbCFLhf90PziM","intent":"clear","at":"2026-12-11T12:19:11.555516Z","roads":["Debalcevo-Lugansk"]},
+{"id":"37DsGITkDC0BI-T7Ry_LVYnnkOnvVpNL","intent":"threat","at":"2026-12-11T12:19:49.719286Z","roads":["Melitopl-Prishib"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3743,5 +3747,9 @@
 {"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-11T11:58:13.354Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-11T12:10:31.850Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-11T12:16:31.800Z"},
-{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-11T12:17:41.817Z"}
+{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-11T12:17:41.817Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-11T12:18:17.834Z"},
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-11T12:18:50.931Z"},
+{"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-11T12:19:11.912Z"},
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-11T12:19:49.880Z"}
 ]}

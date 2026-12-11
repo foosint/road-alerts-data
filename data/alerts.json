@@ -1395,7 +1395,8 @@
 {"id":"qQlPloXfwhq7C0Dn7AGzJX9D1XMkuyqO","intent":"threat","at":"2026-12-11T06:15:31.777412Z","roads":["Inzovka-Berdyansk"]},
 {"id":"mZ42azjX6N2tF1zZNZhJ13TFvmWqCUlU","intent":"threat","at":"2026-12-11T06:28:37.194518Z","roads":["Melitopl-Inzovka"]},
 {"id":"npdEW7ol1dVOs43QZBaN9gy7daRl23s8","intent":"threat","at":"2026-12-11T06:29:07.711660Z","roads":["Inzovka-Berdyansk"]},
-{"id":"UtabgKeZOGQLBOzKfRzI_C886435KXsn","intent":"threat","at":"2026-12-11T06:29:21.257877Z","roads":["Berdyansk-Mariupl"]}
+{"id":"UtabgKeZOGQLBOzKfRzI_C886435KXsn","intent":"threat","at":"2026-12-11T06:29:21.257877Z","roads":["Berdyansk-Mariupl"]},
+{"id":"U9sMdcQM7QtzwiYzGCUWsDGz5Gw7h7ZJ","intent":"clear","at":"2026-12-11T07:02:52.880758Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3628,5 +3629,7 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-11T06:15:32.282Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-11T06:28:37.575Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-11T06:43:38.056Z"},
-{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T06:44:08.066Z"}
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-11T06:44:08.066Z"},
+{"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-11T07:02:53.592Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-11T07:02:53.592Z"}
 ]}

@@ -3670,5 +3670,6 @@
 {"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-11T07:44:47.504Z"},
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-11T07:44:49.471Z"},
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-11T07:44:52.753Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-11T07:48:47.657Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-11T07:48:47.657Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-11T08:03:47.129Z"}
 ]}

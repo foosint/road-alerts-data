@@ -1474,7 +1474,10 @@
 {"id":"9p3CUeYRkGMHXjcDPVTDXw1xpNwpxVzI","intent":"threat","at":"2026-12-11T19:19:17.720735Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"-lwlxt0P1hweKtFBuz2mZzmK2cwxsxQF","intent":"threat","at":"2026-12-11T19:21:52.688317Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"y5v4qAG_2gccSYSqBjdh99nNAkPr3TTw","intent":"threat","at":"2026-12-11T19:24:43.795190Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"dk80AaoLzFAlrI7G5KY-cUxgHy2rABB_","intent":"threat","at":"2026-12-11T19:26:30.002754Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"dk80AaoLzFAlrI7G5KY-cUxgHy2rABB_","intent":"threat","at":"2026-12-11T19:26:30.002754Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"gn5GEvw4lVDcN3A4mYQGRsZVA_AL3oRp","intent":"threat","at":"2026-12-11T19:42:50.053421Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"22F5vvq5EE9crD2Q0pFWayVAU3jH1SX_","intent":"threat","at":"2026-12-11T19:42:55.461553Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"MitESxy8VXnHFtUnZJQYXmc0tODNBP08","intent":"clear","at":"2026-12-11T19:44:27.550275Z","roads":["Harcisk-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3824,5 +3827,8 @@
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-11T19:26:00.280Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-11T19:26:00.280Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-11T19:31:00.441Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-11T19:41:30.964Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-11T19:41:30.964Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T19:42:51.015Z"},
+{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T19:42:56.160Z"},
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-11T19:44:28.169Z"}
 ]}

@@ -3806,5 +3806,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-11T17:53:15.895Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-11T17:54:04.914Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-11T17:54:04.914Z"},
-{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-11T18:37:18.976Z"}
+{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-11T18:37:18.976Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-11T18:52:19.209Z"}
 ]}

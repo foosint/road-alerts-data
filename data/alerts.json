@@ -3841,5 +3841,6 @@
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-12T07:40:22.848Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"busy","at":"2026-12-12T07:53:30.154Z"},
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"busy","at":"2026-12-12T07:53:35.192Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-12T17:20:08.352Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-12T17:20:08.352Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-12T18:53:11.727Z"}
 ]}

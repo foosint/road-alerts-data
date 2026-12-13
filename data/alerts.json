@@ -1560,7 +1560,8 @@
 {"id":"BgDpG7tXpYdVuPfCqrBB26XcKyW7Rcq8","intent":"threat","at":"2026-12-13T14:12:47.671010Z","roads":["Doneck-Harcisk"]},
 {"id":"FIlNxm643JAx7qhELv5mGoGcC8_gmkso","intent":"threat","at":"2026-12-13T14:16:44.411697Z","roads":["Doneck-Harcisk"]},
 {"id":"miE9bqE40hIsR4U_0CngXjHyYl8e59AE","intent":"clear","at":"2026-12-13T14:32:33.714051Z","roads":["Gjankoi-Simferopol"]},
-{"id":"LN3WSEDC2cuuZYdK3anRn5GBZqn0geRV","intent":"clear","at":"2026-12-13T14:32:41.314406Z","roads":["Krasnoperekopsk-Simferopol"]}
+{"id":"LN3WSEDC2cuuZYdK3anRn5GBZqn0geRV","intent":"clear","at":"2026-12-13T14:32:41.314406Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"L4jmZuUpF20CVVFGkUJ1jJagnJUvPZpF","intent":"threat","at":"2026-12-13T14:37:01.026122Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4033,5 +4034,7 @@
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-13T14:00:09.581Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-13T14:26:00.261Z"},
 {"road":"Gjankoi-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T14:32:34.448Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T14:32:41.461Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T14:32:41.461Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-13T14:37:01.633Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-13T14:37:01.633Z"}
 ]}

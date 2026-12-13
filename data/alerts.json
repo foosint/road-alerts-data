@@ -3903,5 +3903,7 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-13T07:54:10.220Z"},
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-13T07:58:40.536Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-13T07:59:01.554Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-13T08:08:17.869Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-13T08:08:17.869Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T08:13:40.083Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T08:14:02.094Z"}
 ]}

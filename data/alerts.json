@@ -4092,5 +4092,6 @@
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-13T17:47:43.159Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T17:50:55.353Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T17:51:40.357Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T17:56:06.464Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T17:56:06.464Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-13T18:02:42.635Z"}
 ]}

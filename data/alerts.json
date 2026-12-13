@@ -1490,7 +1490,11 @@
 {"id":"PnellUkIXEjOSVe-20Ey4Dwpgcmo4XHz","intent":"threat","at":"2026-12-13T06:59:43.654385Z","roads":["Inzovka-Berdyansk"]},
 {"id":"VGzmVuYGtjwXPVn0uptY5hQAfPe532V-","intent":"threat","at":"2026-12-13T07:13:45.445119Z","roads":["Inzovka-Berdyansk"]},
 {"id":"1lQd8QX6MiVr44SMq0Q4bIatdz54bOxF","intent":"threat","at":"2026-12-13T07:16:35.844818Z","roads":["Inzovka-Berdyansk"]},
-{"id":"vp_nnl7GSnbuuicWgPtN0eL6k7dDemE0","intent":"threat","at":"2026-12-13T07:18:48.569539Z","roads":["Inzovka-Berdyansk"]}
+{"id":"vp_nnl7GSnbuuicWgPtN0eL6k7dDemE0","intent":"threat","at":"2026-12-13T07:18:48.569539Z","roads":["Inzovka-Berdyansk"]},
+{"id":"s6lJZS2zSqprTBtCtTNoEhZf18qYi9Nl","intent":"threat","at":"2026-12-13T07:22:11.526900Z","roads":["Inzovka-Berdyansk"]},
+{"id":"JiZx7EmVf-DxSlNScAIpKdmvPXot-8Kj","intent":"threat","at":"2026-12-13T07:22:22.357429Z","roads":["Berdyansk-Mariupl"]},
+{"id":"tdE4rXX9t56lXk6bMCUHI6bINIyDK-4I","intent":"threat","at":"2026-12-13T07:22:38.800934Z","roads":["Melitopl-Inzovka"]},
+{"id":"xv89jirvsBXb9Nsvn7565_sM-ZxQm-92","intent":"threat","at":"2026-12-13T07:23:13.399441Z","roads":["Novogrigorovka-Melitopl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3863,5 +3867,8 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-13T05:39:51.252Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T06:41:38.848Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-13T06:56:39.123Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T06:59:44.234Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T06:59:44.234Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-13T07:22:23.098Z"},
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-13T07:22:39.109Z"},
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-13T07:23:14.124Z"}
 ]}

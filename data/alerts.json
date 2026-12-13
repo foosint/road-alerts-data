@@ -1568,7 +1568,10 @@
 {"id":"F9R0MjgngNLX0UrK22CG8X0cwU6QSRVN","intent":"threat","at":"2026-12-13T15:42:38.937759Z","roads":["Melitopl-Veseloe"]},
 {"id":"8sN8ymmKqGtf84NQXJR2nsG3XhEfV4pQ","intent":"threat","at":"2026-12-13T16:06:06.618874Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"1KmO-oTX17csvRVHnbE1hikx3jLQyq8G","intent":"threat","at":"2026-12-13T16:31:09.575906Z","roads":["Melitopl-Veseloe"]},
-{"id":"peUMOxk1ofziXIHtPZGGS1mfqNGwJ8Xx","intent":"threat","at":"2026-12-13T16:34:02.207337Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"peUMOxk1ofziXIHtPZGGS1mfqNGwJ8Xx","intent":"threat","at":"2026-12-13T16:34:02.207337Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"oGbTW8LYc843RioGb7puUSgA7Ptec6XX","intent":"threat","at":"2026-12-13T17:03:07.560256Z","roads":["Gjankoi-Simferopol"]},
+{"id":"2X_1d7PLnUarWjBAX-w_4tbNC3G3eaw3","intent":"threat","at":"2026-12-13T17:03:36.395187Z","roads":["Gjankoi-Simferopol"]},
+{"id":"hexYPu04uPpqv8mroGoGPd_rjWZE8GGx","intent":"threat","at":"2026-12-13T17:03:47.514442Z","roads":["Krasnoperekopsk-Simferopol"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4059,5 +4062,7 @@
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-13T16:31:09.734Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-13T16:34:02.908Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-13T16:46:10.267Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T16:49:02.332Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T16:49:02.332Z"},
+{"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-13T17:03:36.768Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-13T17:03:47.771Z"}
 ]}

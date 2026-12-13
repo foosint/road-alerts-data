@@ -3853,5 +3853,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T05:10:03.258Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-13T05:17:53.551Z"},
 {"road":"Genichesk-Novogrigorovka","status":"busy","from":"neutral","at":"2026-12-13T05:18:32.564Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T05:24:50.790Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T05:24:50.790Z"},
+{"road":"Genichesk-Novogrigorovka","status":"neutral","from":"busy","at":"2026-12-13T05:33:32.127Z"}
 ]}

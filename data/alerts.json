@@ -4036,5 +4036,7 @@
 {"road":"Gjankoi-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T14:32:34.448Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T14:32:41.461Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-13T14:37:01.633Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-13T14:37:01.633Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-13T14:37:01.633Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T14:47:33.916Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T14:47:41.922Z"}
 ]}

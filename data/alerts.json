@@ -3980,5 +3980,7 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-13T11:05:51.356Z"},
 {"road":"Gjankoi-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T11:08:00.408Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"neutral","at":"2026-12-13T11:08:35.464Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-13T11:14:56.604Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-13T11:14:56.604Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T11:23:00.819Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T11:23:35.833Z"}
 ]}

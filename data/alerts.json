@@ -3970,5 +3970,6 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T10:28:18.440Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T10:34:44.558Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T10:36:45.623Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T10:36:53.627Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T10:36:53.627Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-13T10:43:18.864Z"}
 ]}

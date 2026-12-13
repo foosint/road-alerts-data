@@ -1573,7 +1573,10 @@
 {"id":"2X_1d7PLnUarWjBAX-w_4tbNC3G3eaw3","intent":"threat","at":"2026-12-13T17:03:36.395187Z","roads":["Gjankoi-Simferopol"]},
 {"id":"hexYPu04uPpqv8mroGoGPd_rjWZE8GGx","intent":"threat","at":"2026-12-13T17:03:47.514442Z","roads":["Krasnoperekopsk-Simferopol"]},
 {"id":"gKxtbJUrSSosypZ5imSMhn7uyfmeC5V7","intent":"threat","at":"2026-12-13T17:11:13.991176Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"zD7vlrBoVZmq6amlQWQkGxm7vWikXBg7","intent":"threat","at":"2026-12-13T17:16:44.632459Z","roads":["Inzovka-Berdyansk"]}
+{"id":"zD7vlrBoVZmq6amlQWQkGxm7vWikXBg7","intent":"threat","at":"2026-12-13T17:16:44.632459Z","roads":["Inzovka-Berdyansk"]},
+{"id":"KMlJJvuFFKl5S6KqXWVtN3SmrGKDNeZS","intent":"threat","at":"2026-12-13T17:28:29.973047Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"rHwwrISkmzOd39G6nQjeXg2X2RFXByN2","intent":"threat","at":"2026-12-13T17:28:58.886055Z","roads":["Mariupl-Volnovaha"]},
+{"id":"W4j-VLZDeZ4aIqt222Fu03mhTPR9YnFi","intent":"threat","at":"2026-12-13T17:29:03.103340Z","roads":["Berdyansk-Mariupl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4071,5 +4074,8 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-13T17:16:45.454Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T17:18:36.405Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-13T17:18:48.413Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T17:26:14.598Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-13T17:26:14.598Z"},
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-13T17:28:30.678Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-13T17:28:59.941Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-13T17:29:04.141Z"}
 ]}

@@ -4043,5 +4043,8 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-13T14:47:41.922Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-13T14:58:21.166Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-13T15:04:58.294Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-13T15:19:29.659Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-13T15:19:29.659Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-13T15:33:29.043Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-13T15:33:29.043Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-13T15:34:30.044Z"}
 ]}

@@ -1496,7 +1496,8 @@
 {"id":"tdE4rXX9t56lXk6bMCUHI6bINIyDK-4I","intent":"threat","at":"2026-12-13T07:22:38.800934Z","roads":["Melitopl-Inzovka"]},
 {"id":"xv89jirvsBXb9Nsvn7565_sM-ZxQm-92","intent":"threat","at":"2026-12-13T07:23:13.399441Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"NQ3EwDusFzzPHsbXMOcbPeUKW3HZEw_j","intent":"threat","at":"2026-12-13T07:24:27.639840Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"4lawiL8KgSo6vcoUzFSzotyRixsGCxs5","intent":"threat","at":"2026-12-13T07:24:44.546460Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"4lawiL8KgSo6vcoUzFSzotyRixsGCxs5","intent":"threat","at":"2026-12-13T07:24:44.546460Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"NRndVJYtLtPzRdo_clzU_na0fIUZN1XX","intent":"clear","at":"2026-12-13T07:38:41.175391Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -3873,5 +3874,10 @@
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-13T07:22:23.098Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-13T07:22:39.109Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-13T07:23:14.124Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-13T07:24:45.210Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-13T07:24:45.210Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-13T07:37:12.509Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-13T07:37:22.511Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-13T07:37:39.522Z"},
+{"road":"Doneck-Panteleimonovka","status":"clear","from":"neutral","at":"2026-12-13T07:38:41.563Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"neutral","at":"2026-12-13T07:38:41.563Z"}
 ]}

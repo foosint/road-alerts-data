@@ -4156,5 +4156,7 @@
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-14T02:26:00.625Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-14T03:45:57.757Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-14T03:47:52.980Z"},
-{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-14T03:48:01.985Z"}
+{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-14T03:48:01.985Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-14T03:48:01.985Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-14T04:02:53.258Z"}
 ]}

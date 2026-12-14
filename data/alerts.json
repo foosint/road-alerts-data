@@ -1606,7 +1606,13 @@
 {"id":"-dHvQn9X8ZRIQUcN7h7PbKqayQ-yVEgk","intent":"threat","at":"2026-12-14T03:48:01.471066Z","roads":["Berdyansk-Tokmak"]},
 {"id":"pgoOVF7pVSeO0CxW8PM03Upqvj-qHoxh","intent":"threat","at":"2026-12-14T03:59:11.870971Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"rHHBQc_IGgqQkrhP15kBtBV3KXz0Uzgc","intent":"threat","at":"2026-12-14T04:23:03.298876Z","roads":["Debalcevo-Lugansk"]},
-{"id":"yYGrq1x9UdU5K5TdGCoCEjHvY9ujSS4D","intent":"clear","at":"2026-12-14T05:39:36.273097Z","roads":["Debalcevo-Lugansk"]}
+{"id":"yYGrq1x9UdU5K5TdGCoCEjHvY9ujSS4D","intent":"clear","at":"2026-12-14T05:39:36.273097Z","roads":["Debalcevo-Lugansk"]},
+{"id":"NFhCiDzIaspKINL-XjwhfNpuleUzmvIn","intent":"threat","at":"2026-12-14T06:40:40.622041Z","roads":["Gjankoi-Simferopol"]},
+{"id":"SZDFOCf0Pbp8wfC1ni5tFSAsIBW53BDm","intent":"threat","at":"2026-12-14T06:41:02.558003Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"CmzMLjUdijHYNXgz35kexAP_tx3KoJcH","intent":"threat","at":"2026-12-14T06:41:16.560006Z","roads":["Simferopol-Alyshta"]},
+{"id":"CULSsPCHcrBLO8fqmMptyIEr4mvgyVWG","intent":"threat","at":"2026-12-14T06:41:22.965757Z","roads":["Evpatoria-Simferopol"]},
+{"id":"GvVhKe56McVShsqZXGhNMME2fYh9KpxQ","intent":"threat","at":"2026-12-14T06:41:29.026104Z","roads":["Simferopol-Sevastopol"]},
+{"id":"2uO8qmuDkwphuvQDrdvVtdzF4NAHoTcx","intent":"threat","at":"2026-12-14T06:41:33.681875Z","roads":["Sevastopol-Yalta"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4164,5 +4170,11 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-14T04:14:12.757Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-14T04:23:04.100Z"},
 {"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-14T05:39:37.034Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-14T05:54:36.502Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-14T05:54:36.502Z"},
+{"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-14T06:40:41.084Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-14T06:41:03.101Z"},
+{"road":"Simferopol-Alyshta","status":"busy","from":"neutral","at":"2026-12-14T06:41:17.095Z"},
+{"road":"Evpatoria-Simferopol","status":"busy","from":"neutral","at":"2026-12-14T06:41:23.191Z"},
+{"road":"Simferopol-Sevastopol","status":"busy","from":"neutral","at":"2026-12-14T06:41:29.199Z"},
+{"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-14T06:41:34.153Z"}
 ]}

@@ -4234,5 +4234,6 @@
 {"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-14T11:38:49.654Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-14T11:41:49.807Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-14T11:46:00.937Z"},
-{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-14T11:46:00.937Z"}
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-14T11:46:00.937Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-14T12:11:00.460Z"}
 ]}

@@ -4229,5 +4229,6 @@
 {"road":"Simferopol-Sevastopol","status":"busy","from":"neutral","at":"2026-12-14T09:06:16.186Z"},
 {"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-14T09:06:22.185Z"},
 {"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-14T11:12:45.767Z"},
-{"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-14T11:23:49.211Z"}
+{"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-14T11:23:49.211Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-14T11:38:49.654Z"}
 ]}

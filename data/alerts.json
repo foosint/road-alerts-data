@@ -4163,5 +4163,6 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-14T04:02:53.258Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-14T04:14:12.757Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-14T04:23:04.100Z"},
-{"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-14T05:39:37.034Z"}
+{"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-14T05:39:37.034Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-14T05:54:36.502Z"}
 ]}

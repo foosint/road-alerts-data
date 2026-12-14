@@ -4212,5 +4212,6 @@
 {"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-14T08:46:11.796Z"},
 {"road":"Evpatoria-Simferopol","status":"neutral","from":"clear","at":"2026-12-14T08:46:40.807Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-14T08:47:09.849Z"},
-{"road":"Simferopol-Sevastopol","status":"neutral","from":"clear","at":"2026-12-14T08:47:38.836Z"}
+{"road":"Simferopol-Sevastopol","status":"neutral","from":"clear","at":"2026-12-14T08:47:38.836Z"},
+{"road":"Sevastopol-Yalta","status":"neutral","from":"clear","at":"2026-12-14T08:48:09.847Z"}
 ]}

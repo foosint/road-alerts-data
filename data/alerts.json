@@ -1635,7 +1635,13 @@
 {"id":"KxvoXTkJGu3LrPP_VuLPr5ZB5cdWV1Hd","intent":"threat","at":"2026-12-14T11:12:45.038982Z","roads":["Debalcevo-Mius"]},
 {"id":"8n6zSiBrvHvEQZpw0t268zWehc-8hyPq","intent":"clear","at":"2026-12-14T11:23:48.698755Z","roads":["Debalcevo-Mius"]},
 {"id":"QVlTanlDuVOB1k9RSStZsws2SMBJxjY8","intent":"threat","at":"2026-12-14T11:41:48.986719Z","roads":["Debalcevo-Lugansk"]},
-{"id":"dvrMCNe2LAPrcoq1ARoWm_m08L8K_mYC","intent":"clear","at":"2026-12-14T12:31:05.896899Z","roads":["Debalcevo-Lugansk"]}
+{"id":"dvrMCNe2LAPrcoq1ARoWm_m08L8K_mYC","intent":"clear","at":"2026-12-14T12:31:05.896899Z","roads":["Debalcevo-Lugansk"]},
+{"id":"09T3A1V31WErJ2my1aM0z6a5DXvengYR","intent":"clear","at":"2026-12-14T14:09:12.892331Z","roads":["Gjankoi-Simferopol"]},
+{"id":"f85HqWpvGl6QHImjc6p8hhGPV7JmgLA_","intent":"clear","at":"2026-12-14T14:09:53.602046Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"AW1tyrdMHiwJiiQXVHE9OaEetYp9g3Gz","intent":"clear","at":"2026-12-14T14:10:26.274858Z","roads":["Simferopol-Alyshta"]},
+{"id":"TTXD1jGokQaiCg4ZdQtmVZMqsk5C5SaF","intent":"clear","at":"2026-12-14T14:10:54.473900Z","roads":["Evpatoria-Simferopol"]},
+{"id":"zM5Qyco9IspFU2wGJcltxe4m1vFx8xqP","intent":"clear","at":"2026-12-14T14:11:22.773333Z","roads":["Simferopol-Sevastopol"]},
+{"id":"uTYsbaCsnAI7UfxTCITMq2MyJhEV5ORd","intent":"clear","at":"2026-12-14T14:11:50.769349Z","roads":["Sevastopol-Yalta"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4244,5 +4250,11 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-14T14:06:00.495Z"},
 {"road":"Sevastopol-Yalta","status":"neutral","from":"busy","at":"2026-12-14T14:06:00.495Z"},
 {"road":"Simferopol-Alyshta","status":"neutral","from":"busy","at":"2026-12-14T14:06:00.495Z"},
-{"road":"Simferopol-Sevastopol","status":"neutral","from":"busy","at":"2026-12-14T14:06:00.495Z"}
+{"road":"Simferopol-Sevastopol","status":"neutral","from":"busy","at":"2026-12-14T14:06:00.495Z"},
+{"road":"Gjankoi-Simferopol","status":"clear","from":"neutral","at":"2026-12-14T14:09:13.582Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"neutral","at":"2026-12-14T14:09:54.588Z"},
+{"road":"Simferopol-Alyshta","status":"clear","from":"neutral","at":"2026-12-14T14:10:26.592Z"},
+{"road":"Evpatoria-Simferopol","status":"clear","from":"neutral","at":"2026-12-14T14:10:54.644Z"},
+{"road":"Simferopol-Sevastopol","status":"clear","from":"neutral","at":"2026-12-14T14:11:23.627Z"},
+{"road":"Sevastopol-Yalta","status":"clear","from":"neutral","at":"2026-12-14T14:11:51.739Z"}
 ]}

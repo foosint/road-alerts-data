@@ -4192,5 +4192,8 @@
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-14T08:04:53.614Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-14T08:04:53.614Z"},
 {"road":"Artemovsk-Debalcevo","status":"clear","from":"busy","at":"2026-12-14T08:05:32.619Z"},
-{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-14T08:14:21.825Z"}
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-14T08:14:21.825Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-14T08:19:52.959Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-14T08:19:52.959Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-12-14T08:20:33.081Z"}
 ]}

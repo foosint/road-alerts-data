@@ -4294,5 +4294,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-15T08:55:55.163Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-15T08:56:10.096Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-15T08:56:39.111Z"},
-{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-15T09:05:57.329Z"}
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-15T09:05:57.329Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-15T09:11:39.442Z"}
 ]}

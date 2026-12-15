@@ -1646,7 +1646,9 @@
 {"id":"rB8dUKmjVysNjKnn5Q9sKO4T76cOBMlc","intent":"threat","at":"2026-12-15T00:03:32.418630Z","roads":["Krasnoperekopsk-Simferopol"]},
 {"id":"MG1CwGywRgY1kaxVSFbIFQWxP2s12sG-","intent":"clear","at":"2026-12-15T01:32:33.376454Z","roads":["Gjankoi-Simferopol"]},
 {"id":"dpg1i5ZZ-NEmanNoVWFdo-0qV0aq6OaN","intent":"clear","at":"2026-12-15T01:33:16.579458Z","roads":["Krasnoperekopsk-Simferopol"]},
-{"id":"Us0vCi70GDxyV1A7LIs5eZ7q298NQC2T","intent":"threat","at":"2026-12-15T06:41:16.451364Z","roads":["Chongar-Gjankoi","Genichesk-Chongar","Novotroickoe-Genichesk"]}
+{"id":"Us0vCi70GDxyV1A7LIs5eZ7q298NQC2T","intent":"threat","at":"2026-12-15T06:41:16.451364Z","roads":["Chongar-Gjankoi","Genichesk-Chongar","Novotroickoe-Genichesk"]},
+{"id":"FC9_y-hbKHSLBL4u1RcsAZp3guVTGkAM","intent":"threat","at":"2026-12-15T07:31:02.483110Z","roads":["Harcisk-Shahtersk"]},
+{"id":"Ip2F39EEGmKi53GSJqDNCbw5sLZIstZx","intent":"threat","at":"2026-12-15T07:31:16.576745Z","roads":["Shahtersk-Torez"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4277,5 +4279,7 @@
 {"road":"Novotroickoe-Genichesk","status":"busy","from":"neutral","at":"2026-12-15T06:41:17.022Z"},
 {"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"},
 {"road":"Genichesk-Chongar","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"},
-{"road":"Novotroickoe-Genichesk","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"}
+{"road":"Novotroickoe-Genichesk","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T07:31:03.304Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T07:31:17.338Z"}
 ]}

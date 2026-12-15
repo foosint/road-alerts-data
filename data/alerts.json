@@ -4390,5 +4390,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T17:20:59.027Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-15T17:38:51.339Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T17:43:33.461Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-15T17:45:08.633Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-15T17:45:08.633Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-15T18:00:27.072Z"}
 ]}

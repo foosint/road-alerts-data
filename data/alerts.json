@@ -4274,5 +4274,8 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-15T01:33:56.620Z"},
 {"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-15T06:41:17.022Z"},
 {"road":"Genichesk-Chongar","status":"busy","from":"neutral","at":"2026-12-15T06:41:17.022Z"},
-{"road":"Novotroickoe-Genichesk","status":"busy","from":"neutral","at":"2026-12-15T06:41:17.022Z"}
+{"road":"Novotroickoe-Genichesk","status":"busy","from":"neutral","at":"2026-12-15T06:41:17.022Z"},
+{"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"},
+{"road":"Genichesk-Chongar","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"},
+{"road":"Novotroickoe-Genichesk","status":"neutral","from":"busy","at":"2026-12-15T06:56:17.372Z"}
 ]}

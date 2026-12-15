@@ -4305,5 +4305,6 @@
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T09:15:36.521Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T09:15:55.577Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-15T09:16:31.531Z"},
-{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T09:17:59.608Z"}
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T09:17:59.608Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-15T09:27:59.864Z"}
 ]}

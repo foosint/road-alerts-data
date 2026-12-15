@@ -1665,7 +1665,9 @@
 {"id":"vfKN45RmvLuwffohH7LmTaNy5skHruPN","intent":"threat","at":"2026-12-15T10:20:50.605075Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"jJEWyz2SsMGa4EeSknc9zL2MR-bdnNkm","intent":"clear","at":"2026-12-15T10:56:57.542088Z","roads":["Harcisk-Shahtersk"]},
 {"id":"9Pqn2MCe1BAsdEl1FGpTm1IyIF072Z-N","intent":"clear","at":"2026-12-15T10:56:59.802184Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
-{"id":"3aehcMUgJyST6QtOkIOV9Vwk-F2uFuEo","intent":"clear","at":"2026-12-15T10:57:27.385725Z","roads":["Doneck-Harcisk"]}
+{"id":"3aehcMUgJyST6QtOkIOV9Vwk-F2uFuEo","intent":"clear","at":"2026-12-15T10:57:27.385725Z","roads":["Doneck-Harcisk"]},
+{"id":"XMABn4NiH4ycYTnQpbCL95jsnGxr3xRg","intent":"threat","at":"2026-12-15T11:25:48.231388Z","roads":["Doneck-Harcisk"]},
+{"id":"sjp5_QzAF3Z4EGOVMzbu2_JoFf16_T3T","intent":"clear","at":"2026-12-15T11:26:15.895217Z","roads":["Harcisk-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4327,5 +4329,9 @@
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-15T10:57:00.329Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-15T10:57:28.449Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-15T11:11:57.703Z"},
-{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-15T11:12:27.738Z"}
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-15T11:12:27.738Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-15T11:25:49.111Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-15T11:26:00.138Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-15T11:26:00.138Z"},
+{"road":"Harcisk-Shahtersk","status":"clear","from":"neutral","at":"2026-12-15T11:26:16.200Z"}
 ]}

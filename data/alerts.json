@@ -1654,7 +1654,11 @@
 {"id":"T3GHvKdd25yu4i9Qyq96FIt0q2KXz047","intent":"threat","at":"2026-12-15T08:55:54.897585Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"Tywsg692X7kl8wdCwjNjSZmZ-scYslhs","intent":"threat","at":"2026-12-15T08:56:38.907152Z","roads":["Inzovka-Berdyansk"]},
 {"id":"ng_ho0zDrtYboL9L93iDTL45yHc1v3EO","intent":"threat","at":"2026-12-15T09:05:56.378347Z","roads":["Doneck-Harcisk"]},
-{"id":"z_U9tDbjD4e3Efz0BfX-d5mw1VMz6LiL","intent":"threat","at":"2026-12-15T09:12:59.052020Z","roads":["Inzovka-Berdyansk"]}
+{"id":"z_U9tDbjD4e3Efz0BfX-d5mw1VMz6LiL","intent":"threat","at":"2026-12-15T09:12:59.052020Z","roads":["Inzovka-Berdyansk"]},
+{"id":"amZNklm8xrCMLmKxsz6qNEXb_RSnyh2m","intent":"threat","at":"2026-12-15T09:15:35.552846Z","roads":["Harcisk-Shahtersk"]},
+{"id":"iz8zz64F3jyi2G3mxuABCQRwhvlrsyd3","intent":"threat","at":"2026-12-15T09:15:55.361211Z","roads":["Shahtersk-Torez"]},
+{"id":"WgD9QIPFdpjSNrWQ8Qd5aV1pY3g17lct","intent":"threat","at":"2026-12-15T09:16:30.567728Z","roads":["Torez-KrasniyLuch"]},
+{"id":"d_AbxV486i8sAIC-463wrQMUWeaUmnPf","intent":"threat","at":"2026-12-15T09:17:59.421551Z","roads":["Enakievo-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4297,5 +4301,9 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-15T08:56:39.111Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-15T09:05:57.329Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-15T09:11:39.442Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-15T09:12:59.473Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-15T09:12:59.473Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T09:15:36.521Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T09:15:55.577Z"},
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-15T09:16:31.531Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T09:17:59.608Z"}
 ]}

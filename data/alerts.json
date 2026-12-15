@@ -4314,5 +4314,8 @@
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-15T10:12:39.131Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-15T10:13:08.150Z"},
 {"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-15T10:14:47.267Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T10:20:51.378Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T10:20:51.378Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-15T10:27:39.630Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-15T10:28:08.638Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-15T10:29:46.676Z"}
 ]}

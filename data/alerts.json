@@ -4360,5 +4360,6 @@
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-15T13:12:22.813Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-15T13:12:51.821Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-15T13:13:20.831Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T13:55:07.945Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-15T13:55:07.945Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-15T14:28:41.674Z"}
 ]}

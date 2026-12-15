@@ -1671,7 +1671,11 @@
 {"id":"S2PVF9ZI4B1LUz0wCpB9mN-cDoTvBhGv","intent":"threat","at":"2026-12-15T11:30:23.460401Z","roads":["Harcisk-Shahtersk"]},
 {"id":"cjMgsHn_rNz6SLE0EWMp4Ub3Dg8b5rSH","intent":"threat","at":"2026-12-15T12:01:09.442299Z","roads":["Harcisk-Shahtersk"]},
 {"id":"bswv947FF717Z4EVTs60a0-m2sPXFtzd","intent":"threat","at":"2026-12-15T12:01:25.254026Z","roads":["Enakievo-Shahtersk"]},
-{"id":"gSGn68QqA6A8UEMo4hktinmg1vVG2YQA","intent":"threat","at":"2026-12-15T12:01:40.851250Z","roads":["Shahtersk-Torez"]}
+{"id":"gSGn68QqA6A8UEMo4hktinmg1vVG2YQA","intent":"threat","at":"2026-12-15T12:01:40.851250Z","roads":["Shahtersk-Torez"]},
+{"id":"1sBeKWFQvBknGVQqGalE8jMFme3HekuH","intent":"clear","at":"2026-12-15T12:57:02.970529Z","roads":["Doneck-Harcisk"]},
+{"id":"rJR8eWdPs_1xHqmoakhrA223jb3I23Wk","intent":"clear","at":"2026-12-15T12:57:22.221116Z","roads":["Enakievo-Shahtersk"]},
+{"id":"0wF-c_GjoucgKjs_vGcxOC0BIto0kld1","intent":"clear","at":"2026-12-15T12:57:51.670715Z","roads":["Harcisk-Shahtersk"]},
+{"id":"Ia68TV3j6nixstvUPv7oL6Q8OJ8cdCyg","intent":"clear","at":"2026-12-15T12:58:20.052059Z","roads":["Shahtersk-Torez"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4342,5 +4346,9 @@
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-15T11:45:23.546Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T12:01:09.963Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T12:01:25.972Z"},
-{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T12:01:41.032Z"}
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T12:01:41.032Z"},
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-15T12:57:03.516Z"},
+{"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-15T12:57:22.474Z"},
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-15T12:57:52.663Z"},
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-15T12:58:20.502Z"}
 ]}

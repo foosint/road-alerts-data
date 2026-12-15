@@ -1650,7 +1650,9 @@
 {"id":"FC9_y-hbKHSLBL4u1RcsAZp3guVTGkAM","intent":"threat","at":"2026-12-15T07:31:02.483110Z","roads":["Harcisk-Shahtersk"]},
 {"id":"Ip2F39EEGmKi53GSJqDNCbw5sLZIstZx","intent":"threat","at":"2026-12-15T07:31:16.576745Z","roads":["Shahtersk-Torez"]},
 {"id":"FSVJ87J_jF_1H3SzMrSrw4sxUsfeUAfL","intent":"clear","at":"2026-12-15T08:40:29.386063Z","roads":["Harcisk-Shahtersk"]},
-{"id":"4gfgQBhASPyBSYEobNZ3WuVUMf7UCMg4","intent":"clear","at":"2026-12-15T08:41:09.751080Z","roads":["Shahtersk-Torez"]}
+{"id":"4gfgQBhASPyBSYEobNZ3WuVUMf7UCMg4","intent":"clear","at":"2026-12-15T08:41:09.751080Z","roads":["Shahtersk-Torez"]},
+{"id":"T3GHvKdd25yu4i9Qyq96FIt0q2KXz047","intent":"threat","at":"2026-12-15T08:55:54.897585Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
+{"id":"Tywsg692X7kl8wdCwjNjSZmZ-scYslhs","intent":"threat","at":"2026-12-15T08:56:38.907152Z","roads":["Inzovka-Berdyansk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4285,5 +4287,10 @@
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-15T07:31:03.304Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-15T07:31:17.338Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-15T08:40:29.705Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-15T08:41:10.731Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-15T08:41:10.731Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-15T08:55:30.064Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-15T08:55:55.163Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-15T08:55:55.163Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-15T08:56:10.096Z"},
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-15T08:56:39.111Z"}
 ]}

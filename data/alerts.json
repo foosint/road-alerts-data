@@ -4515,5 +4515,6 @@
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-16T08:31:24.517Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-16T08:31:24.517Z"},
 {"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-16T09:18:04.772Z"},
-{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-16T10:07:10.659Z"}
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-16T10:07:10.659Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-16T10:26:00.277Z"}
 ]}

@@ -4546,5 +4546,6 @@
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-16T13:22:42.249Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-16T20:01:46.186Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-16T20:16:45.835Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-16T20:47:51.601Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-16T20:47:51.601Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-16T21:40:50.280Z"}
 ]}

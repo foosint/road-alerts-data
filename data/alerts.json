@@ -4543,5 +4543,6 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-16T13:13:29.037Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-16T13:22:10.239Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-16T13:22:42.249Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-16T20:01:46.186Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-16T20:01:46.186Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-16T20:16:45.835Z"}
 ]}

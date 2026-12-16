@@ -4416,5 +4416,6 @@
 {"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-15T22:30:55.070Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"neutral","at":"2026-12-15T22:45:06.439Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-15T23:06:00.064Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-16T02:18:00.239Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-16T02:18:00.239Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-16T02:33:00.657Z"}
 ]}

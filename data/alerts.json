@@ -4825,5 +4825,6 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-17T21:26:23.801Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-17T21:46:00.388Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"neutral","at":"2026-12-17T22:51:57.370Z"},
-{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-17T23:06:00.921Z"}
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-17T23:06:00.921Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"busy","at":"2026-12-17T23:26:00.697Z"}
 ]}

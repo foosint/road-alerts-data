@@ -4769,5 +4769,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-17T17:53:43.869Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-17T17:57:05.951Z"},
 {"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-17T17:58:30.040Z"},
-{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-17T17:59:32.062Z"}
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-17T17:59:32.062Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-17T18:07:00.159Z"}
 ]}

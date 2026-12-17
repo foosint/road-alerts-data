@@ -4734,5 +4734,15 @@
 {"road":"Sydak-Feodosia","status":"clear","from":"busy","at":"2026-12-17T16:53:05.755Z"},
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-17T16:53:32.643Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-17T16:59:34.885Z"},
-{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-17T17:01:47.970Z"}
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-17T17:01:47.970Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-17T17:05:16.028Z"},
+{"road":"Belogorsk-Feodosia","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Djankoi-Feodosia","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Evpatoria-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"}
 ]}

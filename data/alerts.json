@@ -4586,5 +4586,7 @@
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-17T07:40:01.645Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-17T07:40:12.618Z"},
 {"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-17T08:17:35.804Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-17T08:17:42.803Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-17T08:17:42.803Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T08:46:00.462Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T08:46:00.462Z"}
 ]}

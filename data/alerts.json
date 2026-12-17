@@ -4623,5 +4623,7 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-17T11:29:56.818Z"},
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-17T11:37:28.072Z"},
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-17T11:42:01.206Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-17T11:42:01.206Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-17T11:42:01.206Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-17T11:57:00.640Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-17T11:57:00.640Z"}
 ]}

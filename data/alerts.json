@@ -4744,5 +4744,7 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
 {"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
 {"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
-{"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"}
+{"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-17T17:06:00.159Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-17T17:14:34.383Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-17T17:14:41.383Z"}
 ]}

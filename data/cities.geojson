@@ -589,6 +589,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Taman",
+    "name": "Тамань",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.719133,
+     45.215865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Telmanovo",
     "name": "Тельманово",
     "overridden": true

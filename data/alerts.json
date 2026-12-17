@@ -1780,7 +1780,9 @@
 {"id":"iaLpcTMIONgnDnrzdfTUYUk3gZlSt8YN","intent":"threat","at":"2026-12-17T10:01:44.801905Z","roads":["Feodosia-Kerch"]},
 {"id":"vKc_etAdIhRTM7iVYLB8QFmtq3pybTqH","intent":"threat","at":"2026-12-17T10:45:40.750005Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]},
 {"id":"3_ZQupwRAAaJLeAn7jvq3YKr8Q2g4JoC","intent":"clear","at":"2026-12-17T11:04:38.133922Z","roads":["Gjankoi-Simferopol"]},
-{"id":"T_yzDvWbeLe8gotTt0BmIZ-O8pK0f1AA","intent":"clear","at":"2026-12-17T11:05:07.050999Z","roads":["Krasnoperekopsk-Simferopol"]}
+{"id":"T_yzDvWbeLe8gotTt0BmIZ-O8pK0f1AA","intent":"clear","at":"2026-12-17T11:05:07.050999Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"qgvGmw8easW1V5blmBqz8u6WoSIXi6Dj","intent":"threat","at":"2026-12-17T11:14:32.710982Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"YmGC_NG9KbmYyjZ-RCV29kJ32k2Tarib","intent":"threat","at":"2026-12-17T11:14:56.497809Z","roads":["Berdyansk-Mariupl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4610,5 +4612,7 @@
 {"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-17T11:04:38.904Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-17T11:05:07.927Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-17T11:06:00.955Z"},
-{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-17T11:06:00.955Z"}
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-17T11:06:00.955Z"},
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T11:14:33.222Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-17T11:14:57.231Z"}
 ]}

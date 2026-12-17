@@ -4643,5 +4643,6 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-17T13:03:40.302Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-17T13:10:59.510Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-17T13:11:24.550Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-17T13:37:17.267Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-17T13:37:17.267Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-17T13:52:17.672Z"}
 ]}

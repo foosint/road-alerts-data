@@ -4700,5 +4700,6 @@
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-17T15:02:22.692Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T15:06:24.735Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-17T15:21:24.168Z"},
-{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-17T15:57:21.130Z"}
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-17T15:57:21.130Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-17T16:12:21.544Z"}
 ]}

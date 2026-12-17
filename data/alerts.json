@@ -4733,5 +4733,6 @@
 {"road":"Belogorsk-Feodosia","status":"clear","from":"busy","at":"2026-12-17T16:52:35.651Z"},
 {"road":"Sydak-Feodosia","status":"clear","from":"busy","at":"2026-12-17T16:53:05.755Z"},
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-17T16:53:32.643Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-17T16:59:34.885Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-17T16:59:34.885Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-17T17:01:47.970Z"}
 ]}

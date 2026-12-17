@@ -1802,7 +1802,9 @@
 {"id":"xypA9Tt7zztf6iB3iq_ZAaOQL_2Bc6ha","intent":"threat","at":"2026-12-17T14:20:42.776459Z","roads":["Melitopl-Inzovka"]},
 {"id":"nVolMOBagVr2tmzyfEqjI-qpFYmdU4VV","intent":"threat","at":"2026-12-17T14:25:32.011306Z","roads":["Melitopl-Inzovka"]},
 {"id":"saqj2Zzk8SgXu41cVGSKfSu_b38msal6","intent":"threat","at":"2026-12-17T14:26:03.489965Z","roads":["Doneck-Harcisk"]},
-{"id":"CLC65QEnc7JcTa2_8k25IQN4vrofNqmA","intent":"threat","at":"2026-12-17T14:27:00.340606Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"CLC65QEnc7JcTa2_8k25IQN4vrofNqmA","intent":"threat","at":"2026-12-17T14:27:00.340606Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"qtKRJM5ahbxGhMbTJmPes86uJmhg7Chc","intent":"threat","at":"2026-12-17T14:32:05.330599Z","roads":["Simferopol-Alyshta"]},
+{"id":"_HkUMsBzwZBq9njFtgz-UU5wttmLOYNE","intent":"threat","at":"2026-12-17T14:32:11.611238Z","roads":["Simferopol-Belogorsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4662,5 +4664,7 @@
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-17T14:08:53.105Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-17T14:26:00.551Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"clear","at":"2026-12-17T14:26:03.568Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T14:27:00.567Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T14:27:00.567Z"},
+{"road":"Simferopol-Alyshta","status":"busy","from":"neutral","at":"2026-12-17T14:32:05.709Z"},
+{"road":"Simferopol-Belogorsk","status":"busy","from":"neutral","at":"2026-12-17T14:32:11.760Z"}
 ]}

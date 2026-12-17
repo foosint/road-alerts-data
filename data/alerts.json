@@ -1845,7 +1845,10 @@
 {"id":"S5FF3LUAsgw6RgbsVFBSMJ3ipvemVQTk","intent":"threat","at":"2026-12-17T17:27:53.357855Z","roads":["Melitopl-Veseloe"]},
 {"id":"yzipVb77YzmttnPLkJgmbyfNPwsr3SKN","intent":"threat","at":"2026-12-17T17:34:23.560428Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"eTLhh3uf6TpW1s3Mf4DF-edLVDjrHX8N","intent":"threat","at":"2026-12-17T17:35:06.293871Z","roads":["Novogrigorovka-Melitopl"]},
-{"id":"N_AENN2SO2ydCfCdidUIl3fhsW15u7vt","intent":"threat","at":"2026-12-17T17:38:42.977125Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"N_AENN2SO2ydCfCdidUIl3fhsW15u7vt","intent":"threat","at":"2026-12-17T17:38:42.977125Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"dxzDwVF-ul2os9IJykJwyDs8F4ByC1an","intent":"threat","at":"2026-12-17T17:42:09.631180Z","roads":["Melitopol-Molochansk"]},
+{"id":"ahCSrPnBb0FR_XNt0Ov2EcuA__XYy0it","intent":"threat","at":"2026-12-17T17:43:29.453329Z","roads":["Melitopol-Molochansk"]},
+{"id":"VBJ6JP9NZPL_1X5nU5Ii0WFXwmcbIMyI","intent":"threat","at":"2026-12-17T17:44:31.661462Z","roads":["Melitopl-Prishib"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4756,5 +4759,8 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-17T17:14:34.383Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-17T17:14:41.383Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T17:19:10.600Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-17T17:21:22.640Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-17T17:21:22.640Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-17T17:42:53.428Z"},
+{"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-17T17:43:30.439Z"},
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-17T17:44:32.463Z"}
 ]}

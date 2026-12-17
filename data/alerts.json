@@ -1804,7 +1804,12 @@
 {"id":"saqj2Zzk8SgXu41cVGSKfSu_b38msal6","intent":"threat","at":"2026-12-17T14:26:03.489965Z","roads":["Doneck-Harcisk"]},
 {"id":"CLC65QEnc7JcTa2_8k25IQN4vrofNqmA","intent":"threat","at":"2026-12-17T14:27:00.340606Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"qtKRJM5ahbxGhMbTJmPes86uJmhg7Chc","intent":"threat","at":"2026-12-17T14:32:05.330599Z","roads":["Simferopol-Alyshta"]},
-{"id":"_HkUMsBzwZBq9njFtgz-UU5wttmLOYNE","intent":"threat","at":"2026-12-17T14:32:11.611238Z","roads":["Simferopol-Belogorsk"]}
+{"id":"_HkUMsBzwZBq9njFtgz-UU5wttmLOYNE","intent":"threat","at":"2026-12-17T14:32:11.611238Z","roads":["Simferopol-Belogorsk"]},
+{"id":"NLPiLUtJhhW-Vl1GvP01dSKcl7B7_U9C","intent":"threat","at":"2026-12-17T14:33:11.214601Z","roads":["Evpatoria-Simferopol"]},
+{"id":"_gffeaXr3Ssnynx9NSmKAJIEXnRGJwMM","intent":"threat","at":"2026-12-17T14:33:18.847362Z","roads":["Djankoi-Feodosia"]},
+{"id":"_CIJ9HQX7hAElwF6Z_i-mdIjTusmwiyG","intent":"threat","at":"2026-12-17T14:33:23.231043Z","roads":["Belogorsk-Feodosia"]},
+{"id":"c3xQvGyuwXLbJZ2K3IBHuQceesckBYnQ","intent":"threat","at":"2026-12-17T14:33:29.811332Z","roads":["Sydak-Feodosia"]},
+{"id":"5wS98CaFqCWuVda_o_5RI-FmIqUGPAm-","intent":"threat","at":"2026-12-17T14:34:00.216412Z","roads":["Feodosia-Kerch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4666,5 +4671,10 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"clear","at":"2026-12-17T14:26:03.568Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-17T14:27:00.567Z"},
 {"road":"Simferopol-Alyshta","status":"busy","from":"neutral","at":"2026-12-17T14:32:05.709Z"},
-{"road":"Simferopol-Belogorsk","status":"busy","from":"neutral","at":"2026-12-17T14:32:11.760Z"}
+{"road":"Simferopol-Belogorsk","status":"busy","from":"neutral","at":"2026-12-17T14:32:11.760Z"},
+{"road":"Evpatoria-Simferopol","status":"busy","from":"neutral","at":"2026-12-17T14:33:11.746Z"},
+{"road":"Djankoi-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:19.742Z"},
+{"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:23.814Z"},
+{"road":"Sydak-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:30.733Z"},
+{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-17T14:34:00.739Z"}
 ]}

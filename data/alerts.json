@@ -4776,5 +4776,11 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-17T18:07:00.159Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-17T18:14:55.417Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-17T18:26:33.734Z"},
-{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-17T18:37:22.019Z"}
+{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-17T18:37:22.019Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-17T18:46:00.182Z"}
 ]}

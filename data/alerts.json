@@ -4590,5 +4590,6 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-17T08:17:42.803Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T08:46:00.462Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-17T08:46:00.462Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-17T09:06:42.107Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-17T09:06:42.107Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-17T09:21:42.597Z"}
 ]}

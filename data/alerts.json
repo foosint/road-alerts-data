@@ -4676,5 +4676,8 @@
 {"road":"Djankoi-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:19.742Z"},
 {"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:23.814Z"},
 {"road":"Sydak-Feodosia","status":"busy","from":"neutral","at":"2026-12-17T14:33:30.733Z"},
-{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-17T14:34:00.739Z"}
+{"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-17T14:34:00.739Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-17T14:40:32.916Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-17T14:41:03.934Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-17T14:42:00.964Z"}
 ]}

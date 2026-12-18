@@ -1901,7 +1901,11 @@
 {"id":"N2byQnW-Eklezrgj6B3uzgHqV62HuET8","intent":"threat","at":"2026-12-18T16:56:46.551202Z","roads":["Artemovsk-Debalcevo"]},
 {"id":"YX6kpyb6PNvDyr20MAsVIlw8eMBuK-wx","intent":"threat","at":"2026-12-18T16:56:48.500899Z","roads":["Torez-KrasniyLuch"]},
 {"id":"RlSqiAeXodsX4Hfzs_zOJPMPZKIR_5Zu","intent":"threat","at":"2026-12-18T16:56:54.901638Z","roads":["Torez-Kuibyshevo"]},
-{"id":"vEZBorhOiy_tWieiQgxiLIg2FFE8dODR","intent":"threat","at":"2026-12-18T16:56:58.389202Z","roads":["Torez-Mius"]}
+{"id":"vEZBorhOiy_tWieiQgxiLIg2FFE8dODR","intent":"threat","at":"2026-12-18T16:56:58.389202Z","roads":["Torez-Mius"]},
+{"id":"BZglFkQEB_hhLFHIpD54gNusON9Bm_jU","intent":"threat","at":"2026-12-18T17:55:28.367807Z","roads":["Doneck-Telmanovo"]},
+{"id":"FCbLVhiA97SFYwC1a2onkvLeUsL4vXot","intent":"threat","at":"2026-12-18T17:55:33.725305Z","roads":["Mariupl-Volnovaha"]},
+{"id":"jwUiFXqJ0VJy42ZLeeIABd9v1iCoDnGc","intent":"threat","at":"2026-12-18T17:55:36.801797Z","roads":["Mariupl-Novoazovsk","Novoazovsk-Veselovoznesenka"]},
+{"id":"V_t2OliXeyLqwkIhtjIt3XBWhrdqlouK","intent":"threat","at":"2026-12-18T17:55:42.497306Z","roads":["Berdyansk-Mariupl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4895,5 +4899,10 @@
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-18T16:56:48.751Z"},
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-18T16:56:55.750Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-18T16:56:58.748Z"},
-{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-18T17:05:25.207Z"}
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-18T17:05:25.207Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-18T17:55:28.709Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-18T17:55:34.729Z"},
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-18T17:55:37.719Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-18T17:55:37.719Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-18T17:55:42.747Z"}
 ]}

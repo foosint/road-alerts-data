@@ -4870,5 +4870,6 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"busy","at":"2026-12-18T15:07:45.749Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-18T15:37:48.495Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-18T15:56:43.104Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-18T16:00:47.212Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-18T16:00:47.212Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-18T16:11:43.518Z"}
 ]}

@@ -4894,5 +4894,6 @@
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-18T16:56:46.802Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-18T16:56:48.751Z"},
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-18T16:56:55.750Z"},
-{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-18T16:56:58.748Z"}
+{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-18T16:56:58.748Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-18T17:05:25.207Z"}
 ]}

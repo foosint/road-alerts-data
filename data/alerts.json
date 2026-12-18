@@ -1895,7 +1895,13 @@
 {"id":"tYqJyGM2JzU_cKpCRXYHUauu6JTq3C2F","intent":"threat","at":"2026-12-18T16:31:27.201328Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"5uubzIQBZ2zQM-pvRdNgsdonUep2aXb0","intent":"threat","at":"2026-12-18T16:33:52.326736Z","roads":["Enakievo-Shahtersk"]},
 {"id":"fHyh17QImU5VzqYrTubLl3tpmtaqFdTJ","intent":"threat","at":"2026-12-18T16:42:08.245832Z","roads":["Harcisk-Shahtersk"]},
-{"id":"RzHGYaKoXFWtl8ZecbpwccK2IUMckIHG","intent":"threat","at":"2026-12-18T16:50:24.903741Z","roads":["Inzovka-Berdyansk"]}
+{"id":"RzHGYaKoXFWtl8ZecbpwccK2IUMckIHG","intent":"threat","at":"2026-12-18T16:50:24.903741Z","roads":["Inzovka-Berdyansk"]},
+{"id":"b-TyhMguKk-WHAOX_6rovN_lbkyXfP5-","intent":"threat","at":"2026-12-18T16:56:41.131196Z","roads":["Doneck-Harcisk"]},
+{"id":"fClpiT8u25-jRE5O0g9jTu9nb7fnug8p","intent":"threat","at":"2026-12-18T16:56:45.797797Z","roads":["Shahtersk-Torez"]},
+{"id":"N2byQnW-Eklezrgj6B3uzgHqV62HuET8","intent":"threat","at":"2026-12-18T16:56:46.551202Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"YX6kpyb6PNvDyr20MAsVIlw8eMBuK-wx","intent":"threat","at":"2026-12-18T16:56:48.500899Z","roads":["Torez-KrasniyLuch"]},
+{"id":"RlSqiAeXodsX4Hfzs_zOJPMPZKIR_5Zu","intent":"threat","at":"2026-12-18T16:56:54.901638Z","roads":["Torez-Kuibyshevo"]},
+{"id":"vEZBorhOiy_tWieiQgxiLIg2FFE8dODR","intent":"threat","at":"2026-12-18T16:56:58.389202Z","roads":["Torez-Mius"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4882,5 +4888,11 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-18T16:31:28.076Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-18T16:33:53.116Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-18T16:42:08.304Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-18T16:50:25.555Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-18T16:50:25.555Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-18T16:56:41.736Z"},
+{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-18T16:56:46.802Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-18T16:56:46.802Z"},
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-18T16:56:48.751Z"},
+{"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-18T16:56:55.750Z"},
+{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-18T16:56:58.748Z"}
 ]}

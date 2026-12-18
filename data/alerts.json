@@ -4850,5 +4850,6 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-18T10:53:15.465Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-18T10:55:19.518Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-18T11:16:50.074Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-18T11:17:51.081Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-18T11:17:51.081Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-18T11:32:51.379Z"}
 ]}

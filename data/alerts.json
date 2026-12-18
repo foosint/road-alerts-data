@@ -4946,5 +4946,10 @@
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-18T20:51:49.377Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-18T20:51:53.455Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-18T20:52:04.355Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-18T21:01:45.591Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-18T21:01:45.591Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-18T21:46:00.893Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-18T21:46:00.893Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-18T21:46:00.893Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-18T21:46:00.893Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-18T21:46:00.893Z"}
 ]}

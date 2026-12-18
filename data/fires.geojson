@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [{"type": "Feature", "properties": {"id": "de78b0e9230b", "t": "2026-12-17T00:09:00Z", "sat": "NOAA-20 (VIIRS)", "conf": "nominal", "frp": 4.88, "day": false, "road": "Inzovka-Berdyansk", "km": 1.83}, "geometry": {"type": "Point", "coordinates": [36.34441, 46.72084]}}], "updatedAt": "2026-12-17T05:42:37Z"}
+{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [], "updatedAt": "2026-12-18T00:09:02Z"}

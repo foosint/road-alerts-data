@@ -5218,5 +5218,6 @@
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-19T20:56:30.990Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-19T21:06:19.983Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-19T21:21:20.426Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-19T21:27:25.635Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-19T21:27:25.635Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-19T21:39:49.975Z"}
 ]}

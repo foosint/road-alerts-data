@@ -5140,5 +5140,6 @@
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-19T18:49:37.980Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-19T18:51:17.018Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-19T18:52:06.030Z"},
-{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T19:04:38.394Z"}
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T19:04:38.394Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-19T19:06:16.372Z"}
 ]}

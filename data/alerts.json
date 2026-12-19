@@ -5015,5 +5015,6 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T08:17:44.155Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-19T08:33:29.609Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-19T08:42:10.172Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-19T08:45:05.224Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-19T08:45:05.224Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T08:48:29.307Z"}
 ]}

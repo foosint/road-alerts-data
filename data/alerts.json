@@ -4984,5 +4984,6 @@
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
 {"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T04:55:23.089Z"},
-{"road":"Artemovsk-Debalcevo","status":"clear","from":"neutral","at":"2026-12-19T04:56:04.094Z"}
+{"road":"Artemovsk-Debalcevo","status":"clear","from":"neutral","at":"2026-12-19T04:56:04.094Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-12-19T05:11:03.918Z"}
 ]}

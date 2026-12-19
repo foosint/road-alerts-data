@@ -5128,5 +5128,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-19T18:02:23.549Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-19T18:08:55.781Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T18:19:13.025Z"},
-{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-19T18:23:56.076Z"}
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-19T18:23:56.076Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-19T18:25:17.088Z"}
 ]}

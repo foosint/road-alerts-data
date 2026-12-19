@@ -5077,5 +5077,6 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T13:06:24.011Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-19T13:22:39.322Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-19T13:25:25.366Z"},
-{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-19T13:25:39.366Z"}
+{"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-19T13:25:39.366Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-19T13:44:22.953Z"}
 ]}

@@ -2029,7 +2029,9 @@
 {"id":"shJcy8mE4WMGlxJYX1axpVJIM_IpWvxP","intent":"threat","at":"2026-12-19T20:56:20.428810Z","roads":["Shahtersk-Torez"]},
 {"id":"bqUyZyubLRHNePkavyxJ2NrjDoiZtsfN","intent":"threat","at":"2026-12-19T20:56:23.823721Z","roads":["Torez-KrasniyLuch"]},
 {"id":"xofv4ImpxJYmWpm5T5-yOlYF_lB4sqIF","intent":"threat","at":"2026-12-19T20:56:27.341864Z","roads":["Torez-Kuibyshevo"]},
-{"id":"yC7s3ytKYgepyCdJdLmt-BdwYnOyGXjA","intent":"threat","at":"2026-12-19T20:56:29.951898Z","roads":["Torez-Mius"]}
+{"id":"yC7s3ytKYgepyCdJdLmt-BdwYnOyGXjA","intent":"threat","at":"2026-12-19T20:56:29.951898Z","roads":["Torez-Mius"]},
+{"id":"IYsDZqWmb1mRX-jEsXB6YA9SdPIK6hTE","intent":"threat","at":"2026-12-19T20:58:06.089200Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"pIE12bI08JWQ-aRXWbItWBit_ASoFKhQ","intent":"threat","at":"2026-12-19T20:58:35.641758Z","roads":["Novogrigorovka-Melitopl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},

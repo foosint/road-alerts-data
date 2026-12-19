@@ -5004,5 +5004,6 @@
 {"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-19T06:35:40.209Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-19T06:50:39.675Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-19T06:50:39.675Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-19T07:55:33.365Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-19T07:55:33.365Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-19T08:10:32.845Z"}
 ]}

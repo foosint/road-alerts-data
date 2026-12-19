@@ -1924,7 +1924,10 @@
 {"id":"Lh6PfrXEPNt9CI4aEZUl2TGrKqvbPulK","intent":"clear","at":"2026-12-19T02:26:22.702279Z","roads":["Shahtersk-Torez"]},
 {"id":"morYNS63OY-mA36y_21xU4qHNwWTgTZ3","intent":"clear","at":"2026-12-19T02:26:25.431964Z","roads":["Torez-KrasniyLuch"]},
 {"id":"JcC_85J-PsIY7__J51qktsO3Rc8XDqyX","intent":"clear","at":"2026-12-19T02:26:30.114448Z","roads":["Torez-Kuibyshevo"]},
-{"id":"WJ1tVxEQFhOHUz6rqMjmSuAVeoXxMocz","intent":"clear","at":"2026-12-19T02:26:37.224868Z","roads":["Torez-Mius"]}
+{"id":"WJ1tVxEQFhOHUz6rqMjmSuAVeoXxMocz","intent":"clear","at":"2026-12-19T02:26:37.224868Z","roads":["Torez-Mius"]},
+{"id":"9mBFn7ptKUcF2BlVSfwm8wGGNjptnpXV","intent":"threat","at":"2026-12-19T04:54:45.892682Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"XE_cg7982T1vmmNefirvKMrJCoPxPhqI","intent":"threat","at":"2026-12-19T04:55:22.348822Z","roads":["Debalcevo-Lugansk"]},
+{"id":"G6xOBMsvo2W5dOrPEq7LrolOzg-ACVtM","intent":"clear","at":"2026-12-19T04:56:03.749589Z","roads":["Artemovsk-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -4979,5 +4982,7 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
-{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"}
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-19T02:46:00.247Z"},
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T04:55:23.089Z"},
+{"road":"Artemovsk-Debalcevo","status":"clear","from":"neutral","at":"2026-12-19T04:56:04.094Z"}
 ]}

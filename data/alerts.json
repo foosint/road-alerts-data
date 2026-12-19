@@ -5181,5 +5181,6 @@
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-19T20:12:28.560Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-19T20:12:31.588Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-19T20:12:34.589Z"},
-{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T20:13:57.582Z"}
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-19T20:13:57.582Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-19T20:22:41.891Z"}
 ]}

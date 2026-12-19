@@ -5214,5 +5214,6 @@
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-19T20:56:24.722Z"},
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-19T20:56:27.728Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-19T20:56:30.990Z"},
-{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-19T21:06:19.983Z"}
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-19T21:06:19.983Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-19T21:21:20.426Z"}
 ]}

@@ -5317,5 +5317,7 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-20T17:26:00.999Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-20T17:31:05.183Z"},
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-20T17:34:48.308Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-20T17:35:50.285Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-20T17:35:50.285Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-20T17:46:00.688Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-20T17:46:00.688Z"}
 ]}

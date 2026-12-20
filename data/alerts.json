@@ -5263,5 +5263,6 @@
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-20T02:46:00.357Z"},
 {"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-20T02:46:00.357Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-20T03:32:04.599Z"},
-{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-20T03:45:26.031Z"}
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-20T03:45:26.031Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-20T04:01:57.329Z"}
 ]}

@@ -5227,5 +5227,10 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T22:28:54.282Z"},
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-19T23:18:37.705Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T23:37:25.241Z"},
-{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T00:06:00.252Z"}
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T00:06:00.252Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-20T00:19:28.595Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-20T00:19:59.616Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-20T00:19:59.616Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T00:20:04.710Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-20T00:20:10.627Z"}
 ]}

@@ -5240,5 +5240,6 @@
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"busy","at":"2026-12-20T00:46:00.444Z"},
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"busy","at":"2026-12-20T00:46:00.444Z"},
 {"road":"Torez-Mius","status":"neutral","from":"busy","at":"2026-12-20T00:46:00.444Z"},
-{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-20T01:02:52.987Z"}
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-20T01:02:52.987Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-20T01:17:53.398Z"}
 ]}

@@ -5291,5 +5291,6 @@
 {"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-20T13:49:32.523Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-20T14:14:35.224Z"},
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-20T14:37:49.095Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-20T14:45:00.143Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-20T14:45:00.143Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-20T14:52:49.336Z"}
 ]}

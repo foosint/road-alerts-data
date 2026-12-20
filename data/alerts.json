@@ -2057,7 +2057,8 @@
 {"id":"dwtlJ7E2uljdbvhGm5YrN2Qa5ObsREq2","intent":"threat","at":"2026-12-20T13:26:34.863834Z","roads":["Berdyansk-Mariupl"]},
 {"id":"7Ppvu5wrc2r7Bzv-zCpmX_il-qpfR3BF","intent":"threat","at":"2026-12-20T13:49:31.939962Z","roads":["Feodosia-Kerch"]},
 {"id":"1bVKgVr2xbeG5cKgNecAvQ5nUwNJVgDL","intent":"threat","at":"2026-12-20T14:14:34.770066Z","roads":["Debalcevo-Lugansk"]},
-{"id":"FdQc0q4-_kEw7J939RdPnrxtO9TVePC8","intent":"clear","at":"2026-12-20T14:37:48.588633Z","roads":["Feodosia-Kerch"]}
+{"id":"FdQc0q4-_kEw7J939RdPnrxtO9TVePC8","intent":"clear","at":"2026-12-20T14:37:48.588633Z","roads":["Feodosia-Kerch"]},
+{"id":"dITPlmw0O6NQplX_Gcl9cCOxkd1Rg_zx","intent":"threat","at":"2026-12-20T14:44:59.509260Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5289,5 +5290,6 @@
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-20T13:26:34.898Z"},
 {"road":"Feodosia-Kerch","status":"busy","from":"neutral","at":"2026-12-20T13:49:32.523Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-20T14:14:35.224Z"},
-{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-20T14:37:49.095Z"}
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-20T14:37:49.095Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-20T14:45:00.143Z"}
 ]}

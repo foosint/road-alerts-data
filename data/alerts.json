@@ -5280,5 +5280,6 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"clear","at":"2026-12-20T08:00:17.005Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-20T11:11:00.709Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-20T11:26:00.068Z"},
-{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-20T11:26:00.068Z"}
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-20T11:26:00.068Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-20T11:43:00.579Z"}
 ]}

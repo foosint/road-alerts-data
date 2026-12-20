@@ -5311,5 +5311,6 @@
 {"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-20T15:57:32.097Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-20T16:17:52.908Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-20T16:18:55.062Z"},
-{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T16:19:12.070Z"}
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T16:19:12.070Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-20T17:26:00.999Z"}
 ]}

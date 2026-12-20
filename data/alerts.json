@@ -5327,5 +5327,8 @@
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-20T18:35:20.081Z"},
 {"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-20T19:26:00.544Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-20T19:26:00.544Z"},
-{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-20T19:26:00.544Z"}
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-20T19:26:00.544Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-20T19:31:02.748Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-20T19:31:02.748Z"},
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-20T19:31:06.732Z"}
 ]}

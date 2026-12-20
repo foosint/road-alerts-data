@@ -5226,5 +5226,6 @@
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-19T22:06:00.756Z"},
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T22:28:54.282Z"},
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-19T23:18:37.705Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T23:37:25.241Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-19T23:37:25.241Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-20T00:06:00.252Z"}
 ]}

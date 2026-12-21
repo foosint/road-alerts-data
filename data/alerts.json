@@ -5516,5 +5516,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-21T13:51:19.406Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-21T13:51:41.422Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-21T14:10:30.012Z"},
-{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-21T19:17:00.539Z"}
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-21T19:17:00.539Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-21T19:31:59.910Z"}
 ]}

@@ -5541,5 +5541,7 @@
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-21T21:12:50.808Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-21T21:46:31.824Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-21T21:46:36.790Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-21T21:56:09.029Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-21T21:56:09.029Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-21T22:06:00.264Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-21T22:06:00.264Z"}
 ]}

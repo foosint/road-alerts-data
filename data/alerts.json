@@ -5513,5 +5513,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-21T13:36:19.078Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-21T13:45:21.275Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-21T13:51:19.406Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-21T13:51:41.422Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-21T13:51:41.422Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-21T14:10:30.012Z"}
 ]}

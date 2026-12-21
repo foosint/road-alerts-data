@@ -2121,7 +2121,8 @@
 {"id":"un5vH_w2dpaVAohn_ARJyYPbkyIfdYMm","intent":"threat","at":"2026-12-21T10:27:35.503355Z","roads":["Debalcevo-Lugansk"]},
 {"id":"BTDmYA0W1nTHsyTjoaYoBq3u_6tpDRX4","intent":"clear","at":"2026-12-21T11:25:21.952335Z","roads":["Debalcevo-Lugansk"]},
 {"id":"a-K7i9B05ws8UgbmBOI_GMGVmd5qWnb1","intent":"clear","at":"2026-12-21T11:25:48.717048Z","roads":["Debalcevo-Mius"]},
-{"id":"JHuEHjiwhJICWC6PBXqfxDRt6D8i02PQ","intent":"threat","at":"2026-12-21T11:27:14.767883Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"JHuEHjiwhJICWC6PBXqfxDRt6D8i02PQ","intent":"threat","at":"2026-12-21T11:27:14.767883Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"o93hHCAfAo0CR2nXNWqb6l7kTFA4ho1Q","intent":"threat","at":"2026-12-21T11:38:52.302822Z","roads":["Melitopl-Veseloe"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5475,5 +5476,6 @@
 {"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-21T10:27:36.028Z"},
 {"road":"Debalcevo-Lugansk","status":"clear","from":"busy","at":"2026-12-21T11:25:22.339Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-21T11:25:49.432Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-21T11:27:15.464Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-21T11:27:15.464Z"},
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-21T11:38:52.828Z"}
 ]}

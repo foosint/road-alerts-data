@@ -5657,5 +5657,8 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-22T18:55:28.400Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-22T19:00:50.550Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-22T19:06:07.675Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-22T22:03:54.260Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-22T22:03:54.260Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-22T22:26:00.983Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-22T22:26:00.983Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-22T22:26:00.983Z"}
 ]}

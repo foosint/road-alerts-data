@@ -5560,5 +5560,6 @@
 {"road":"Volnovaha-Doneck","status":"neutral","from":"clear","at":"2026-12-22T00:45:55.358Z"},
 {"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-22T00:55:30.695Z"},
 {"road":"Debalcevo-Mius","status":"neutral","from":"busy","at":"2026-12-22T00:55:32.680Z"},
-{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-22T01:45:10.277Z"}
+{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-22T01:45:10.277Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-22T02:06:00.962Z"}
 ]}

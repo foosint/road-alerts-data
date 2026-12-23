@@ -5775,5 +5775,6 @@
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-23T19:46:58.283Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T19:59:52.806Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-23T20:01:13.845Z"},
-{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-23T20:01:57.875Z"}
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-23T20:01:57.875Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-23T20:06:01.023Z"}
 ]}

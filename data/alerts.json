@@ -5783,5 +5783,6 @@
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-23T20:06:01.023Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-23T20:13:52.143Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-23T20:19:29.258Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-23T20:19:32.312Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-23T20:19:32.312Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-23T20:32:41.623Z"}
 ]}

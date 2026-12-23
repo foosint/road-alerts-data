@@ -5724,5 +5724,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-23T12:10:50.492Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-23T12:39:53.121Z"},
 {"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-23T12:46:28.317Z"},
-{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-23T12:46:28.317Z"}
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-23T12:46:28.317Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-23T12:54:52.521Z"}
 ]}

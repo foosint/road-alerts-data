@@ -2218,7 +2218,8 @@
 {"id":"iYFladGIC7-81cF6UTsfn0XFPduChGqy","intent":"threat","at":"2026-12-23T12:10:50.085753Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"72j023tCi0AzAvsttkFK5qzjyBrcNJxg","intent":"clear","at":"2026-12-23T12:39:52.342106Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"QDU6ACNpA0rESecVUroSCVu_0Rjpxpzq","intent":"threat","at":"2026-12-23T12:46:28.190307Z","roads":["Mariupl-Novoazovsk","Novoazovsk-Veselovoznesenka"]},
-{"id":"M-QNa2y7d9Ws7i7zR1f3VCUfxaMtV9ee","intent":"threat","at":"2026-12-23T14:15:45.175552Z","roads":["Molochansk-Tokmak"]}
+{"id":"M-QNa2y7d9Ws7i7zR1f3VCUfxaMtV9ee","intent":"threat","at":"2026-12-23T14:15:45.175552Z","roads":["Molochansk-Tokmak"]},
+{"id":"LnED_X4IHewxgiLaDsAzW7uA-LFKzEpa","intent":"threat","at":"2026-12-23T17:11:12.872880Z","roads":["Torez-KrasniyLuch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5730,5 +5731,6 @@
 {"road":"Molochansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-23T14:15:45.710Z"},
 {"road":"Molochansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-23T14:30:46.065Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-23T16:46:00.524Z"},
-{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-23T16:46:00.524Z"}
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-23T16:46:00.524Z"},
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-23T17:11:13.464Z"}
 ]}

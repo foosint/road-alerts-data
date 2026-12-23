@@ -5746,5 +5746,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-23T18:05:41.321Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T18:20:41.793Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-23T18:29:37.077Z"},
-{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-23T18:39:11.239Z"}
+{"road":"Debalcevo-Lugansk","status":"busy","from":"neutral","at":"2026-12-23T18:39:11.239Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T18:44:36.361Z"}
 ]}

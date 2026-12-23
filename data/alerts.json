@@ -5678,5 +5678,7 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-23T03:14:42.911Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T03:18:24.002Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-23T03:26:20.120Z"},
-{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T03:41:20.546Z"}
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T03:41:20.546Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-23T03:46:00.765Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-23T03:46:00.765Z"}
 ]}

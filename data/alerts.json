@@ -5728,5 +5728,7 @@
 {"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-23T12:46:28.317Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-23T12:54:52.521Z"},
 {"road":"Molochansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-23T14:15:45.710Z"},
-{"road":"Molochansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-23T14:30:46.065Z"}
+{"road":"Molochansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-23T14:30:46.065Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-23T16:46:00.524Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-23T16:46:00.524Z"}
 ]}

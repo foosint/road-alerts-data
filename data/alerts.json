@@ -2236,7 +2236,8 @@
 {"id":"C-IqALO_Jz7jaKsSjVOQh9X6mWLO6S96","intent":"threat","at":"2026-12-23T19:19:55.064776Z","roads":["Melitopl-Prishib"]},
 {"id":"vN-_AJGcWc15QC9Gv06uYxPuZvQMHe_z","intent":"threat","at":"2026-12-23T19:24:51.364365Z","roads":["Melitopl-Veseloe"]},
 {"id":"MLW-Sg-3HZYJB_EwNprvJvizzlnO0fqk","intent":"threat","at":"2026-12-23T19:29:32.415686Z","roads":["Melitopl-Veseloe"]},
-{"id":"z68kpnp_F5O5KmZZT3tyDVNk2BtqqRPZ","intent":"threat","at":"2026-12-23T19:33:44.504607Z","roads":["Melitopl-Veseloe"]}
+{"id":"z68kpnp_F5O5KmZZT3tyDVNk2BtqqRPZ","intent":"threat","at":"2026-12-23T19:33:44.504607Z","roads":["Melitopl-Veseloe"]},
+{"id":"LQ6OxlhUh6x8d0WKjN7rO74zBbupd_WK","intent":"clear","at":"2026-12-23T19:38:31.484094Z","roads":["Torez-KrasniyLuch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5764,5 +5765,6 @@
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-23T19:18:07.206Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-23T19:24:51.412Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-23T19:33:07.782Z"},
-{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T19:34:55.821Z"}
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-23T19:34:55.821Z"},
+{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-23T19:38:32.008Z"}
 ]}

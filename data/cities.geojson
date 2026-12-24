@@ -19,6 +19,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Antracit",
+    "name": "Антрацит",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.088637,
+     48.116428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Armyansk",
     "name": "Армянск",
     "overridden": false
@@ -229,6 +244,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Gukovo",
+    "name": "Гуково",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.948677,
+     48.046028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Harcisk",
     "name": "Харцызск",
     "overridden": false
@@ -253,6 +283,21 @@
     "coordinates": [
      36.086244,
      46.732486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Izvarino",
+    "name": "Изварино",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.891271,
+     48.285755
     ]
    }
   },
@@ -319,6 +364,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Krasnodon",
+    "name": "Краснодон",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.729674,
+     48.295142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Krasnoperekopsk",
     "name": "Красноперекопск",
     "overridden": true
@@ -358,6 +418,21 @@
     "coordinates": [
      39.29234,
      48.567339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Lutugino",
+    "name": "Лутугино",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.198126,
+     48.400834
     ]
    }
   },
@@ -418,6 +493,21 @@
     "coordinates": [
      35.59742,
      47.20653
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Novoaidar",
+    "name": "Новоайдар",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.993773,
+     48.959608
     ]
    }
   },
@@ -529,6 +619,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Rovenki",
+    "name": "Ровеньки",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.368029,
+     48.089799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Sevastopol",
     "name": "Севастополь",
     "overridden": true
@@ -538,6 +643,21 @@
     "coordinates": [
      33.593891,
      44.542398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Severodoneck",
+    "name": "Северодонецк",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.493648,
+     48.94787
     ]
    }
   },
@@ -568,6 +688,21 @@
     "coordinates": [
      34.102486,
      44.952146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Sverdlovsk",
+    "name": "Свердловск",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.642561,
+     48.081132
     ]
    }
   },

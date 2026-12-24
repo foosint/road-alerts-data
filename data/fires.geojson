@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [], "updatedAt": "2026-12-23T00:18:02Z"}
+{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [{"type": "Feature", "properties": {"id": "e80b147bb7a1", "t": "2026-12-23T23:39:00Z", "sat": "NOAA-20 (VIIRS)", "conf": "nominal", "frp": 0.89, "day": false, "road": "Simferopol-Sevastopol", "km": 0.57}, "geometry": {"type": "Point", "coordinates": [33.85991, 44.77306]}}], "updatedAt": "2026-12-24T02:51:06Z"}

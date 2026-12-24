@@ -5821,5 +5821,6 @@
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-24T18:09:47.307Z"},
 {"road":"Lugansk-Novoaidar","status":"clear","from":"neutral","at":"2026-12-24T18:35:55.740Z"},
 {"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-24T18:44:43.951Z"},
-{"road":"Lugansk-Novoaidar","status":"neutral","from":"clear","at":"2026-12-24T18:55:00.509Z"}
+{"road":"Lugansk-Novoaidar","status":"neutral","from":"clear","at":"2026-12-24T18:55:00.509Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-24T18:59:44.657Z"}
 ]}

@@ -5797,5 +5797,6 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-24T12:48:54.879Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-24T17:19:04.035Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-24T17:34:03.253Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-24T17:54:47.759Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-24T17:54:47.759Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-24T18:09:47.307Z"}
 ]}

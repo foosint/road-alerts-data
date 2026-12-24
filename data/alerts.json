@@ -2267,7 +2267,9 @@
 {"id":"YlQDB7FcxZtDIBMHBsLuauPWCjdUecEj","intent":"threat","at":"2026-12-24T18:36:35.192164Z","roads":["Lugansk-Novoaidar"]},
 {"id":"kGkZwsa0K7Wvz1113rfyzESPuJdD6dLg","intent":"clear","at":"2026-12-24T18:37:09.902693Z","roads":["Lugansk-Novoaidar"]},
 {"id":"2y97zlZ-e-Dz_fuSAnoUBwTeOclt3O9y","intent":"threat","at":"2026-12-24T18:39:25.909565Z","roads":["Lugansk-Novoaidar"]},
-{"id":"52Oklky085HeXWQBXK4M0WOQC_S3Qsit","intent":"clear","at":"2026-12-24T18:39:59.531347Z","roads":["Lugansk-Novoaidar"]}
+{"id":"52Oklky085HeXWQBXK4M0WOQC_S3Qsit","intent":"clear","at":"2026-12-24T18:39:59.531347Z","roads":["Lugansk-Novoaidar"]},
+{"id":"VTbqJhVpBXFTGfj4Td9dggiKIfkFaRIp","intent":"threat","at":"2026-12-24T18:43:41.385153Z","roads":["Severodoneck-Lugansk"]},
+{"id":"YA_tgi3Icav0hbOKs-A4xhKwHhhM_TyT","intent":"clear","at":"2026-12-24T18:44:43.894789Z","roads":["Severodoneck-Lugansk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5817,5 +5819,6 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-24T17:34:03.253Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-24T17:54:47.759Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-24T18:09:47.307Z"},
-{"road":"Lugansk-Novoaidar","status":"clear","from":"neutral","at":"2026-12-24T18:35:55.740Z"}
+{"road":"Lugansk-Novoaidar","status":"clear","from":"neutral","at":"2026-12-24T18:35:55.740Z"},
+{"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-24T18:44:43.951Z"}
 ]}

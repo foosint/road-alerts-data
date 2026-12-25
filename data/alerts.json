@@ -5884,5 +5884,6 @@
 {"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T05:03:20.528Z"},
 {"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-25T05:18:20.863Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-25T05:36:38.643Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-25T06:04:47.896Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-25T06:04:47.896Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-25T06:19:48.222Z"}
 ]}

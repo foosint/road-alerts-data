@@ -2291,7 +2291,8 @@
 {"id":"qZhzk3go1hsOx7rPhawYOMVJPfC0rwWt","intent":"threat","at":"2026-12-25T04:07:06.793773Z","roads":["Rovenki-Sverdlovsk"]},
 {"id":"6_q02AZKwCq7hv91z8MHnK1QAD0OnCbA","intent":"clear","at":"2026-12-25T04:07:44.977952Z","roads":["Rovenki-Sverdlovsk"]},
 {"id":"fLYsQFuocpEjrtvUeFJpRm9dKfl9alxB","intent":"threat","at":"2026-12-25T05:00:07.799841Z","roads":["Severodoneck-Lugansk"]},
-{"id":"LptDGSWbwiIIVReqs5wC7JSTXGbrS4os","intent":"threat","at":"2026-12-25T05:00:47.308584Z","roads":["Severodoneck-Lugansk"]}
+{"id":"LptDGSWbwiIIVReqs5wC7JSTXGbrS4os","intent":"threat","at":"2026-12-25T05:00:47.308584Z","roads":["Severodoneck-Lugansk"]},
+{"id":"HZlheaRqvuPEO-gvoCLoP8-8qEiDzx_e","intent":"clear","at":"2026-12-25T05:03:20.202349Z","roads":["Severodoneck-Lugansk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5877,5 +5878,6 @@
 {"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-25T04:04:37.851Z"},
 {"road":"Rovenki-Sverdlovsk","status":"clear","from":"neutral","at":"2026-12-25T04:07:45.954Z"},
 {"road":"Rovenki-Sverdlovsk","status":"neutral","from":"clear","at":"2026-12-25T04:22:45.321Z"},
-{"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-25T05:00:47.357Z"}
+{"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-25T05:00:47.357Z"},
+{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T05:03:20.528Z"}
 ]}

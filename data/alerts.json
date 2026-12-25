@@ -5913,5 +5913,6 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-25T09:02:42.656Z"},
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-25T09:15:47.943Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-25T09:15:47.943Z"},
-{"road":"Lugansk-Novoaidar","status":"busy","from":"neutral","at":"2026-12-25T12:05:38.186Z"}
+{"road":"Lugansk-Novoaidar","status":"busy","from":"neutral","at":"2026-12-25T12:05:38.186Z"},
+{"road":"Lugansk-Novoaidar","status":"neutral","from":"busy","at":"2026-12-25T12:26:28.803Z"}
 ]}

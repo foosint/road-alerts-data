@@ -2305,7 +2305,8 @@
 {"id":"MfaJocUCGI2c-OYLimKrkFYMu5ns_UhU","intent":"clear","at":"2026-12-25T09:01:48.657982Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"HzUrOINlbfut6WpjOhfkc7Y62LrFju15","intent":"clear","at":"2026-12-25T09:01:59.514314Z","roads":["Enakievo-Shahtersk"]},
 {"id":"chP3Op67sh-ioDTBdR0OTgNTbD4RhjDO","intent":"threat","at":"2026-12-25T12:05:37.945059Z","roads":["Lugansk-Novoaidar"]},
-{"id":"10o6Yihy-Na-G2Df9tqjP-vqYVkrN8AM","intent":"clear","at":"2026-12-25T12:08:06.507239Z","roads":["Lugansk-Novoaidar"]}
+{"id":"10o6Yihy-Na-G2Df9tqjP-vqYVkrN8AM","intent":"clear","at":"2026-12-25T12:08:06.507239Z","roads":["Lugansk-Novoaidar"]},
+{"id":"DFpcMOj73SHWUnY1Djdfa5BBZdfiY1Io","intent":"threat","at":"2026-12-25T12:11:28.431538Z","roads":["Lugansk-Novoaidar"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},

@@ -5869,5 +5869,6 @@
 {"road":"KrasniyLuch-Lutugino","status":"neutral","from":"clear","at":"2026-12-25T03:48:09.299Z"},
 {"road":"Lutugino-Lugansk","status":"neutral","from":"clear","at":"2026-12-25T03:48:09.299Z"},
 {"road":"Rovenki-Antracit","status":"neutral","from":"clear","at":"2026-12-25T03:48:12.300Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T03:49:38.339Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T03:49:38.339Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-25T04:04:37.851Z"}
 ]}

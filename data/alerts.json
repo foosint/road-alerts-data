@@ -5927,5 +5927,6 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-25T21:40:22.652Z"},
 {"road":"Lugansk-Novoaidar","status":"busy","from":"neutral","at":"2026-12-25T21:47:15.855Z"},
 {"road":"Lugansk-Novoaidar","status":"neutral","from":"busy","at":"2026-12-25T22:02:16.192Z"},
-{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-25T22:04:42.329Z"}
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-25T22:04:42.329Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-25T22:26:00.974Z"}
 ]}

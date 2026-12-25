@@ -2280,7 +2280,9 @@
 {"id":"KejrhoE85KGbYnAw1edFPHgXRgBhCR_G","intent":"clear","at":"2026-12-25T03:28:32.118453Z","roads":["Severodoneck-Lugansk"]},
 {"id":"NXPHhlvAqoeH3cTo77RFvjwNZ8SoqmzU","intent":"clear","at":"2026-12-25T03:32:34.149535Z","roads":["Lugansk-Novoaidar"]},
 {"id":"rxBVtlkpwZ9JxjK9-6LY0Cuiz9F81t57","intent":"clear","at":"2026-12-25T03:32:45.107121Z","roads":["Lugansk-Krasnodon"]},
-{"id":"d1SsQ8yoQxCE_0XC0ex9r72mvcylKY-c","intent":"clear","at":"2026-12-25T03:32:54.817823Z","roads":["Lutugino-Krasnodon"]}
+{"id":"d1SsQ8yoQxCE_0XC0ex9r72mvcylKY-c","intent":"clear","at":"2026-12-25T03:32:54.817823Z","roads":["Lutugino-Krasnodon"]},
+{"id":"VhIKkThGdoVG8reZkt99YnwJAlPX5DTj","intent":"clear","at":"2026-12-25T03:33:08.715031Z","roads":["KrasniyLuch-Lutugino","Lutugino-Lugansk"]},
+{"id":"rGr0c2I7b5nc0JFks38EgLX3CqRDYHEN","intent":"clear","at":"2026-12-25T03:33:12.269304Z","roads":["Rovenki-Antracit"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -5851,5 +5853,8 @@
 {"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-25T03:28:32.655Z"},
 {"road":"Lugansk-Novoaidar","status":"clear","from":"neutral","at":"2026-12-25T03:32:34.780Z"},
 {"road":"Lugansk-Krasnodon","status":"clear","from":"neutral","at":"2026-12-25T03:32:45.789Z"},
-{"road":"Lutugino-Krasnodon","status":"clear","from":"neutral","at":"2026-12-25T03:32:55.782Z"}
+{"road":"Lutugino-Krasnodon","status":"clear","from":"neutral","at":"2026-12-25T03:32:55.782Z"},
+{"road":"KrasniyLuch-Lutugino","status":"clear","from":"neutral","at":"2026-12-25T03:33:08.788Z"},
+{"road":"Lutugino-Lugansk","status":"clear","from":"neutral","at":"2026-12-25T03:33:08.788Z"},
+{"road":"Rovenki-Antracit","status":"clear","from":"neutral","at":"2026-12-25T03:33:12.813Z"}
 ]}

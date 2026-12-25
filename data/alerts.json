@@ -5924,5 +5924,6 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-25T14:31:22.418Z"},
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-25T14:57:20.043Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-25T21:40:22.652Z"},
-{"road":"Lugansk-Novoaidar","status":"busy","from":"neutral","at":"2026-12-25T21:47:15.855Z"}
+{"road":"Lugansk-Novoaidar","status":"busy","from":"neutral","at":"2026-12-25T21:47:15.855Z"},
+{"road":"Lugansk-Novoaidar","status":"neutral","from":"busy","at":"2026-12-25T22:02:16.192Z"}
 ]}

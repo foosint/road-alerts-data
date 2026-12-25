@@ -5879,5 +5879,6 @@
 {"road":"Rovenki-Sverdlovsk","status":"clear","from":"neutral","at":"2026-12-25T04:07:45.954Z"},
 {"road":"Rovenki-Sverdlovsk","status":"neutral","from":"clear","at":"2026-12-25T04:22:45.321Z"},
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-25T05:00:47.357Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T05:03:20.528Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-25T05:03:20.528Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-25T05:18:20.863Z"}
 ]}

@@ -6158,5 +6158,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T18:32:21.786Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-26T18:47:22.154Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-26T19:42:38.755Z"},
-{"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-26T19:52:48.240Z"}
+{"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-26T19:52:48.240Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"busy","at":"2026-12-26T19:59:46.676Z"}
 ]}

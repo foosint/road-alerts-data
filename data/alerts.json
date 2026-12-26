@@ -6161,5 +6161,6 @@
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-26T19:42:38.755Z"},
 {"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-26T19:52:48.240Z"},
 {"road":"Debalcevo-Mius","status":"neutral","from":"busy","at":"2026-12-26T19:59:46.676Z"},
-{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-26T20:04:22.781Z"}
+{"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-26T20:04:22.781Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-26T20:26:00.958Z"}
 ]}

@@ -6032,5 +6032,7 @@
 {"road":"Torez-Kuibyshevo","status":"busy","from":"neutral","at":"2026-12-26T07:01:16.764Z"},
 {"road":"Torez-Mius","status":"busy","from":"neutral","at":"2026-12-26T07:01:24.875Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T07:02:39.777Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-26T07:03:32.818Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-26T07:03:32.818Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-26T07:18:33.145Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-26T07:21:01.205Z"}
 ]}

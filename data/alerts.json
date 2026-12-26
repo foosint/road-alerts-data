@@ -6003,5 +6003,6 @@
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-26T05:16:56.255Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-26T05:24:36.466Z"},
 {"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-26T05:31:55.658Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T05:34:08.826Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T05:34:08.826Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-26T05:39:35.945Z"}
 ]}

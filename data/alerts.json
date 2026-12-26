@@ -6070,5 +6070,6 @@
 {"road":"Severodoneck-Lugansk","status":"busy","from":"clear","at":"2026-12-26T09:26:58.273Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T09:28:59.397Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T09:30:52.433Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-26T09:32:28.491Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"busy","at":"2026-12-26T09:32:28.491Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-26T09:43:58.821Z"}
 ]}

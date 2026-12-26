@@ -6153,5 +6153,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T17:51:40.690Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-26T18:06:00.067Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-26T18:06:40.078Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T18:32:21.786Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T18:32:21.786Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-26T18:47:22.154Z"}
 ]}

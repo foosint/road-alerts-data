@@ -6122,5 +6122,6 @@
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-26T15:37:16.502Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T15:45:37.723Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-26T15:52:16.045Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-26T15:53:41.084Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-26T15:53:41.084Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-26T16:00:37.232Z"}
 ]}

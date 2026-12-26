@@ -6109,5 +6109,6 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-26T14:43:40.196Z"},
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-26T14:44:54.235Z"},
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-26T14:45:53.264Z"},
-{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-26T14:58:40.573Z"}
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-26T14:58:40.573Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-26T15:00:52.633Z"}
 ]}

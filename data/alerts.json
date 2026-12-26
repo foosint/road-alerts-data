@@ -6000,5 +6000,6 @@
 {"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-26T04:22:18.912Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-26T05:02:42.569Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-26T05:16:56.255Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-26T05:24:36.466Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-26T05:24:36.466Z"},
+{"road":"Debalcevo-Mius","status":"neutral","from":"clear","at":"2026-12-26T05:31:55.658Z"}
 ]}

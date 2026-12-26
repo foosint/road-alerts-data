@@ -6077,5 +6077,7 @@
 {"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-26T09:47:28.925Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-26T10:02:32.650Z"},
 {"road":"Doneck-Panteleimonovka","status":"clear","from":"busy","at":"2026-12-26T10:43:00.907Z"},
-{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-26T10:43:00.907Z"}
+{"road":"Panteleimonovka-Gorlovka","status":"clear","from":"busy","at":"2026-12-26T10:43:00.907Z"},
+{"road":"Doneck-Panteleimonovka","status":"neutral","from":"clear","at":"2026-12-26T10:58:00.607Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"clear","at":"2026-12-26T10:58:00.607Z"}
 ]}

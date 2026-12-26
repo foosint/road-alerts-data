@@ -2360,7 +2360,8 @@
 {"id":"En9q4a3pDQiHifYQwb-vnMKpVV16FZzz","intent":"clear","at":"2026-12-26T09:02:37.640887Z","roads":["Torez-KrasniyLuch"]},
 {"id":"OG0mSVGiCGmlUkUaIadnsUFnpBpirDHW","intent":"clear","at":"2026-12-26T09:03:04.147592Z","roads":["Torez-Kuibyshevo"]},
 {"id":"P4abbYxIGtXQmNSCOmjRO99vFXrIe4CR","intent":"clear","at":"2026-12-26T09:03:33.056533Z","roads":["Torez-Mius"]},
-{"id":"No8r62W9Vu5WK9TL_6G7z5NuDU5t9ImF","intent":"threat","at":"2026-12-26T09:11:45.136631Z","roads":["Severodoneck-Lugansk"]}
+{"id":"No8r62W9Vu5WK9TL_6G7z5NuDU5t9ImF","intent":"threat","at":"2026-12-26T09:11:45.136631Z","roads":["Severodoneck-Lugansk"]},
+{"id":"YP-7WMZ-D-S3PcfNI2EAhWOORKvzvTCf","intent":"threat","at":"2026-12-26T09:15:42.082781Z","roads":["Doneck-Panteleimonovka","Panteleimonovka-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6049,5 +6050,11 @@
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-26T09:02:36.533Z"},
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2026-12-26T09:02:38.535Z"},
 {"road":"Torez-Kuibyshevo","status":"clear","from":"busy","at":"2026-12-26T09:03:04.545Z"},
-{"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-26T09:03:33.643Z"}
+{"road":"Torez-Mius","status":"clear","from":"busy","at":"2026-12-26T09:03:33.643Z"},
+{"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-26T09:15:42.904Z"},
+{"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-26T09:15:42.904Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-26T09:16:24.927Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-26T09:16:36.933Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-26T09:17:10.941Z"},
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-26T09:17:37.965Z"}
 ]}

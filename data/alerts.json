@@ -5985,5 +5985,6 @@
 {"road":"Torez-Mius","status":"clear","from":"neutral","at":"2026-12-26T03:01:23.958Z"},
 {"road":"Lugansk-Novoaidar","status":"clear","from":"neutral","at":"2026-12-26T03:02:42.021Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-26T03:05:56.049Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-26T03:07:16.063Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-26T03:07:16.063Z"},
+{"road":"Lugansk-Novoaidar","status":"neutral","from":"clear","at":"2026-12-26T03:17:41.322Z"}
 ]}

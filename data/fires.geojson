@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [{"type": "Feature", "properties": {"id": "2a05bdf2bebf", "t": "2026-12-25T11:27:00Z", "sat": "NOAA-21 (VIIRS)", "conf": "nominal", "frp": 9.97, "day": true, "road": "Simferopol-Alyshta", "km": 1.71}, "geometry": {"type": "Point", "coordinates": [34.2926, 44.8688]}}], "updatedAt": "2026-12-26T10:48:01Z"}
+{"type": "FeatureCollection", "maxKm": 2.0, "hours": 24, "features": [], "updatedAt": "2026-12-26T11:27:06Z"}

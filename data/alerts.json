@@ -6166,5 +6166,6 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-26T20:46:00.579Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-26T20:46:00.579Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-26T20:46:00.579Z"},
-{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-26T20:46:00.579Z"}
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-26T20:46:00.579Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-26T21:06:00.117Z"}
 ]}

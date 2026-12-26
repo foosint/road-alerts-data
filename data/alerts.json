@@ -6112,5 +6112,6 @@
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-26T14:45:53.264Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-26T14:58:40.573Z"},
 {"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-26T15:00:52.633Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T15:17:32.041Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-26T15:17:32.041Z"},
+{"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-26T15:20:57.132Z"}
 ]}

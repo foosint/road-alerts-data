@@ -6130,5 +6130,6 @@
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-26T16:09:45.456Z"},
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-26T16:11:54.519Z"},
 {"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-26T16:14:42.674Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T16:19:33.794Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-26T16:19:33.794Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-26T16:29:43.116Z"}
 ]}

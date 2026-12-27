@@ -6236,5 +6236,6 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-27T17:06:00.614Z"},
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-27T18:25:21.168Z"},
 {"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-27T18:40:21.472Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-27T18:57:18.919Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-27T18:57:18.919Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-27T19:12:19.431Z"}
 ]}

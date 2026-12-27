@@ -6207,5 +6207,8 @@
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-27T10:20:45.533Z"},
 {"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-27T10:22:08.594Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-27T10:22:39.637Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-27T10:23:08.698Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-27T10:23:08.698Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-27T10:37:09.033Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-27T10:37:40.049Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-27T10:38:09.053Z"}
 ]}

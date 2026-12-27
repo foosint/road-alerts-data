@@ -501,13 +501,13 @@
    "properties": {
     "id": "Novoaidar",
     "name": "Новоайдар",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     38.993773,
-     48.959608
+     38.98708,
+     48.95976
     ]
    }
   },

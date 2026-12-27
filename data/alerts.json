@@ -6179,5 +6179,6 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-26T23:12:44.687Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-26T23:26:00.121Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2026-12-26T23:26:00.121Z"},
-{"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-27T03:45:05.149Z"}
+{"road":"Severodoneck-Lugansk","status":"clear","from":"neutral","at":"2026-12-27T03:45:05.149Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-27T04:00:04.857Z"}
 ]}

@@ -6233,5 +6233,6 @@
 {"road":"Doneck-Panteleimonovka","status":"neutral","from":"busy","at":"2026-12-27T16:29:07.929Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"neutral","from":"busy","at":"2026-12-27T16:29:07.929Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-27T17:06:00.614Z"},
-{"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-27T18:25:21.168Z"}
+{"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-27T18:25:21.168Z"},
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-27T18:40:21.472Z"}
 ]}

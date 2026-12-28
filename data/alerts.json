@@ -2495,7 +2495,11 @@
 {"id":"TmBwan8t0My9Qih97qu-21Ci5Z821A7t","intent":"threat","at":"2026-12-28T10:37:24.487837Z","roads":["Berdyansk-Mariupl"]},
 {"id":"Nz8kZ4jMUdOvuEWWTaFL8QjNRp7XJ99q","intent":"threat","at":"2026-12-28T10:43:06.365939Z","roads":["Berdyansk-Mariupl"]},
 {"id":"XaiflGVQT8RAFXvonJqIjBGxNQfRQc32","intent":"threat","at":"2026-12-28T11:41:24.896139Z","roads":["Mariupl-Novoazovsk"]},
-{"id":"qKdWPze5JlBiz9tw-aBS9R1zo9p6czkC","intent":"threat","at":"2026-12-28T12:40:43.414931Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"qKdWPze5JlBiz9tw-aBS9R1zo9p6czkC","intent":"threat","at":"2026-12-28T12:40:43.414931Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"Fu3JKGIHeoYwy8PDMlMoze_sAlO7NLUA","intent":"threat","at":"2026-12-28T13:28:30.498607Z","roads":["Berdyansk-Mariupl"]},
+{"id":"9d170sNpz7lil2qMXSk2A2lK77ptCrEU","intent":"threat","at":"2026-12-28T13:29:07.938230Z","roads":["Novoazovsk-Veselovoznesenka"]},
+{"id":"Ncyn1RtAwniY_x3YR-Q-P1gFO1MzPMFX","intent":"threat","at":"2026-12-28T13:29:10.822959Z","roads":["Telmanovo-Novoazovsk"]},
+{"id":"3GZ9bI0l__srlZoKMuASGQS6hVTH7v5x","intent":"threat","at":"2026-12-28T13:29:12.620289Z","roads":["Mariupl-Novoazovsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6401,5 +6405,9 @@
 {"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T11:41:25.737Z"},
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T11:56:25.144Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-28T12:40:43.646Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-28T12:55:44.195Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-28T12:55:44.195Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-28T13:28:31.208Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-28T13:29:08.274Z"},
+{"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T13:29:11.292Z"},
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T13:29:13.332Z"}
 ]}

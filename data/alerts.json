@@ -6360,5 +6360,6 @@
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-28T09:41:15.238Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-28T09:42:30.268Z"},
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-28T09:46:00.456Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-28T09:47:03.463Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-28T09:47:03.463Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T10:02:02.935Z"}
 ]}

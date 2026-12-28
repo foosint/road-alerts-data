@@ -6417,5 +6417,6 @@
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T17:26:00.138Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-28T17:26:00.138Z"},
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T17:26:00.138Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-28T20:33:05.617Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-28T20:33:05.617Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T20:48:05.154Z"}
 ]}

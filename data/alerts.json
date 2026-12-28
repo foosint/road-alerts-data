@@ -6397,5 +6397,6 @@
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-28T10:37:24.850Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T10:49:52.226Z"},
 {"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-28T10:58:06.471Z"},
-{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T11:41:25.737Z"}
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T11:41:25.737Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T11:56:25.144Z"}
 ]}

@@ -6354,5 +6354,6 @@
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-28T09:27:29.847Z"},
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-12-28T09:34:24.140Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-12-28T09:34:24.140Z"},
-{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-28T09:36:11.117Z"}
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"clear","at":"2026-12-28T09:36:11.117Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2026-12-28T09:41:15.238Z"}
 ]}

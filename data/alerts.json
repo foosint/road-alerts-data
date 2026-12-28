@@ -6394,5 +6394,6 @@
 {"road":"Schastye-Novoaidar","status":"neutral","from":"clear","at":"2026-12-28T10:35:06.789Z"},
 {"road":"Doneck-Gorlovka","status":"neutral","from":"clear","at":"2026-12-28T10:36:37.827Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-28T10:37:24.850Z"},
-{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T10:49:52.226Z"}
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T10:49:52.226Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-28T10:58:06.471Z"}
 ]}

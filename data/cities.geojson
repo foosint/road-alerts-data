@@ -4,6 +4,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Alchevsk",
+    "name": "Алчевск",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.801018,
+     48.470199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Alyshta",
     "name": "Алушта",
     "overridden": true
@@ -238,6 +253,21 @@
     "coordinates": [
      38.040893,
      48.303917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Gorskoe",
+    "name": "Горское",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.495961,
+     48.739886
     ]
    }
   },
@@ -574,21 +604,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "Panteleimonovka",
-    "name": "Пантелеймоновка",
-    "overridden": true
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     37.954917,
-     48.212372
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "Pologi",
     "name": "Пологи",
     "overridden": false
@@ -628,6 +643,21 @@
     "coordinates": [
      39.368029,
      48.089799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Schastye",
+    "name": "Счастье",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.171105,
+     48.745306
     ]
    }
   },
@@ -688,6 +718,36 @@
     "coordinates": [
      34.102486,
      44.952146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Stahanov",
+    "name": "Стаханов",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.649985,
+     48.559597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "StanicaLuganskaya",
+    "name": "Станица Луганская",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.495657,
+     48.642964
     ]
    }
   },
@@ -838,6 +898,21 @@
     "coordinates": [
      34.157364,
      44.502458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Zhelobok",
+    "name": "Желобок",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.753288,
+     48.736721
     ]
    }
   }

@@ -2457,7 +2457,8 @@
 {"id":"0fOpt81Vns-xU-It85OlwXPGLuAn5owQ","intent":"threat","at":"2026-12-28T06:30:14.364352Z","roads":["Melitopl-Prishib"]},
 {"id":"2UZ1pvlZWVU_hgOkGgOl_C3pqmB-XT1P","intent":"threat","at":"2026-12-28T07:24:20.811098Z","roads":["Severodoneck-Lugansk"]},
 {"id":"O6rTba6cht7md6y2GmUBBfoFw32jlJiH","intent":"threat","at":"2026-12-28T08:09:53.683849Z","roads":["Melitopl-Prishib"]},
-{"id":"B14vHizYBrJvGLnakfw47mvNEiPE8yBq","intent":"threat","at":"2026-12-28T08:38:54.298051Z","roads":["Berdyansk-Tokmak"]}
+{"id":"B14vHizYBrJvGLnakfw47mvNEiPE8yBq","intent":"threat","at":"2026-12-28T08:38:54.298051Z","roads":["Berdyansk-Tokmak"]},
+{"id":"Vbl_bb2MgVlGDq8tmVmKU5vWOFX3JNye","intent":"threat","at":"2026-12-28T08:40:26.804926Z","roads":["Berdyansk-Tokmak"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},

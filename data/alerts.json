@@ -6316,5 +6316,8 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-28T06:30:14.549Z"},
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T06:45:15.029Z"},
 {"road":"Severodoneck-Lugansk","status":"busy","from":"neutral","at":"2026-12-28T07:24:21.483Z"},
-{"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-28T07:39:21.164Z"}
+{"road":"Severodoneck-Lugansk","status":"neutral","from":"busy","at":"2026-12-28T07:39:21.164Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T08:06:00.129Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-28T08:06:00.129Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-28T08:06:00.129Z"}
 ]}

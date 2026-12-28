@@ -2489,7 +2489,8 @@
 {"id":"K3i0fibHLIHS_Sku7rWPR3xFm5lzAUXx","intent":"threat","at":"2026-12-28T10:16:29.973583Z","roads":["Schastye-Novoaidar"]},
 {"id":"BbC_hVTlO4bOU6_EBFzTcp45pluAhxtt","intent":"threat","at":"2026-12-28T10:17:38.536962Z","roads":["Lugansk-Schastye"]},
 {"id":"L56oqPoNtQtw1nQvxTWGBw1onM21dmYN","intent":"clear","at":"2026-12-28T10:18:10.700896Z","roads":["Lugansk-Schastye"]},
-{"id":"YlluxHI4fzHynIu6x_LQ2BK0abQqK_Wj","intent":"clear","at":"2026-12-28T10:20:06.429423Z","roads":["Schastye-Novoaidar"]}
+{"id":"YlluxHI4fzHynIu6x_LQ2BK0abQqK_Wj","intent":"clear","at":"2026-12-28T10:20:06.429423Z","roads":["Schastye-Novoaidar"]},
+{"id":"WBC0WknBJDX8mP8OtO6UHSLhu_R6G9Lh","intent":"clear","at":"2026-12-28T10:21:37.045726Z","roads":["Doneck-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6382,5 +6383,7 @@
 {"road":"Schastye-Novoaidar","status":"busy","from":"neutral","at":"2026-12-28T10:16:30.111Z"},
 {"road":"Lugansk-Schastye","status":"busy","from":"neutral","at":"2026-12-28T10:17:39.183Z"},
 {"road":"Lugansk-Schastye","status":"clear","from":"busy","at":"2026-12-28T10:18:11.215Z"},
-{"road":"Schastye-Novoaidar","status":"clear","from":"busy","at":"2026-12-28T10:20:07.208Z"}
+{"road":"Schastye-Novoaidar","status":"clear","from":"busy","at":"2026-12-28T10:20:07.208Z"},
+{"road":"Doneck-Gorlovka","status":"clear","from":"busy","at":"2026-12-28T10:21:37.273Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-28T10:22:57.285Z"}
 ]}

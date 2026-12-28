@@ -2446,7 +2446,10 @@
 {"id":"esS9mM_CG9Cg0JW26K82Wnls5uBhKG_Y","intent":"clear","at":"2026-12-28T01:37:52.038440Z","roads":["Djankoi-Feodosia"]},
 {"id":"XsLx5kagNyZTwLvs8bIz6ld3i2ZR9-dS","intent":"clear","at":"2026-12-28T01:37:54.977634Z","roads":["Belogorsk-Feodosia"]},
 {"id":"R-5PJxXRH4bVFBeHbL4brpoBQQL_nfoB","intent":"clear","at":"2026-12-28T01:38:02.525033Z","roads":["Sydak-Feodosia"]},
-{"id":"yyaGUvTsh26LxOvaOdwU7NeTzwH2w319","intent":"clear","at":"2026-12-28T01:38:05.281766Z","roads":["Feodosia-Kerch"]}
+{"id":"yyaGUvTsh26LxOvaOdwU7NeTzwH2w319","intent":"clear","at":"2026-12-28T01:38:05.281766Z","roads":["Feodosia-Kerch"]},
+{"id":"Elnw0jjmQ_3vr-iFQDmrp0XOjBku3NLI","intent":"threat","at":"2026-12-28T04:18:50.298970Z","roads":["Mariupl-Volnovaha"]},
+{"id":"EdiZ9koSO_hNSD0pOs1B9_M0pXsqMVok","intent":"threat","at":"2026-12-28T04:18:57.796050Z","roads":["Mariupl-Novoazovsk","Novoazovsk-Veselovoznesenka"]},
+{"id":"41g8NvCYof4w9TKM08X3cVcxOr2uIhci","intent":"threat","at":"2026-12-28T04:19:01.288498Z","roads":["Telmanovo-Novoazovsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6289,5 +6292,9 @@
 {"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-28T02:06:00.632Z"},
 {"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2026-12-28T02:06:00.632Z"},
 {"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-28T02:06:00.632Z"},
-{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-28T02:09:55.748Z"}
+{"road":"Debalcevo-Lugansk","status":"neutral","from":"busy","at":"2026-12-28T02:09:55.748Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-28T04:18:50.604Z"},
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T04:18:58.604Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-28T04:18:58.604Z"},
+{"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-28T04:19:01.994Z"}
 ]}

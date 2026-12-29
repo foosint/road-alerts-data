@@ -2571,7 +2571,14 @@
 {"id":"9p6kop57QZaC-6nlWu4wfXKh3EL3BbBU","intent":"threat","at":"2026-12-29T19:48:57.824618Z","roads":["Harcisk-Shahtersk"]},
 {"id":"Fr2OoCpdf93x256-ZABesIjsCMvHOIhx","intent":"threat","at":"2026-12-29T19:49:05.808028Z","roads":["Shahtersk-Torez"]},
 {"id":"DvwyCis1XuWfOTWSXiaJgd6WX0ND68Ay","intent":"threat","at":"2026-12-29T20:00:10.170835Z","roads":["Artemovsk-Debalcevo"]},
-{"id":"0xgsKfXWHszDN2cr2TJ0KKOhw-8hxTWG","intent":"threat","at":"2026-12-29T20:11:15.296702Z","roads":["Debalcevo-Alchevsk"]}
+{"id":"0xgsKfXWHszDN2cr2TJ0KKOhw-8hxTWG","intent":"threat","at":"2026-12-29T20:11:15.296702Z","roads":["Debalcevo-Alchevsk"]},
+{"id":"9_N2YgXsHMFXx_BcnjRzwPYLcfU3yS0a","intent":"threat","at":"2026-12-29T20:27:13.928394Z","roads":["Chongar-Gjankoi"]},
+{"id":"2ClMAzbuawF2BSErKTqo9qiNjPPDNlT_","intent":"threat","at":"2026-12-29T20:27:29.247009Z","roads":["Gjankoi-Simferopol"]},
+{"id":"VDKHhKHU1r7l828N2jXNeRB5hArwemC7","intent":"threat","at":"2026-12-29T20:27:40.053539Z","roads":["Simferopol-Alyshta"]},
+{"id":"jfQrY2LszgnGtYOG1CneCT_qZb4kEUuB","intent":"threat","at":"2026-12-29T20:27:56.234015Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"hZqKzwpl0bESj4hHKrNO50yJx_r_oKW6","intent":"threat","at":"2026-12-29T20:28:27.605217Z","roads":["Simferopol-Belogorsk"]},
+{"id":"sDvWpzP33pGFQtOMhxg-JcKOUFyFoCgn","intent":"threat","at":"2026-12-29T20:28:37.673915Z","roads":["Evpatoria-Simferopol"]},
+{"id":"UFc2hkEwYQ3JgkCxFKa8qzjlTQ8VFGkG","intent":"threat","at":"2026-12-29T20:29:24.880948Z","roads":["Djankoi-Feodosia"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6585,5 +6592,7 @@
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-29T20:00:10.744Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T20:10:58.070Z"},
 {"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T20:11:16.073Z"},
-{"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-29T20:26:53.605Z"}
+{"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-29T20:26:53.605Z"},
+{"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-29T20:27:14.614Z"},
+{"road":"Belogorsk-Feodosia","status":"neutral","from":"busy","at":"2026-12-29T20:30:00.704Z"}
 ]}

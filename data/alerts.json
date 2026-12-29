@@ -2536,7 +2536,12 @@
 {"id":"C-A_zzNfVp7Dc8HSut_VnmelQn32pyJB","intent":"threat","at":"2026-12-29T13:05:40.562693Z","roads":["Melitopl-Veseloe"]},
 {"id":"V_Ae2Y6jYQ_vrCX3zjZB7q8MN9J3R49S","intent":"clear","at":"2026-12-29T13:44:01.485012Z","roads":["Genichesk-Novogrigorovka"]},
 {"id":"zC5RAPUNoRBNktiGdEHDrV3yWbiizMXr","intent":"threat","at":"2026-12-29T13:45:25.266531Z","roads":["Gorskoe-Stahanov"]},
-{"id":"ATx1AMGRuf35gAKs4RaVo8xMmpsRyPgy","intent":"clear","at":"2026-12-29T13:45:52.897806Z","roads":["Gorskoe-Stahanov"]}
+{"id":"ATx1AMGRuf35gAKs4RaVo8xMmpsRyPgy","intent":"clear","at":"2026-12-29T13:45:52.897806Z","roads":["Gorskoe-Stahanov"]},
+{"id":"zARQPicjMhYbTmc1cK0vb5Zf0jY9I1r_","intent":"threat","at":"2026-12-29T13:49:11.203090Z","roads":["Gorskoe-Stahanov"]},
+{"id":"MorCejr4EDfU010hHpDdNFSfNPbJMOsU","intent":"threat","at":"2026-12-29T13:49:54.965774Z","roads":["Chongar-Gjankoi"]},
+{"id":"-kYdiwGAcDVDi-6kaziLYc_mEMcqzkdc","intent":"threat","at":"2026-12-29T13:49:59.219425Z","roads":["Gjankoi-Simferopol"]},
+{"id":"xMSxspc-gCLvBKjXwBDB6Ru1FmEO489Q","intent":"threat","at":"2026-12-29T13:50:03.938736Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"PJYZhnrBkzkJBl-Zmjw6POD0bqTGvhh-","intent":"clear","at":"2026-12-29T13:50:03.989442Z","roads":["Gorskoe-Stahanov"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6506,5 +6511,8 @@
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-29T13:14:13.243Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-29T13:20:41.489Z"},
 {"road":"Genichesk-Novogrigorovka","status":"clear","from":"neutral","at":"2026-12-29T13:44:02.288Z"},
-{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-29T13:45:53.315Z"}
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-29T13:45:53.315Z"},
+{"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-29T13:49:55.434Z"},
+{"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:49:59.603Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:50:04.459Z"}
 ]}

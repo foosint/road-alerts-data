@@ -6584,5 +6584,6 @@
 {"road":"Debalcevo-Alchevsk","status":"neutral","from":"busy","at":"2026-12-29T19:53:47.553Z"},
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-29T20:00:10.744Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T20:10:58.070Z"},
-{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T20:11:16.073Z"}
+{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T20:11:16.073Z"},
+{"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-29T20:26:53.605Z"}
 ]}

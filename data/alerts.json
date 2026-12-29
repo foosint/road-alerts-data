@@ -6466,5 +6466,6 @@
 {"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-29T09:31:44.369Z"},
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2026-12-29T09:46:25.876Z"},
 {"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-29T09:48:44.946Z"},
-{"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-29T09:53:30.091Z"}
+{"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-29T09:53:30.091Z"},
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-29T10:08:30.562Z"}
 ]}

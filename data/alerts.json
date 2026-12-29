@@ -6521,5 +6521,6 @@
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2026-12-29T14:05:04.888Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-29T14:14:33.122Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-29T14:29:32.603Z"},
-{"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-29T15:10:45.049Z"}
+{"road":"Melitopol-Molochansk","status":"busy","from":"neutral","at":"2026-12-29T15:10:45.049Z"},
+{"road":"Melitopol-Molochansk","status":"neutral","from":"busy","at":"2026-12-29T15:25:45.448Z"}
 ]}

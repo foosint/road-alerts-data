@@ -6514,5 +6514,6 @@
 {"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-29T13:45:53.315Z"},
 {"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-29T13:49:55.434Z"},
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:49:59.603Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:50:04.459Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:50:04.459Z"},
+{"road":"Genichesk-Novogrigorovka","status":"neutral","from":"clear","at":"2026-12-29T13:59:01.689Z"}
 ]}

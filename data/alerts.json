@@ -6572,5 +6572,6 @@
 {"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-29T18:48:57.663Z"},
 {"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T19:02:34.957Z"},
 {"road":"Doneck-Gorlovka","status":"neutral","from":"busy","at":"2026-12-29T19:04:41.020Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-29T19:04:44.013Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-29T19:04:44.013Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T19:32:28.936Z"}
 ]}

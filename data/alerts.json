@@ -2507,7 +2507,8 @@
 {"id":"rYnqn9q0Y-KVQ8bG4-tKFzZrU7GD6Ofs","intent":"clear","at":"2026-12-29T06:58:21.721972Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"zDKxiHX0S8nXC0QA2MTHLbnyLoGXgc5J","intent":"threat","at":"2026-12-29T07:30:04.066312Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"2DGG0lkeCwAeBC2CnMSBB68pbA4-SfGn","intent":"threat","at":"2026-12-29T07:37:36.006250Z","roads":["Berdyansk-Mariupl"]},
-{"id":"3wh-UrFbqVKf0xmgSC9EdksBqC12p_HP","intent":"threat","at":"2026-12-29T07:38:04.485563Z","roads":["Melitopl-Inzovka"]}
+{"id":"3wh-UrFbqVKf0xmgSC9EdksBqC12p_HP","intent":"threat","at":"2026-12-29T07:38:04.485563Z","roads":["Melitopl-Inzovka"]},
+{"id":"7MAvQfzn3---mda_frNqcCuXkZYOgaBk","intent":"threat","at":"2026-12-29T07:45:13.794770Z","roads":["Severodoneck-Gorskoe"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},

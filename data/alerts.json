@@ -2594,7 +2594,10 @@
 {"id":"8x2uX6YtzCeu6lAVRpSqH7-oHe_tSLzs","intent":"threat","at":"2026-12-29T21:38:25.054622Z","roads":["Debalcevo-Alchevsk"]},
 {"id":"oJ6gee7_UhBo9uukp3xzKz2xeJiQI59w","intent":"threat","at":"2026-12-29T22:01:35.232053Z","roads":["Artemovsk-Debalcevo"]},
 {"id":"MArAou0DJY0LulZGk8hCjHc82GNfBuW1","intent":"clear","at":"2026-12-29T22:10:50.293697Z","roads":["Torez-KrasniyLuch"]},
-{"id":"w-yr1vSlL_wpIMj1k_fxEwoDbx8evX-4","intent":"clear","at":"2026-12-29T22:10:55.025876Z","roads":["Harcisk-Shahtersk"]}
+{"id":"w-yr1vSlL_wpIMj1k_fxEwoDbx8evX-4","intent":"clear","at":"2026-12-29T22:10:55.025876Z","roads":["Harcisk-Shahtersk"]},
+{"id":"qzOZMnQIfofkkOGQiyFNfkSImEWAFPNQ","intent":"clear","at":"2026-12-29T22:53:03.175259Z","roads":["Chongar-Gjankoi"]},
+{"id":"Z0AWZX2swbl-zNJNrLFqMbkCjGOfK9dg","intent":"clear","at":"2026-12-29T22:53:20.715283Z","roads":["Simferopol-Alyshta"]},
+{"id":"rNYKIrG-8CXt-IcAIUePhQ4VV-R0uJSB","intent":"clear","at":"2026-12-29T22:53:46.223849Z","roads":["Gjankoi-Simferopol"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6631,5 +6634,8 @@
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T22:18:03.339Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T22:18:49.223Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2026-12-29T22:28:00.508Z"},
-{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-29T22:28:00.508Z"}
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-29T22:28:00.508Z"},
+{"road":"Chongar-Gjankoi","status":"clear","from":"busy","at":"2026-12-29T22:53:03.767Z"},
+{"road":"Simferopol-Alyshta","status":"clear","from":"busy","at":"2026-12-29T22:53:21.699Z"},
+{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-29T22:53:46.765Z"}
 ]}

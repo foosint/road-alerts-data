@@ -6494,5 +6494,6 @@
 {"road":"Gorskoe-Stahanov","status":"clear","from":"busy","at":"2026-12-29T12:45:04.511Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-29T12:52:46.667Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-29T12:54:55.728Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-29T12:59:12.918Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-29T12:59:12.918Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2026-12-29T13:00:04.921Z"}
 ]}

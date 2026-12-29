@@ -6578,5 +6578,6 @@
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-29T19:04:44.013Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2026-12-29T19:32:28.936Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-29T19:48:58.435Z"},
-{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-29T19:49:06.515Z"}
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-29T19:49:06.515Z"},
+{"road":"Debalcevo-Alchevsk","status":"neutral","from":"busy","at":"2026-12-29T19:53:47.553Z"}
 ]}

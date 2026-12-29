@@ -6620,5 +6620,6 @@
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-29T21:28:00.563Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-29T21:28:00.563Z"},
 {"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-29T21:37:29.929Z"},
-{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T21:38:25.981Z"}
+{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T21:38:25.981Z"},
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"busy","at":"2026-12-29T21:46:15.231Z"}
 ]}

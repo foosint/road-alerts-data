@@ -6605,5 +6605,6 @@
 {"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-29T20:30:04.697Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-29T21:00:13.602Z"},
 {"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-29T21:00:15.609Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-29T21:00:20.879Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-29T21:00:20.879Z"},
+{"road":"Debalcevo-Alchevsk","status":"neutral","from":"busy","at":"2026-12-29T21:10:16.040Z"}
 ]}

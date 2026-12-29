@@ -2603,7 +2603,11 @@
 {"id":"9kssq5XXdbI7y4bPfeA-BwdG10nGQbGP","intent":"clear","at":"2026-12-29T22:55:19.203852Z","roads":["Evpatoria-Simferopol"]},
 {"id":"aEIXvQdFMEo0Q4tXa2Px_XVH7n_fkSis","intent":"clear","at":"2026-12-29T22:55:48.026593Z","roads":["Djankoi-Feodosia"]},
 {"id":"u8fD07kZohQq4-rI5fIYUdbeLswoXtsL","intent":"clear","at":"2026-12-29T22:56:15.871415Z","roads":["Belogorsk-Feodosia"]},
-{"id":"EZgQSI78xe_vtOA7eiMEscseUPhvu8Qx","intent":"clear","at":"2026-12-29T22:56:43.194850Z","roads":["Sydak-Feodosia"]}
+{"id":"EZgQSI78xe_vtOA7eiMEscseUPhvu8Qx","intent":"clear","at":"2026-12-29T22:56:43.194850Z","roads":["Sydak-Feodosia"]},
+{"id":"YFqMfWSI3JY7uN3KF5hkipMwWla_8myy","intent":"clear","at":"2026-12-29T22:57:07.957301Z","roads":["Feodosia-Kerch"]},
+{"id":"SjAH0TPUH23APsFe_S97l-sF0U8TCniX","intent":"threat","at":"2026-12-29T22:57:25.392241Z","roads":["Harcisk-Shahtersk"]},
+{"id":"0HWTkDJOgHMEirDmpMbVGeZaBaFI0bZL","intent":"threat","at":"2026-12-29T22:57:30.134708Z","roads":["Shahtersk-Torez"]},
+{"id":"gejYfl1oWjKfFa2NlFb16sPJo-Zh5mLA","intent":"clear","at":"2026-12-29T22:57:49.867813Z","roads":["Kerch-Taman"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6649,5 +6653,9 @@
 {"road":"Evpatoria-Simferopol","status":"clear","from":"busy","at":"2026-12-29T22:55:19.774Z"},
 {"road":"Djankoi-Feodosia","status":"clear","from":"busy","at":"2026-12-29T22:55:48.787Z"},
 {"road":"Belogorsk-Feodosia","status":"clear","from":"busy","at":"2026-12-29T22:56:16.796Z"},
-{"road":"Sydak-Feodosia","status":"clear","from":"busy","at":"2026-12-29T22:56:43.802Z"}
+{"road":"Sydak-Feodosia","status":"clear","from":"busy","at":"2026-12-29T22:56:43.802Z"},
+{"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-29T22:57:08.814Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-29T22:57:25.841Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-29T22:57:30.831Z"},
+{"road":"Kerch-Taman","status":"clear","from":"busy","at":"2026-12-29T22:57:50.829Z"}
 ]}

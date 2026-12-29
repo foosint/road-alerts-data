@@ -2521,7 +2521,8 @@
 {"id":"E2IUG4SW8EDynxnirYy7ShmkWpECDgBg","intent":"clear","at":"2026-12-29T09:31:43.505434Z","roads":["Lugansk-Zhelobok"]},
 {"id":"-MP6gn33j_IrxcuZoFZ3fZ-0ESjYqVFj","intent":"clear","at":"2026-12-29T09:33:44.334782Z","roads":["Lugansk-Zhelobok"]},
 {"id":"LdGameOowkvo2qdHIibn-SgIXb5Pf6t7","intent":"clear","at":"2026-12-29T09:53:29.794145Z","roads":["Lugansk-Zhelobok"]},
-{"id":"o0YmdbL9JCd-ww4A1Nh1puVOgDZiG_Ok","intent":"clear","at":"2026-12-29T10:35:29.595120Z","roads":["Lugansk-Zhelobok"]}
+{"id":"o0YmdbL9JCd-ww4A1Nh1puVOgDZiG_Ok","intent":"clear","at":"2026-12-29T10:35:29.595120Z","roads":["Lugansk-Zhelobok"]},
+{"id":"s_pSagVeCTj8LkHwxBEyFnOJ8uU7W9lV","intent":"clear","at":"2026-12-29T11:04:54.846576Z","roads":["Lugansk-Schastye"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6470,5 +6471,6 @@
 {"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-29T09:53:30.091Z"},
 {"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-29T10:08:30.562Z"},
 {"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-29T10:35:30.282Z"},
-{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-29T10:50:29.797Z"}
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-29T10:50:29.797Z"},
+{"road":"Lugansk-Schastye","status":"clear","from":"neutral","at":"2026-12-29T11:04:55.283Z"}
 ]}

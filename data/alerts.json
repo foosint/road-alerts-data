@@ -2578,7 +2578,11 @@
 {"id":"jfQrY2LszgnGtYOG1CneCT_qZb4kEUuB","intent":"threat","at":"2026-12-29T20:27:56.234015Z","roads":["Krasnoperekopsk-Simferopol"]},
 {"id":"hZqKzwpl0bESj4hHKrNO50yJx_r_oKW6","intent":"threat","at":"2026-12-29T20:28:27.605217Z","roads":["Simferopol-Belogorsk"]},
 {"id":"sDvWpzP33pGFQtOMhxg-JcKOUFyFoCgn","intent":"threat","at":"2026-12-29T20:28:37.673915Z","roads":["Evpatoria-Simferopol"]},
-{"id":"UFc2hkEwYQ3JgkCxFKa8qzjlTQ8VFGkG","intent":"threat","at":"2026-12-29T20:29:24.880948Z","roads":["Djankoi-Feodosia"]}
+{"id":"UFc2hkEwYQ3JgkCxFKa8qzjlTQ8VFGkG","intent":"threat","at":"2026-12-29T20:29:24.880948Z","roads":["Djankoi-Feodosia"]},
+{"id":"aBAV5dEmpRwXtkcJGWyOvj-u-wAvBMdS","intent":"threat","at":"2026-12-29T20:30:03.804957Z","roads":["Belogorsk-Feodosia"]},
+{"id":"JT8Dp38Zcc5_R5noNWDb7WWzslCwsLmQ","intent":"threat","at":"2026-12-29T20:30:40.237334Z","roads":["Sydak-Feodosia"]},
+{"id":"JA0DxqmQfITIC-gBAs1F38sox8j5g9Wd","intent":"threat","at":"2026-12-29T20:31:10.828588Z","roads":["Feodosia-Kerch"]},
+{"id":"zKBmYQdwVhY7jLLOOzW4Q8Jerk20TJHe","intent":"threat","at":"2026-12-29T20:31:43.744301Z","roads":["Kerch-Taman"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6594,5 +6598,6 @@
 {"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-29T20:11:16.073Z"},
 {"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-29T20:26:53.605Z"},
 {"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-29T20:27:14.614Z"},
-{"road":"Belogorsk-Feodosia","status":"neutral","from":"busy","at":"2026-12-29T20:30:00.704Z"}
+{"road":"Belogorsk-Feodosia","status":"neutral","from":"busy","at":"2026-12-29T20:30:00.704Z"},
+{"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-29T20:30:04.697Z"}
 ]}

@@ -2524,7 +2524,9 @@
 {"id":"o0YmdbL9JCd-ww4A1Nh1puVOgDZiG_Ok","intent":"clear","at":"2026-12-29T10:35:29.595120Z","roads":["Lugansk-Zhelobok"]},
 {"id":"s_pSagVeCTj8LkHwxBEyFnOJ8uU7W9lV","intent":"clear","at":"2026-12-29T11:04:54.846576Z","roads":["Lugansk-Schastye"]},
 {"id":"wE2HYDbthHiSjM_HfHiYP2oc3jpEI8qZ","intent":"threat","at":"2026-12-29T11:30:55.282938Z","roads":["Gjankoi-Simferopol"]},
-{"id":"ywymd7KdunREezoiMIQqqBdvDnoEae5I","intent":"threat","at":"2026-12-29T11:31:11.046547Z","roads":["Krasnoperekopsk-Simferopol"]}
+{"id":"ywymd7KdunREezoiMIQqqBdvDnoEae5I","intent":"threat","at":"2026-12-29T11:31:11.046547Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"t1koSUKn0J-TPIetxcbTLVIkRQK5dzgi","intent":"clear","at":"2026-12-29T12:25:17.275175Z","roads":["Gjankoi-Simferopol"]},
+{"id":"F-WEnAP7YD_DCTbQbsx1zROf6ne4i8Aq","intent":"clear","at":"2026-12-29T12:25:41.030030Z","roads":["Krasnoperekopsk-Simferopol"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6477,5 +6479,7 @@
 {"road":"Lugansk-Schastye","status":"clear","from":"neutral","at":"2026-12-29T11:04:55.283Z"},
 {"road":"Lugansk-Schastye","status":"neutral","from":"clear","at":"2026-12-29T11:19:55.760Z"},
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T11:30:56.053Z"},
-{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T11:31:12.057Z"}
+{"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T11:31:12.057Z"},
+{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2026-12-29T12:25:17.996Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2026-12-29T12:25:42.005Z"}
 ]}

@@ -6433,5 +6433,7 @@
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-29T07:30:04.267Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-29T07:37:36.601Z"},
 {"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-29T07:38:04.596Z"},
-{"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2026-12-29T07:48:31.945Z"}
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2026-12-29T07:48:31.945Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-29T07:52:36.036Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-29T07:53:05.042Z"}
 ]}

@@ -6657,5 +6657,9 @@
 {"road":"Feodosia-Kerch","status":"clear","from":"busy","at":"2026-12-29T22:57:08.814Z"},
 {"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-29T22:57:25.841Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-29T22:57:30.831Z"},
-{"road":"Kerch-Taman","status":"clear","from":"busy","at":"2026-12-29T22:57:50.829Z"}
+{"road":"Kerch-Taman","status":"clear","from":"busy","at":"2026-12-29T22:57:50.829Z"},
+{"road":"Debalcevo-Alchevsk","status":"neutral","from":"busy","at":"2026-12-29T23:07:26.148Z"},
+{"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-29T23:08:21.194Z"},
+{"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2026-12-29T23:08:47.199Z"},
+{"road":"Chongar-Gjankoi","status":"neutral","from":"clear","at":"2026-12-29T23:09:00.210Z"}
 ]}

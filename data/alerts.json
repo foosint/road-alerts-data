@@ -6667,5 +6667,8 @@
 {"road":"Evpatoria-Simferopol","status":"neutral","from":"clear","at":"2026-12-29T23:10:19.248Z"},
 {"road":"Djankoi-Feodosia","status":"neutral","from":"clear","at":"2026-12-29T23:10:48.269Z"},
 {"road":"Belogorsk-Feodosia","status":"neutral","from":"clear","at":"2026-12-29T23:11:16.285Z"},
-{"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-29T23:11:43.293Z"}
+{"road":"Sydak-Feodosia","status":"neutral","from":"clear","at":"2026-12-29T23:11:43.293Z"},
+{"road":"Feodosia-Kerch","status":"neutral","from":"clear","at":"2026-12-29T23:12:08.306Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-29T23:12:26.319Z"},
+{"road":"Kerch-Taman","status":"neutral","from":"clear","at":"2026-12-29T23:12:50.325Z"}
 ]}

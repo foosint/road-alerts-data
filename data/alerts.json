@@ -2582,7 +2582,10 @@
 {"id":"aBAV5dEmpRwXtkcJGWyOvj-u-wAvBMdS","intent":"threat","at":"2026-12-29T20:30:03.804957Z","roads":["Belogorsk-Feodosia"]},
 {"id":"JT8Dp38Zcc5_R5noNWDb7WWzslCwsLmQ","intent":"threat","at":"2026-12-29T20:30:40.237334Z","roads":["Sydak-Feodosia"]},
 {"id":"JA0DxqmQfITIC-gBAs1F38sox8j5g9Wd","intent":"threat","at":"2026-12-29T20:31:10.828588Z","roads":["Feodosia-Kerch"]},
-{"id":"zKBmYQdwVhY7jLLOOzW4Q8Jerk20TJHe","intent":"threat","at":"2026-12-29T20:31:43.744301Z","roads":["Kerch-Taman"]}
+{"id":"zKBmYQdwVhY7jLLOOzW4Q8Jerk20TJHe","intent":"threat","at":"2026-12-29T20:31:43.744301Z","roads":["Kerch-Taman"]},
+{"id":"WhgVQSbFjmCtNwNv3QY82jnZWJL2ha40","intent":"clear","at":"2026-12-29T21:00:12.917093Z","roads":["Doneck-Harcisk"]},
+{"id":"cUgOzCdbed3Dr9Fxb5ia4exQLN3nCi7J","intent":"clear","at":"2026-12-29T21:00:14.925180Z","roads":["Harcisk-Shahtersk"]},
+{"id":"tKpNJOQNKCUTNTYuh7kRjtrfdOWNRqQB","intent":"clear","at":"2026-12-29T21:00:19.981829Z","roads":["Shahtersk-Torez"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6599,5 +6602,8 @@
 {"road":"Chongar-Gjankoi","status":"neutral","from":"busy","at":"2026-12-29T20:26:53.605Z"},
 {"road":"Chongar-Gjankoi","status":"busy","from":"neutral","at":"2026-12-29T20:27:14.614Z"},
 {"road":"Belogorsk-Feodosia","status":"neutral","from":"busy","at":"2026-12-29T20:30:00.704Z"},
-{"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-29T20:30:04.697Z"}
+{"road":"Belogorsk-Feodosia","status":"busy","from":"neutral","at":"2026-12-29T20:30:04.697Z"},
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2026-12-29T21:00:13.602Z"},
+{"road":"Harcisk-Shahtersk","status":"clear","from":"busy","at":"2026-12-29T21:00:15.609Z"},
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-29T21:00:20.879Z"}
 ]}

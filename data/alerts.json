@@ -6518,5 +6518,6 @@
 {"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2026-12-29T13:50:04.459Z"},
 {"road":"Genichesk-Novogrigorovka","status":"neutral","from":"clear","at":"2026-12-29T13:59:01.689Z"},
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2026-12-29T14:05:04.888Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-29T14:14:33.122Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-29T14:14:33.122Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-29T14:29:32.603Z"}
 ]}

@@ -6854,5 +6854,6 @@
 {"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2026-12-30T12:32:41.016Z"},
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2026-12-30T12:47:40.503Z"},
 {"road":"Lugansk-Zhelobok","status":"busy","from":"neutral","at":"2026-12-30T12:54:07.698Z"},
-{"road":"Rovenki-Sverdlovsk","status":"busy","from":"neutral","at":"2026-12-30T13:03:34.047Z"}
+{"road":"Rovenki-Sverdlovsk","status":"busy","from":"neutral","at":"2026-12-30T13:03:34.047Z"},
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"busy","at":"2026-12-30T13:09:08.132Z"}
 ]}

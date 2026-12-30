@@ -6729,5 +6729,10 @@
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-30T05:44:29.710Z"},
 {"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-30T05:44:50.675Z"},
 {"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-30T05:45:01.687Z"},
-{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-30T05:45:22.688Z"}
+{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-30T05:45:22.688Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-30T05:58:43.043Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T05:59:03.043Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-30T05:59:21.052Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-30T05:59:30.054Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T05:59:51.060Z"}
 ]}

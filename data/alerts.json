@@ -6993,5 +6993,6 @@
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-30T19:45:15.762Z"},
-{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-30T19:46:43.794Z"}
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-30T19:46:43.794Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-30T20:00:16.182Z"}
 ]}

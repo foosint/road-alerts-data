@@ -2677,7 +2677,8 @@
 {"id":"-Kp8YWwSPmocy_NZKAdfqb51iBG_7Uvx","intent":"clear","at":"2026-12-30T11:23:40.459906Z","roads":["Shahtersk-Torez"]},
 {"id":"GtsRk4z3VvNLGPXnRgprEmUhY4MVNncr","intent":"clear","at":"2026-12-30T11:51:40.867126Z","roads":["Gorskoe-Stahanov"]},
 {"id":"KRT61oeALa7Ea5IDBSPbNgw7Crekeuvi","intent":"threat","at":"2026-12-30T12:28:22.717752Z","roads":["Severodoneck-Gorskoe"]},
-{"id":"KcecasnWppJYoKSOuUlEsp1WkEOHim95","intent":"clear","at":"2026-12-30T12:32:40.345912Z","roads":["Severodoneck-Gorskoe"]}
+{"id":"KcecasnWppJYoKSOuUlEsp1WkEOHim95","intent":"clear","at":"2026-12-30T12:32:40.345912Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"15Cge8nuoa7VKETmYgJkuubl6A769XeA","intent":"threat","at":"2026-12-30T12:54:07.568965Z","roads":["Lugansk-Zhelobok"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6850,5 +6851,6 @@
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2026-12-30T12:06:41.127Z"},
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-30T12:28:22.916Z"},
 {"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2026-12-30T12:32:41.016Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2026-12-30T12:47:40.503Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2026-12-30T12:47:40.503Z"},
+{"road":"Lugansk-Zhelobok","status":"busy","from":"neutral","at":"2026-12-30T12:54:07.698Z"}
 ]}

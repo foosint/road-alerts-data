@@ -2613,7 +2613,8 @@
 {"id":"kojSyB0SRGwYOP8BTgVqYA2nJLCGMaw0","intent":"threat","at":"2026-12-30T00:38:47.407062Z","roads":["Simferopol-Alyshta"]},
 {"id":"56d7JmxEmNsoa7iXxO-M50r3amUHPrzH","intent":"threat","at":"2026-12-30T00:38:55.557738Z","roads":["Evpatoria-Simferopol"]},
 {"id":"8Te0D1ABpHIAIHSNcrKgvijZc_kjZgM7","intent":"threat","at":"2026-12-30T00:39:05.132349Z","roads":["Simferopol-Sevastopol"]},
-{"id":"kj5Czel1IIe-Sq3_ITtTZGdGEzel1RMB","intent":"threat","at":"2026-12-30T00:39:13.229785Z","roads":["Sevastopol-Yalta"]}
+{"id":"kj5Czel1IIe-Sq3_ITtTZGdGEzel1RMB","intent":"threat","at":"2026-12-30T00:39:13.229785Z","roads":["Sevastopol-Yalta"]},
+{"id":"MbcxsGwSs25nFr3nYAqH9HIPLkX9cseR","intent":"threat","at":"2026-12-30T03:45:45.622536Z","roads":["Artemovsk-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6684,5 +6685,6 @@
 {"road":"Simferopol-Alyshta","status":"busy","from":"neutral","at":"2026-12-30T00:38:48.374Z"},
 {"road":"Evpatoria-Simferopol","status":"busy","from":"neutral","at":"2026-12-30T00:38:56.375Z"},
 {"road":"Simferopol-Sevastopol","status":"busy","from":"neutral","at":"2026-12-30T00:39:05.383Z"},
-{"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-30T00:39:13.433Z"}
+{"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-30T00:39:13.433Z"},
+{"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T03:45:46.542Z"}
 ]}

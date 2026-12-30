@@ -6674,5 +6674,6 @@
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-29T23:12:26.319Z"},
 {"road":"Kerch-Taman","status":"neutral","from":"clear","at":"2026-12-29T23:12:50.325Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2026-12-30T00:08:07.390Z"},
-{"road":"Harcisk-Shahtersk","status":"clear","from":"neutral","at":"2026-12-30T00:08:16.438Z"}
+{"road":"Harcisk-Shahtersk","status":"clear","from":"neutral","at":"2026-12-30T00:08:16.438Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-30T00:25:26.014Z"}
 ]}

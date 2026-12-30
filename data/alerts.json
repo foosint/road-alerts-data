@@ -7040,5 +7040,9 @@
 {"road":"Artemovsk-ChasovYar","status":"clear","from":"busy","at":"2026-12-30T21:18:21.840Z"},
 {"road":"Debalcevo-Alchevsk","status":"clear","from":"busy","at":"2026-12-30T21:19:13.942Z"},
 {"road":"Debalcevo-Mius","status":"clear","from":"busy","at":"2026-12-30T21:19:54.024Z"},
-{"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-30T21:20:20.973Z"}
+{"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2026-12-30T21:20:20.973Z"},
+{"road":"Doneck-Gorlovka","status":"neutral","from":"clear","at":"2026-12-30T21:31:27.357Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T21:31:52.369Z"},
+{"road":"Svetlodarsk-Artemovsk","status":"neutral","from":"clear","at":"2026-12-30T21:32:24.387Z"},
+{"road":"Artemovsk-Popasnaya","status":"neutral","from":"clear","at":"2026-12-30T21:32:52.399Z"}
 ]}

@@ -6754,5 +6754,6 @@
 {"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-30T06:17:45.700Z"},
 {"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-30T06:17:48.681Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T06:25:19.977Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T06:33:30.321Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T06:33:30.321Z"},
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-30T06:40:19.522Z"}
 ]}

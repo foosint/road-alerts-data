@@ -6844,5 +6844,6 @@
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2026-12-30T11:25:08.889Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2026-12-30T11:38:24.298Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-30T11:38:41.304Z"},
-{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-30T11:51:41.779Z"}
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-30T11:51:41.779Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2026-12-30T12:06:41.127Z"}
 ]}

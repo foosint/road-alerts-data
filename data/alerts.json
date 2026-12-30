@@ -6805,5 +6805,6 @@
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2026-12-30T09:52:58.972Z"},
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2026-12-30T09:56:57.130Z"},
 {"road":"Starobelsk-RovenkiVne","status":"neutral","from":"clear","at":"2026-12-30T09:57:34.142Z"},
-{"road":"Lugansk-StanicaLuganskaya","status":"neutral","from":"clear","at":"2026-12-30T09:57:39.144Z"}
+{"road":"Lugansk-StanicaLuganskaya","status":"neutral","from":"clear","at":"2026-12-30T09:57:39.144Z"},
+{"road":"Doneck-Gorlovka","status":"neutral","from":"clear","at":"2026-12-30T10:01:19.261Z"}
 ]}

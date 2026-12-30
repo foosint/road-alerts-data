@@ -6961,5 +6961,6 @@
 {"road":"KrasniyLuch-Antracit","status":"neutral","from":"busy","at":"2026-12-30T18:14:07.061Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-30T18:14:33.071Z"},
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-30T18:17:39.143Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T18:21:20.235Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T18:21:20.235Z"},
+{"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-30T18:32:38.732Z"}
 ]}

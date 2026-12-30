@@ -2716,7 +2716,13 @@
 {"id":"BdVK9KSPDzp4dWXuQskofuoEaBVdTWEN","intent":"threat","at":"2026-12-30T16:46:43.807581Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"jlkbBbSlS6CylLRc435qUNDMMY11YFD7","intent":"threat","at":"2026-12-30T17:02:30.054996Z","roads":["Melitopl-Veseloe"]},
 {"id":"4gs9LDxgObwtLd6RMFruvf4Of2_4nTTS","intent":"threat","at":"2026-12-30T17:52:35.776581Z","roads":["Berdyansk-Tokmak"]},
-{"id":"hq-PrSPuLnkRURO1uJBOoxh9PZrAw-EW","intent":"threat","at":"2026-12-30T17:54:32.718759Z","roads":["Melitopl-Prishib"]}
+{"id":"hq-PrSPuLnkRURO1uJBOoxh9PZrAw-EW","intent":"threat","at":"2026-12-30T17:54:32.718759Z","roads":["Melitopl-Prishib"]},
+{"id":"vRgfxaxTqblYpoWrREoonhyrUIIDI4FH","intent":"threat","at":"2026-12-30T17:57:34.299423Z","roads":["Berdyansk-Mariupl"]},
+{"id":"Hf2gmghjLoc6UuxuinMqVNNiTDML0OIx","intent":"threat","at":"2026-12-30T17:58:08.479996Z","roads":["Rovenki-Antracit"]},
+{"id":"t-sUW7gdECOkIQva4YZGUZbPcZy9UKQG","intent":"threat","at":"2026-12-30T17:59:06.636571Z","roads":["KrasniyLuch-Antracit"]},
+{"id":"ZAL8Lvgo1IcvYhWwWel87lr8N4emgEXe","intent":"threat","at":"2026-12-30T17:59:22.841895Z","roads":["Berdyansk-Mariupl"]},
+{"id":"bc1fNcWkAkcH_8l-Cjzsmb_mzxxY5f5T","intent":"threat","at":"2026-12-30T17:59:32.688037Z","roads":["Inzovka-Berdyansk"]},
+{"id":"dQBT4HfAiyE2IMd6_uZuvJJFtQUEKxgN","intent":"threat","at":"2026-12-30T17:59:54.657278Z","roads":["Berdyansk-Mariupl"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6940,5 +6946,8 @@
 {"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-30T17:02:30.941Z"},
 {"road":"Melitopl-Veseloe","status":"neutral","from":"busy","at":"2026-12-30T17:17:30.289Z"},
 {"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-30T17:52:36.426Z"},
-{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T17:54:33.489Z"}
+{"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T17:54:33.489Z"},
+{"road":"Rovenki-Antracit","status":"busy","from":"neutral","at":"2026-12-30T17:58:08.602Z"},
+{"road":"KrasniyLuch-Antracit","status":"busy","from":"neutral","at":"2026-12-30T17:59:07.627Z"},
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-30T17:59:33.603Z"}
 ]}

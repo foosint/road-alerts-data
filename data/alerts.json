@@ -6980,5 +6980,15 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-30T19:01:55.536Z"},
 {"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-30T19:10:24.768Z"},
 {"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-30T19:14:11.889Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T19:31:44.359Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T19:31:44.359Z"},
+{"road":"Berdyansk-Mariupl","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-30T19:43:00.728Z"}
 ]}

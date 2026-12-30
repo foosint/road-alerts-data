@@ -6863,5 +6863,6 @@
 {"road":"Rovenki-Sverdlovsk","status":"clear","from":"busy","at":"2026-12-30T13:13:09.298Z"},
 {"road":"Berdyansk-Tokmak","status":"busy","from":"neutral","at":"2026-12-30T13:19:01.503Z"},
 {"road":"Rovenki-Antracit","status":"neutral","from":"clear","at":"2026-12-30T13:27:45.781Z"},
-{"road":"Rovenki-Sverdlovsk","status":"neutral","from":"clear","at":"2026-12-30T13:28:09.789Z"}
+{"road":"Rovenki-Sverdlovsk","status":"neutral","from":"clear","at":"2026-12-30T13:28:09.789Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-30T13:34:00.979Z"}
 ]}

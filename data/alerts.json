@@ -2659,7 +2659,10 @@
 {"id":"gk7YABVXCo0n7vXUl4Vw4s21QTJ5EXLF","intent":"threat","at":"2026-12-30T09:33:07.816135Z","roads":["Melitopl-Prishib"]},
 {"id":"beM5tP4UbbEAIxCXWs38bYHpMVr1n6We","intent":"threat","at":"2026-12-30T09:37:58.757320Z","roads":["Gorskoe-Stahanov"]},
 {"id":"S2wQP9yyCdrlHgtbzqrhXs4QdOjKsUwB","intent":"threat","at":"2026-12-30T09:39:59.727431Z","roads":["Berdyansk-Mariupl"]},
-{"id":"2glTksgB1ig3lposUO1tYHg6D0fd0VQ5","intent":"clear","at":"2026-12-30T09:41:56.358652Z","roads":["Gorskoe-Zhelobok"]}
+{"id":"2glTksgB1ig3lposUO1tYHg6D0fd0VQ5","intent":"clear","at":"2026-12-30T09:41:56.358652Z","roads":["Gorskoe-Zhelobok"]},
+{"id":"t8DSBZ-hRGve-TZhXRtqlktJv2cmPODc","intent":"clear","at":"2026-12-30T09:42:04.918848Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"Q9W09kl72p_PCgRsCSXMJP_yDjM44MQC","intent":"clear","at":"2026-12-30T09:42:34.046644Z","roads":["Starobelsk-RovenkiVne"]},
+{"id":"sji9_KrJxM-T8tZhbw2LiaJcC04AXD8R","intent":"clear","at":"2026-12-30T09:42:39.116345Z","roads":["Lugansk-StanicaLuganskaya"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6790,5 +6793,8 @@
 {"road":"Doneck-Gorlovka","status":"busy","from":"clear","at":"2026-12-30T09:16:56.928Z"},
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T09:33:08.350Z"},
 {"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2026-12-30T09:37:59.504Z"},
-{"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-30T09:41:56.681Z"}
+{"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-30T09:41:56.681Z"},
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2026-12-30T09:42:05.641Z"},
+{"road":"Starobelsk-RovenkiVne","status":"clear","from":"neutral","at":"2026-12-30T09:42:34.630Z"},
+{"road":"Lugansk-StanicaLuganskaya","status":"clear","from":"neutral","at":"2026-12-30T09:42:39.685Z"}
 ]}

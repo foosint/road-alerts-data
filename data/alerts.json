@@ -2620,7 +2620,10 @@
 {"id":"iy57ALsaq72adO8cP2flS1ourkQyQhH7","intent":"clear","at":"2026-12-30T04:52:18.895992Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"WyEAzkViRQyitrDdMdfOVbT3PQK4iEkN","intent":"clear","at":"2026-12-30T04:52:51.065554Z","roads":["Artemovsk-Debalcevo"]},
 {"id":"dPeA6f11FKpee6tFLn99vHfH6GLM1wcg","intent":"clear","at":"2026-12-30T04:53:19.068293Z","roads":["Debalcevo-Alchevsk"]},
-{"id":"xwBjJNvDx2cx4k0L_rkv11nb1wC9s6_9","intent":"clear","at":"2026-12-30T05:08:47.397965Z","roads":["Simferopol-Alyshta"]}
+{"id":"xwBjJNvDx2cx4k0L_rkv11nb1wC9s6_9","intent":"clear","at":"2026-12-30T05:08:47.397965Z","roads":["Simferopol-Alyshta"]},
+{"id":"9mxQu1S0dLlgp1QLI9rG9s-buRDB7Nx-","intent":"clear","at":"2026-12-30T05:09:14.931436Z","roads":["Evpatoria-Simferopol"]},
+{"id":"CkIdv_U3JOSvelFyVQbuimcI_sgTEthv","intent":"clear","at":"2026-12-30T05:09:45.463181Z","roads":["Simferopol-Sevastopol"]},
+{"id":"XKJQwNBScFmI80_rbVIvqwtl5M2djHqn","intent":"clear","at":"2026-12-30T05:10:32.491686Z","roads":["Sevastopol-Yalta"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6701,5 +6704,8 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T05:07:19.107Z"},
 {"road":"Artemovsk-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T05:07:51.131Z"},
 {"road":"Debalcevo-Alchevsk","status":"neutral","from":"clear","at":"2026-12-30T05:08:19.136Z"},
-{"road":"Simferopol-Alyshta","status":"clear","from":"busy","at":"2026-12-30T05:08:48.152Z"}
+{"road":"Simferopol-Alyshta","status":"clear","from":"busy","at":"2026-12-30T05:08:48.152Z"},
+{"road":"Evpatoria-Simferopol","status":"clear","from":"busy","at":"2026-12-30T05:09:15.219Z"},
+{"road":"Simferopol-Sevastopol","status":"clear","from":"busy","at":"2026-12-30T05:09:46.193Z"},
+{"road":"Sevastopol-Yalta","status":"clear","from":"busy","at":"2026-12-30T05:10:33.212Z"}
 ]}

@@ -2692,7 +2692,12 @@
 {"id":"huKC_D4CUpfBpI0hr_TEkLsrADqKH9c8","intent":"threat","at":"2026-12-30T15:51:17.564295Z","roads":["Volnovaha-Doneck"]},
 {"id":"ElMZ4icPC21SYDmngI2yIgtmqNsDA4R9","intent":"threat","at":"2026-12-30T15:51:19.147971Z","roads":["Mariupl-Volnovaha"]},
 {"id":"RFEb39mBiM4cwzcggJBgDz6f_9MbZklx","intent":"threat","at":"2026-12-30T15:51:22.265010Z","roads":["Berdyansk-Mariupl"]},
-{"id":"VDqhGMNGkDccHVjs188xM_QXBKMu17t2","intent":"threat","at":"2026-12-30T15:56:09.351019Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"VDqhGMNGkDccHVjs188xM_QXBKMu17t2","intent":"threat","at":"2026-12-30T15:56:09.351019Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"C656js4kaJbz5-dqGQ8HsNtfCcin3y5h","intent":"threat","at":"2026-12-30T16:07:23.735254Z","roads":["Doneck-Harcisk"]},
+{"id":"w4Bpm3RLeEKp0ECmII_wpXXiPpj1EZX7","intent":"threat","at":"2026-12-30T16:07:27.876509Z","roads":["Harcisk-Shahtersk"]},
+{"id":"N-I0yFo5eUK1Q4rYo6tzgSleDqD2oOA8","intent":"threat","at":"2026-12-30T16:07:39.028785Z","roads":["Shahtersk-Torez"]},
+{"id":"VW60MH1jL4epFFHcUHwdrQQDSV5nP30r","intent":"threat","at":"2026-12-30T16:08:11.333082Z","roads":["Melitopl-Inzovka"]},
+{"id":"hHxI1a8GX2Tfr6xTDEuU6Nf8d-FaY8l-","intent":"threat","at":"2026-12-30T16:08:49.527942Z","roads":["Torez-KrasniyLuch"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6884,5 +6889,10 @@
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-30T15:51:18.496Z"},
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-30T15:51:19.431Z"},
 {"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-30T15:51:22.335Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T15:56:09.564Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T15:56:09.564Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2026-12-30T16:07:24.051Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2026-12-30T16:07:28.967Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2026-12-30T16:07:40.041Z"},
+{"road":"Melitopl-Inzovka","status":"busy","from":"neutral","at":"2026-12-30T16:08:11.926Z"},
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2026-12-30T16:08:50.150Z"}
 ]}

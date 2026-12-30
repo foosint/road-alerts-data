@@ -1,6 +1,8 @@
 {"statusSince":"2026-11-18T11:18:25Z","roads":{
 "Armyansk-Chaplinka":{"from":"Армянск","to":"Чаплинка"},
+"Artemovsk-ChasovYar":{"from":"Артёмовск","to":"Часов Яр"},
 "Artemovsk-Debalcevo":{"from":"Артёмовск","to":"Дебальцево"},
+"Artemovsk-Popasnaya":{"from":"Артёмовск","to":"Попасная"},
 "Belogorsk-Feodosia":{"from":"Белогорск","to":"Феодосия"},
 "Berdyansk-Mariupl":{"from":"Бердянск","to":"Мариуполь"},
 "Berdyansk-Tokmak":{"from":"Бердянск","to":"Токмак"},
@@ -2652,7 +2654,8 @@
 {"id":"cmchq3lCchARyiJosSlBA6ufOcewwvP1","intent":"threat","at":"2026-12-30T08:28:14.548812Z","roads":["Doneck-Gorlovka"]},
 {"id":"3jGqoKvdwqJ3zuFLgzDY9Qja4JMKFn-u","intent":"threat","at":"2026-12-30T08:43:34.044676Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"XoSkKoXGVUXrmRuuY3MmlTiLfJwwvtne","intent":"clear","at":"2026-12-30T09:00:23.446981Z","roads":["Doneck-Gorlovka"]},
-{"id":"XPkArC-UjFZ0jrx6TBY13RKGc2jAj--O","intent":"clear","at":"2026-12-30T09:00:51.595935Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"XPkArC-UjFZ0jrx6TBY13RKGc2jAj--O","intent":"clear","at":"2026-12-30T09:00:51.595935Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"uuUziNHR4Yka7AE2iUdGd1X4CEWLs8In","intent":"threat","at":"2026-12-30T09:16:56.673160Z","roads":["Doneck-Gorlovka"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6778,5 +6781,7 @@
 {"road":"Doneck-Gorlovka","status":"busy","from":"neutral","at":"2026-12-30T08:28:14.652Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T08:43:34.093Z"},
 {"road":"Doneck-Gorlovka","status":"clear","from":"busy","at":"2026-12-30T09:00:23.786Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T09:00:51.725Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T09:00:51.725Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T09:00:52.718Z"},
+{"road":"Doneck-Gorlovka","status":"busy","from":"clear","at":"2026-12-30T09:16:56.928Z"}
 ]}

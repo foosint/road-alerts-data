@@ -124,6 +124,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "ChasovYar",
+    "name": "Часов Яр",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.837337,
+     48.587391
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Chongar",
     "name": "Чонгар",
     "overridden": true
@@ -613,6 +628,21 @@
     "coordinates": [
      36.253141,
      47.47848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Popasnaya",
+    "name": "Попасная",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.377703,
+     48.632269
     ]
    }
   },

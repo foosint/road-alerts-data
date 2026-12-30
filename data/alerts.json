@@ -6734,5 +6734,7 @@
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T05:59:03.043Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2026-12-30T05:59:21.052Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-30T05:59:30.054Z"},
-{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T05:59:51.060Z"}
+{"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T05:59:51.060Z"},
+{"road":"Doneck-Telmanovo","status":"neutral","from":"busy","at":"2026-12-30T06:00:02.066Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-30T06:00:23.076Z"}
 ]}

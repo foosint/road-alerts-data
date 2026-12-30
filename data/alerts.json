@@ -6919,5 +6919,6 @@
 {"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-30T16:14:33.143Z"},
 {"road":"Debalcevo-Mius","status":"busy","from":"neutral","at":"2026-12-30T16:15:06.156Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-30T16:15:22.159Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T16:15:37.193Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T16:15:37.193Z"},
+{"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-30T16:23:11.466Z"}
 ]}

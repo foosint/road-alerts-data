@@ -981,13 +981,13 @@
    "properties": {
     "id": "Zhelobok",
     "name": "Желобок",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     35.753288,
-     48.736721
+     38.70395,
+     48.71045
     ]
    }
   }

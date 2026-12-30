@@ -6762,5 +6762,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T06:47:41.737Z"},
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-30T06:59:23.068Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2026-12-30T07:01:19.093Z"},
-{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-30T07:02:41.132Z"}
+{"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-30T07:02:41.132Z"},
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2026-12-30T07:14:23.563Z"}
 ]}

@@ -2627,7 +2627,13 @@
 {"id":"xwBjJNvDx2cx4k0L_rkv11nb1wC9s6_9","intent":"clear","at":"2026-12-30T05:08:47.397965Z","roads":["Simferopol-Alyshta"]},
 {"id":"9mxQu1S0dLlgp1QLI9rG9s-buRDB7Nx-","intent":"clear","at":"2026-12-30T05:09:14.931436Z","roads":["Evpatoria-Simferopol"]},
 {"id":"CkIdv_U3JOSvelFyVQbuimcI_sgTEthv","intent":"clear","at":"2026-12-30T05:09:45.463181Z","roads":["Simferopol-Sevastopol"]},
-{"id":"XKJQwNBScFmI80_rbVIvqwtl5M2djHqn","intent":"clear","at":"2026-12-30T05:10:32.491686Z","roads":["Sevastopol-Yalta"]}
+{"id":"XKJQwNBScFmI80_rbVIvqwtl5M2djHqn","intent":"clear","at":"2026-12-30T05:10:32.491686Z","roads":["Sevastopol-Yalta"]},
+{"id":"FRt9GOEgPRivs8VdpctugnWBlm5x1Rwe","intent":"threat","at":"2026-12-30T05:43:42.674580Z","roads":["Berdyansk-Mariupl"]},
+{"id":"vRuOn85H_uTmZlKDg4gPxdcmsKNrqttF","intent":"threat","at":"2026-12-30T05:44:02.923468Z","roads":["Mariupl-Novoazovsk"]},
+{"id":"zmt7pT25H5vJVRVXC_D_3CcwBQfNIGUu","intent":"threat","at":"2026-12-30T05:44:20.908291Z","roads":["Novoazovsk-Veselovoznesenka"]},
+{"id":"dRv_sqGDB6UzDERusKVv-Z2v01dUE4b8","intent":"threat","at":"2026-12-30T05:44:29.512533Z","roads":["Mariupl-Volnovaha"]},
+{"id":"YpehvJbQIlf1yrOjjcGujaeCx_OfB8LS","intent":"threat","at":"2026-12-30T05:44:50.114178Z","roads":["Telmanovo-Novoazovsk"]},
+{"id":"qfEnOAMSbo0Nxbk-LPH7qMJSbHXHb6B9","intent":"threat","at":"2026-12-30T05:45:01.484512Z","roads":["Doneck-Telmanovo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6715,5 +6721,11 @@
 {"road":"Simferopol-Alyshta","status":"neutral","from":"clear","at":"2026-12-30T05:23:47.576Z"},
 {"road":"Evpatoria-Simferopol","status":"neutral","from":"clear","at":"2026-12-30T05:24:15.589Z"},
 {"road":"Simferopol-Sevastopol","status":"neutral","from":"clear","at":"2026-12-30T05:24:45.607Z"},
-{"road":"Sevastopol-Yalta","status":"neutral","from":"clear","at":"2026-12-30T05:25:32.634Z"}
+{"road":"Sevastopol-Yalta","status":"neutral","from":"clear","at":"2026-12-30T05:25:32.634Z"},
+{"road":"Berdyansk-Mariupl","status":"busy","from":"neutral","at":"2026-12-30T05:43:43.637Z"},
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-30T05:44:03.643Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2026-12-30T05:44:21.657Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-30T05:44:29.710Z"},
+{"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2026-12-30T05:44:50.675Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2026-12-30T05:45:01.687Z"}
 ]}

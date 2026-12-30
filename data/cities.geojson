@@ -649,6 +649,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "RovenkiVne",
+    "name": "Ровеньки",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.368029,
+     48.089799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Schastye",
     "name": "Счастье",
     "overridden": false
@@ -754,6 +769,21 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "Starobelsk",
+    "name": "Старобельск",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.897386,
+     49.282242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "Sverdlovsk",
     "name": "Свердловск",
     "overridden": false
@@ -763,6 +793,21 @@
     "coordinates": [
      39.642561,
      48.081132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "Svetlodarsk",
+    "name": "Светлодарск",
+    "overridden": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.22349,
+     48.43803
     ]
    }
   },

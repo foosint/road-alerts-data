@@ -6818,5 +6818,6 @@
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2026-12-30T10:09:00.517Z"},
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-30T10:09:00.517Z"},
 {"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-30T10:13:20.601Z"},
-{"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2026-12-30T10:22:19.886Z"}
+{"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2026-12-30T10:22:19.886Z"},
+{"road":"Inzovka-Berdyansk","status":"neutral","from":"busy","at":"2026-12-30T10:28:21.052Z"}
 ]}

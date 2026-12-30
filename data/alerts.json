@@ -7068,5 +7068,6 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
-{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"}
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
+{"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2026-12-30T22:16:19.726Z"}
 ]}

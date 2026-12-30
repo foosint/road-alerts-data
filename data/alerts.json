@@ -6766,5 +6766,6 @@
 {"road":"Melitopl-Prishib","status":"neutral","from":"busy","at":"2026-12-30T07:02:41.132Z"},
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2026-12-30T07:14:23.563Z"},
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-30T07:16:18.619Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T07:22:20.803Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T07:22:20.803Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T07:43:00.346Z"}
 ]}

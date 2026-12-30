@@ -6951,5 +6951,6 @@
 {"road":"Melitopl-Prishib","status":"busy","from":"neutral","at":"2026-12-30T17:54:33.489Z"},
 {"road":"Rovenki-Antracit","status":"busy","from":"neutral","at":"2026-12-30T17:58:08.602Z"},
 {"road":"KrasniyLuch-Antracit","status":"busy","from":"neutral","at":"2026-12-30T17:59:07.627Z"},
-{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-30T17:59:33.603Z"}
+{"road":"Inzovka-Berdyansk","status":"busy","from":"neutral","at":"2026-12-30T17:59:33.603Z"},
+{"road":"Berdyansk-Tokmak","status":"neutral","from":"busy","at":"2026-12-30T18:07:35.813Z"}
 ]}

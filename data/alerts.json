@@ -6769,5 +6769,6 @@
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-30T07:16:18.619Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T07:22:20.803Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2026-12-30T07:43:00.346Z"},
-{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T07:52:08.621Z"}
+{"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T07:52:08.621Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-30T08:07:09.051Z"}
 ]}

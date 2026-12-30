@@ -6922,5 +6922,6 @@
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2026-12-30T16:15:22.159Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2026-12-30T16:15:37.193Z"},
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2026-12-30T16:23:11.466Z"},
-{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-30T16:28:44.676Z"}
+{"road":"Melitopl-Veseloe","status":"busy","from":"neutral","at":"2026-12-30T16:28:44.676Z"},
+{"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2026-12-30T16:30:37.686Z"}
 ]}

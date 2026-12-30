@@ -2616,7 +2616,10 @@
 {"id":"kj5Czel1IIe-Sq3_ITtTZGdGEzel1RMB","intent":"threat","at":"2026-12-30T00:39:13.229785Z","roads":["Sevastopol-Yalta"]},
 {"id":"MbcxsGwSs25nFr3nYAqH9HIPLkX9cseR","intent":"threat","at":"2026-12-30T03:45:45.622536Z","roads":["Artemovsk-Debalcevo"]},
 {"id":"f8usOALhU6-y5zctk22jF_kTz4fy3PFb","intent":"threat","at":"2026-12-30T03:56:36.679759Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"7Ptz-TytKIv0psiX9b6sxf0eDgDN6yO8","intent":"threat","at":"2026-12-30T03:57:01.587570Z","roads":["Debalcevo-Alchevsk"]}
+{"id":"7Ptz-TytKIv0psiX9b6sxf0eDgDN6yO8","intent":"threat","at":"2026-12-30T03:57:01.587570Z","roads":["Debalcevo-Alchevsk"]},
+{"id":"iy57ALsaq72adO8cP2flS1ourkQyQhH7","intent":"clear","at":"2026-12-30T04:52:18.895992Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"WyEAzkViRQyitrDdMdfOVbT3PQK4iEkN","intent":"clear","at":"2026-12-30T04:52:51.065554Z","roads":["Artemovsk-Debalcevo"]},
+{"id":"dPeA6f11FKpee6tFLn99vHfH6GLM1wcg","intent":"clear","at":"2026-12-30T04:53:19.068293Z","roads":["Debalcevo-Alchevsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -6690,5 +6693,8 @@
 {"road":"Sevastopol-Yalta","status":"busy","from":"neutral","at":"2026-12-30T00:39:13.433Z"},
 {"road":"Artemovsk-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T03:45:46.542Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-30T03:56:36.972Z"},
-{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-30T03:57:01.981Z"}
+{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2026-12-30T03:57:01.981Z"},
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T04:52:19.664Z"},
+{"road":"Artemovsk-Debalcevo","status":"clear","from":"busy","at":"2026-12-30T04:52:51.669Z"},
+{"road":"Debalcevo-Alchevsk","status":"clear","from":"busy","at":"2026-12-30T04:53:19.680Z"}
 ]}

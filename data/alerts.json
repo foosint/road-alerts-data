@@ -7134,5 +7134,8 @@
 {"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-31T12:17:36.910Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"clear","at":"2026-12-31T12:21:25.985Z"},
 {"road":"Gorskoe-Stahanov","status":"busy","from":"clear","at":"2026-12-31T12:21:33.983Z"},
-{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-31T12:21:59.021Z"}
+{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-31T12:21:59.021Z"},
+{"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-31T12:36:26.339Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2026-12-31T12:36:33.343Z"},
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2026-12-31T12:36:59.357Z"}
 ]}

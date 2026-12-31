@@ -7120,5 +7120,7 @@
 {"road":"Svetlodarsk-Artemovsk","status":"neutral","from":"busy","at":"2026-12-31T09:46:48.926Z"},
 {"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2026-12-31T10:10:18.586Z"},
 {"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T10:20:53.980Z"},
-{"road":"Gorskoe-Zhelobok","status":"busy","from":"clear","at":"2026-12-31T10:21:24.993Z"}
+{"road":"Gorskoe-Zhelobok","status":"busy","from":"clear","at":"2026-12-31T10:21:24.993Z"},
+{"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-31T10:36:25.582Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2026-12-31T10:36:29.581Z"}
 ]}

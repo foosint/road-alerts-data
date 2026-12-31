@@ -7107,5 +7107,6 @@
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2026-12-31T07:42:46.042Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-31T07:53:26.397Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2026-12-31T08:29:41.545Z"},
-{"road":"Svetlodarsk-Artemovsk","status":"busy","from":"neutral","at":"2026-12-31T08:37:16.739Z"}
+{"road":"Svetlodarsk-Artemovsk","status":"busy","from":"neutral","at":"2026-12-31T08:37:16.739Z"},
+{"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-31T08:44:40.948Z"}
 ]}

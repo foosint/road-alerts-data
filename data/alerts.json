@@ -2782,7 +2782,9 @@
 {"id":"6b-jUDB82px28w8LA_j-l1gt_b7QGCo6","intent":"threat","at":"2026-12-31T10:10:18.217798Z","roads":["Gorskoe-Stahanov"]},
 {"id":"Np9X2S1b9Cbm-oLPGor6aJBZiSyfD7fG","intent":"clear","at":"2026-12-31T10:20:53.039367Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"tUnWFl4uaRE2WxshEb2QwWtJQKWABZ8h","intent":"threat","at":"2026-12-31T10:21:24.923570Z","roads":["Gorskoe-Zhelobok"]},
-{"id":"EDfAka4F2zMJTUEVt2GcZDrpEUwkmJSp","intent":"threat","at":"2026-12-31T10:21:28.756871Z","roads":["Gorskoe-Stahanov"]}
+{"id":"EDfAka4F2zMJTUEVt2GcZDrpEUwkmJSp","intent":"threat","at":"2026-12-31T10:21:28.756871Z","roads":["Gorskoe-Stahanov"]},
+{"id":"zwKrMJOZDbLHexVKo78QWZELph2PAZdk","intent":"clear","at":"2026-12-31T12:17:31.697354Z","roads":["Gorskoe-Zhelobok"]},
+{"id":"0WFu2Y_jZGhdjfVZhYdVP7AKJ-InnH3P","intent":"clear","at":"2026-12-31T12:17:36.335424Z","roads":["Gorskoe-Stahanov"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7124,5 +7126,7 @@
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-31T10:36:25.582Z"},
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2026-12-31T10:36:29.581Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2026-12-31T10:43:00.789Z"},
-{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-31T10:43:00.789Z"}
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2026-12-31T10:43:00.789Z"},
+{"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T12:17:31.879Z"},
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-31T12:17:36.910Z"}
 ]}

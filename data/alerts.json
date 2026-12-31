@@ -7100,5 +7100,6 @@
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2026-12-31T06:56:55.268Z"},
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2026-12-31T06:56:57.281Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2026-12-31T07:23:45.284Z"},
-{"road":"Gorskoe-Zhelobok","status":"clear","from":"busy","at":"2026-12-31T07:27:45.495Z"}
+{"road":"Gorskoe-Zhelobok","status":"clear","from":"busy","at":"2026-12-31T07:27:45.495Z"},
+{"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2026-12-31T07:42:46.042Z"}
 ]}

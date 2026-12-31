@@ -2776,7 +2776,8 @@
 {"id":"xOSd3p9A6km2X9jSNnFrsKu3InT02RKZ","intent":"threat","at":"2026-12-31T07:23:44.576594Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"_1lREh9bsIhn5dvWMKcMT4Ciofg6cUTp","intent":"clear","at":"2026-12-31T07:27:45.382245Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"4NHfJyhMAInqtK0hpaRVZdqdMuD1hrFl","intent":"threat","at":"2026-12-31T07:53:25.666829Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"meW5il-DZUEx1t10p8UC7Zg_jZkrqjBO","intent":"threat","at":"2026-12-31T08:29:40.740594Z","roads":["Gorskoe-Zhelobok"]}
+{"id":"meW5il-DZUEx1t10p8UC7Zg_jZkrqjBO","intent":"threat","at":"2026-12-31T08:29:40.740594Z","roads":["Gorskoe-Zhelobok"]},
+{"id":"e3rZX28Unea3ggvBrUVTna28LeS2FwC9","intent":"threat","at":"2026-12-31T08:37:16.381606Z","roads":["Svetlodarsk-Artemovsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7105,5 +7106,6 @@
 {"road":"Gorskoe-Zhelobok","status":"clear","from":"busy","at":"2026-12-31T07:27:45.495Z"},
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2026-12-31T07:42:46.042Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2026-12-31T07:53:26.397Z"},
-{"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2026-12-31T08:29:41.545Z"}
+{"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2026-12-31T08:29:41.545Z"},
+{"road":"Svetlodarsk-Artemovsk","status":"busy","from":"neutral","at":"2026-12-31T08:37:16.739Z"}
 ]}

@@ -2787,7 +2787,10 @@
 {"id":"0WFu2Y_jZGhdjfVZhYdVP7AKJ-InnH3P","intent":"clear","at":"2026-12-31T12:17:36.335424Z","roads":["Gorskoe-Stahanov"]},
 {"id":"TOSdPXW3884uIEtLWrftWSwvaqfmnKgS","intent":"threat","at":"2026-12-31T12:21:25.835194Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"TgCHqJ8WIYBjCk78P93ZEI8cNjBQfiCx","intent":"threat","at":"2026-12-31T12:21:32.994353Z","roads":["Gorskoe-Stahanov"]},
-{"id":"PATDqq8HBPpvbn1ktuWtC6sjyxnXZzTC","intent":"threat","at":"2026-12-31T12:21:58.435594Z","roads":["Severodoneck-Gorskoe"]}
+{"id":"PATDqq8HBPpvbn1ktuWtC6sjyxnXZzTC","intent":"threat","at":"2026-12-31T12:21:58.435594Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"6wiH0kWRflVpz8T7aqAOjuWjOG-s00G6","intent":"clear","at":"2026-12-31T12:43:24.769278Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"qBw0juOTAX3a8lUEk-RxAsELGMr8AWpB","intent":"clear","at":"2026-12-31T12:43:30.818341Z","roads":["Gorskoe-Zhelobok"]},
+{"id":"apd5eCchH-dW8dxlE14DkRwDWzHwh79w","intent":"clear","at":"2026-12-31T12:43:57.017165Z","roads":["Gorskoe-Stahanov"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7137,5 +7140,8 @@
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2026-12-31T12:21:59.021Z"},
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2026-12-31T12:36:26.339Z"},
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2026-12-31T12:36:33.343Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2026-12-31T12:36:59.357Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2026-12-31T12:36:59.357Z"},
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2026-12-31T12:43:25.543Z"},
+{"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T12:43:31.544Z"},
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-31T12:43:57.608Z"}
 ]}

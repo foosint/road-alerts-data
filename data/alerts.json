@@ -2762,7 +2762,13 @@
 {"id":"UGooEdBCx5UnsXB3gt9heZg8TJogcaxq","intent":"clear","at":"2026-12-30T21:43:11.436378Z","roads":["Torez-KrasniyLuch"]},
 {"id":"q1NouSckeG8Yq-hqXXZ6OWLOD4-ew1l1","intent":"clear","at":"2026-12-30T21:43:14.891879Z","roads":["Torez-Kuibyshevo"]},
 {"id":"yfo_C1nvmBAsGNZUXjMJl33gw-3RfItI","intent":"clear","at":"2026-12-30T21:43:18.441008Z","roads":["Torez-Mius"]},
-{"id":"ZdCuZaUB9eR6ieMI5VDoR3DkIhh0Rzw2","intent":"clear","at":"2026-12-30T22:01:19.166747Z","roads":["Debalcevo-Svetlodarsk"]}
+{"id":"ZdCuZaUB9eR6ieMI5VDoR3DkIhh0Rzw2","intent":"clear","at":"2026-12-30T22:01:19.166747Z","roads":["Debalcevo-Svetlodarsk"]},
+{"id":"z9bsHluUZoaDcSwVOPTO1OzB4R7t3ltG","intent":"clear","at":"2026-12-31T03:12:52.658336Z","roads":["Lugansk-Zhelobok"]},
+{"id":"9yLDCMVfGUocFn2EzNgCQ5xlIVal-6kz","intent":"clear","at":"2026-12-31T03:13:05.378924Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"9NqBmmrb7Nn3NqTUN8XQKZfMznYwvqAE","intent":"clear","at":"2026-12-31T03:13:14.869199Z","roads":["Gorskoe-Zhelobok"]},
+{"id":"PQ8dw6spGGuAm_LOSYbQ0TkTiLcvc-R1","intent":"clear","at":"2026-12-31T03:13:33.970406Z","roads":["Gorskoe-Stahanov"]},
+{"id":"RYH9DweP89ntlGAdXum05WU1Wzemlhan","intent":"clear","at":"2026-12-31T03:14:01.629146Z","roads":["Rovenki-Antracit"]},
+{"id":"pQZHY4uB7WKu7N38WnCKyxIeQ45CnVgu","intent":"clear","at":"2026-12-31T03:14:18.887266Z","roads":["KrasniyLuch-Antracit"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7069,5 +7075,11 @@
 {"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
 {"road":"Torez-Kuibyshevo","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
 {"road":"Torez-Mius","status":"neutral","from":"clear","at":"2026-12-30T22:09:00.525Z"},
-{"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2026-12-30T22:16:19.726Z"}
+{"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2026-12-30T22:16:19.726Z"},
+{"road":"Lugansk-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T03:12:53.635Z"},
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2026-12-31T03:13:05.639Z"},
+{"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T03:13:15.643Z"},
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-31T03:13:34.652Z"},
+{"road":"Rovenki-Antracit","status":"clear","from":"neutral","at":"2026-12-31T03:14:01.659Z"},
+{"road":"KrasniyLuch-Antracit","status":"clear","from":"neutral","at":"2026-12-31T03:14:19.667Z"}
 ]}

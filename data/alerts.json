@@ -7081,5 +7081,8 @@
 {"road":"Gorskoe-Zhelobok","status":"clear","from":"neutral","at":"2026-12-31T03:13:15.643Z"},
 {"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2026-12-31T03:13:34.652Z"},
 {"road":"Rovenki-Antracit","status":"clear","from":"neutral","at":"2026-12-31T03:14:01.659Z"},
-{"road":"KrasniyLuch-Antracit","status":"clear","from":"neutral","at":"2026-12-31T03:14:19.667Z"}
+{"road":"KrasniyLuch-Antracit","status":"clear","from":"neutral","at":"2026-12-31T03:14:19.667Z"},
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2026-12-31T03:27:53.178Z"},
+{"road":"Rovenki-Antracit","status":"neutral","from":"clear","at":"2026-12-31T03:29:02.206Z"},
+{"road":"KrasniyLuch-Antracit","status":"neutral","from":"clear","at":"2026-12-31T03:29:19.216Z"}
 ]}

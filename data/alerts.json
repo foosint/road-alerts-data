@@ -2818,7 +2818,10 @@
 {"id":"JfHTss8c5sdbohMGocZ9Xz7ewdNs0tBP","intent":"threat","at":"2027-01-01T22:30:47.973910Z","roads":["Novoaidar-Starobelsk"]},
 {"id":"Iak2CMu1IpQfV-Gq_UJiJ6jfR-_HGh6K","intent":"threat","at":"2027-01-01T22:31:04.860909Z","roads":["Lugansk-Schastye"]},
 {"id":"daN2oHO0XmIDYnfoagLs5I-mqo6E2QjQ","intent":"threat","at":"2027-01-01T23:19:51.153240Z","roads":["Enakievo-Shahtersk"]},
-{"id":"FHbr_-g7ruayDnxWwIIAOzdKKxlUjF01","intent":"threat","at":"2027-01-01T23:23:52.310739Z","roads":["Torez-Mius"]}
+{"id":"FHbr_-g7ruayDnxWwIIAOzdKKxlUjF01","intent":"threat","at":"2027-01-01T23:23:52.310739Z","roads":["Torez-Mius"]},
+{"id":"N7sYjfxVg9oRe7_058wZOvOZEeivr0aY","intent":"threat","at":"2027-01-01T23:24:02.738830Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"yLghqYFQ60TrtlohHs-L49GeCioOqPkD","intent":"threat","at":"2027-01-01T23:24:58.428635Z","roads":["Debalcevo-Alchevsk"]},
+{"id":"J1rgn4gkUFJ22arCpHfyqjXk57wKrIit","intent":"threat","at":"2027-01-01T23:26:53.494028Z","roads":["Gorskoe-Stahanov"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7214,5 +7217,8 @@
 {"road":"Novoaidar-Starobelsk","status":"busy","from":"neutral","at":"2027-01-01T22:30:48.666Z"},
 {"road":"Lugansk-Schastye","status":"busy","from":"neutral","at":"2027-01-01T22:31:05.744Z"},
 {"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2027-01-01T23:19:51.286Z"},
-{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2027-01-01T23:23:52.366Z"}
+{"road":"Torez-Mius","status":"busy","from":"neutral","at":"2027-01-01T23:23:52.366Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-01T23:24:03.410Z"},
+{"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2027-01-01T23:24:59.409Z"},
+{"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2027-01-01T23:26:54.479Z"}
 ]}

@@ -666,13 +666,13 @@
    "properties": {
     "id": "Rovenki",
     "name": "Ровеньки",
-    "overridden": true
+    "overridden": false
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     38.91658,
-     49.91941
+     39.368029,
+     48.089799
     ]
    }
   },
@@ -681,13 +681,13 @@
    "properties": {
     "id": "RovenkiVne",
     "name": "Ровеньки",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     39.368029,
-     48.089799
+     38.91658,
+     49.91941
     ]
    }
   },

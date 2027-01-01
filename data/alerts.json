@@ -2810,7 +2810,10 @@
 {"id":"3IR8VKguXsMyEHPjnNJIEk1pw-NAUO35","intent":"threat","at":"2027-01-01T19:57:07.391442Z","roads":["Krasnoperekopsk-Simferopol"]},
 {"id":"xhHJ2kliY3MPzeIP91MU-beGEl438AFu","intent":"clear","at":"2027-01-01T20:19:30.817927Z","roads":["Debalcevo-Svetlodarsk"]},
 {"id":"TqAzbu00kZI6g0518h3QPj7k_soipEzi","intent":"clear","at":"2027-01-01T21:06:46.505282Z","roads":["Doneck-Gorlovka"]},
-{"id":"5WCCRfZV2uVjFh71lvM8y6xz2Mbjy1qT","intent":"clear","at":"2027-01-01T21:07:36.819766Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"5WCCRfZV2uVjFh71lvM8y6xz2Mbjy1qT","intent":"clear","at":"2027-01-01T21:07:36.819766Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"riu-JjEwNTN5AsOpE0yJSn8LLdafOxLV","intent":"clear","at":"2027-01-01T21:30:37.031734Z","roads":["Simferopol-Belogorsk"]},
+{"id":"YAyTbh1574D7ZzqsykBl0lOQnaNrD1_Q","intent":"clear","at":"2027-01-01T21:30:40.505228Z","roads":["Krasnoperekopsk-Simferopol"]},
+{"id":"FjWW31dDwUkN_qUR2xDXVR1vCuiYa_11","intent":"clear","at":"2027-01-01T21:30:47.789329Z","roads":["Gjankoi-Simferopol"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7195,5 +7198,8 @@
 {"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2027-01-01T20:43:00.006Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2027-01-01T21:07:37.743Z"},
 {"road":"Doneck-Gorlovka","status":"neutral","from":"busy","at":"2027-01-01T21:07:41.768Z"},
-{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2027-01-01T21:22:37.371Z"}
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2027-01-01T21:22:37.371Z"},
+{"road":"Simferopol-Belogorsk","status":"clear","from":"neutral","at":"2027-01-01T21:30:37.594Z"},
+{"road":"Krasnoperekopsk-Simferopol","status":"clear","from":"busy","at":"2027-01-01T21:30:40.648Z"},
+{"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2027-01-01T21:30:48.600Z"}
 ]}

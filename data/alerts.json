@@ -2813,7 +2813,10 @@
 {"id":"5WCCRfZV2uVjFh71lvM8y6xz2Mbjy1qT","intent":"clear","at":"2027-01-01T21:07:36.819766Z","roads":["Gorlovka-Debalcevo"]},
 {"id":"riu-JjEwNTN5AsOpE0yJSn8LLdafOxLV","intent":"clear","at":"2027-01-01T21:30:37.031734Z","roads":["Simferopol-Belogorsk"]},
 {"id":"YAyTbh1574D7ZzqsykBl0lOQnaNrD1_Q","intent":"clear","at":"2027-01-01T21:30:40.505228Z","roads":["Krasnoperekopsk-Simferopol"]},
-{"id":"FjWW31dDwUkN_qUR2xDXVR1vCuiYa_11","intent":"clear","at":"2027-01-01T21:30:47.789329Z","roads":["Gjankoi-Simferopol"]}
+{"id":"FjWW31dDwUkN_qUR2xDXVR1vCuiYa_11","intent":"clear","at":"2027-01-01T21:30:47.789329Z","roads":["Gjankoi-Simferopol"]},
+{"id":"MKwgN1ThkOg4ivfR96tk_H__d3Mq48dX","intent":"threat","at":"2027-01-01T22:30:35.113251Z","roads":["Schastye-Novoaidar"]},
+{"id":"JfHTss8c5sdbohMGocZ9Xz7ewdNs0tBP","intent":"threat","at":"2027-01-01T22:30:47.973910Z","roads":["Novoaidar-Starobelsk"]},
+{"id":"Iak2CMu1IpQfV-Gq_UJiJ6jfR-_HGh6K","intent":"threat","at":"2027-01-01T22:31:04.860909Z","roads":["Lugansk-Schastye"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7204,5 +7207,8 @@
 {"road":"Gjankoi-Simferopol","status":"clear","from":"busy","at":"2027-01-01T21:30:48.600Z"},
 {"road":"Gjankoi-Simferopol","status":"neutral","from":"clear","at":"2027-01-01T21:43:00.048Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"neutral","from":"clear","at":"2027-01-01T21:43:00.048Z"},
-{"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2027-01-01T21:43:00.048Z"}
+{"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2027-01-01T21:43:00.048Z"},
+{"road":"Schastye-Novoaidar","status":"busy","from":"neutral","at":"2027-01-01T22:30:35.670Z"},
+{"road":"Novoaidar-Starobelsk","status":"busy","from":"neutral","at":"2027-01-01T22:30:48.666Z"},
+{"road":"Lugansk-Schastye","status":"busy","from":"neutral","at":"2027-01-01T22:31:05.744Z"}
 ]}

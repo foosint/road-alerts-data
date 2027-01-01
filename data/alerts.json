@@ -7189,5 +7189,6 @@
 {"road":"Doneck-Gorlovka","status":"busy","from":"neutral","at":"2027-01-01T19:36:04.012Z"},
 {"road":"Gjankoi-Simferopol","status":"busy","from":"neutral","at":"2027-01-01T19:57:01.591Z"},
 {"road":"Krasnoperekopsk-Simferopol","status":"busy","from":"neutral","at":"2027-01-01T19:57:07.603Z"},
-{"road":"Debalcevo-Svetlodarsk","status":"clear","from":"busy","at":"2027-01-01T20:19:31.216Z"}
+{"road":"Debalcevo-Svetlodarsk","status":"clear","from":"busy","at":"2027-01-01T20:19:31.216Z"},
+{"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2027-01-01T20:43:00.006Z"}
 ]}

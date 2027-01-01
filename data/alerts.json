@@ -2816,7 +2816,8 @@
 {"id":"FjWW31dDwUkN_qUR2xDXVR1vCuiYa_11","intent":"clear","at":"2027-01-01T21:30:47.789329Z","roads":["Gjankoi-Simferopol"]},
 {"id":"MKwgN1ThkOg4ivfR96tk_H__d3Mq48dX","intent":"threat","at":"2027-01-01T22:30:35.113251Z","roads":["Schastye-Novoaidar"]},
 {"id":"JfHTss8c5sdbohMGocZ9Xz7ewdNs0tBP","intent":"threat","at":"2027-01-01T22:30:47.973910Z","roads":["Novoaidar-Starobelsk"]},
-{"id":"Iak2CMu1IpQfV-Gq_UJiJ6jfR-_HGh6K","intent":"threat","at":"2027-01-01T22:31:04.860909Z","roads":["Lugansk-Schastye"]}
+{"id":"Iak2CMu1IpQfV-Gq_UJiJ6jfR-_HGh6K","intent":"threat","at":"2027-01-01T22:31:04.860909Z","roads":["Lugansk-Schastye"]},
+{"id":"daN2oHO0XmIDYnfoagLs5I-mqo6E2QjQ","intent":"threat","at":"2027-01-01T23:19:51.153240Z","roads":["Enakievo-Shahtersk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7210,5 +7211,6 @@
 {"road":"Simferopol-Belogorsk","status":"neutral","from":"clear","at":"2027-01-01T21:43:00.048Z"},
 {"road":"Schastye-Novoaidar","status":"busy","from":"neutral","at":"2027-01-01T22:30:35.670Z"},
 {"road":"Novoaidar-Starobelsk","status":"busy","from":"neutral","at":"2027-01-01T22:30:48.666Z"},
-{"road":"Lugansk-Schastye","status":"busy","from":"neutral","at":"2027-01-01T22:31:05.744Z"}
+{"road":"Lugansk-Schastye","status":"busy","from":"neutral","at":"2027-01-01T22:31:05.744Z"},
+{"road":"Enakievo-Shahtersk","status":"busy","from":"neutral","at":"2027-01-01T23:19:51.286Z"}
 ]}

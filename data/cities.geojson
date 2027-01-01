@@ -696,13 +696,13 @@
    "properties": {
     "id": "Schastye",
     "name": "Счастье",
-    "overridden": false
+    "overridden": true
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     39.171105,
-     48.745306
+     39.24284,
+     48.73625
     ]
    }
   },

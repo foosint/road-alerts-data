@@ -7169,5 +7169,6 @@
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2027-01-01T12:09:00.875Z"},
 {"road":"Doneck-Gorlovka","status":"clear","from":"neutral","at":"2027-01-01T12:10:14.917Z"},
 {"road":"Debalcevo-Alchevsk","status":"clear","from":"busy","at":"2027-01-01T12:15:13.056Z"},
-{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2027-01-01T12:16:08.051Z"}
+{"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2027-01-01T12:16:08.051Z"},
+{"road":"Doneck-Gorlovka","status":"neutral","from":"clear","at":"2027-01-01T12:28:00.353Z"}
 ]}

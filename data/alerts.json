@@ -7194,5 +7194,6 @@
 {"road":"Debalcevo-Svetlodarsk","status":"clear","from":"busy","at":"2027-01-01T20:19:31.216Z"},
 {"road":"Debalcevo-Svetlodarsk","status":"neutral","from":"clear","at":"2027-01-01T20:43:00.006Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2027-01-01T21:07:37.743Z"},
-{"road":"Doneck-Gorlovka","status":"neutral","from":"busy","at":"2027-01-01T21:07:41.768Z"}
+{"road":"Doneck-Gorlovka","status":"neutral","from":"busy","at":"2027-01-01T21:07:41.768Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2027-01-01T21:22:37.371Z"}
 ]}

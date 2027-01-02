@@ -2843,7 +2843,13 @@
 {"id":"Da-Ebpfdd1Y1F6jBmbRklq3a2ajCo1z4","intent":"clear","at":"2027-01-02T02:02:49.368541Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"doVuJnVAeFErHDon_qeuYSIghFzJBQjt","intent":"clear","at":"2027-01-02T02:03:00.219777Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"CoU9QrpZlw66Jj8nl50AsDSbmgxfWeAl","intent":"clear","at":"2027-01-02T02:10:26.929024Z","roads":["Gorskoe-Stahanov"]},
-{"id":"76FEGn946aSEPQZPs6nS0zpFHvTYpuDQ","intent":"clear","at":"2027-01-02T02:10:43.069885Z","roads":["Novoaidar-Starobelsk"]}
+{"id":"76FEGn946aSEPQZPs6nS0zpFHvTYpuDQ","intent":"clear","at":"2027-01-02T02:10:43.069885Z","roads":["Novoaidar-Starobelsk"]},
+{"id":"w8osjevmoxzBRiJ_k5iYWd05BlJypL94","intent":"threat","at":"2027-01-02T02:33:34.657255Z","roads":["Doneck-Gorlovka"]},
+{"id":"PM5DFr8k7vU9Trnc1om7OVVcgDqyJvov","intent":"threat","at":"2027-01-02T02:34:48.044464Z","roads":["Doneck-Telmanovo"]},
+{"id":"NRVLNl4pAYTDji_9vYxtF1r9pVWL_MXF","intent":"threat","at":"2027-01-02T02:35:27.663764Z","roads":["Volnovaha-Doneck"]},
+{"id":"HZwYpj73a27pwRCySPYIQJgQRTUIoS8N","intent":"threat","at":"2027-01-02T02:35:27.932977Z","roads":["Doneck-Harcisk"]},
+{"id":"9Fz6zcFX3H_C-e1AMVYwGANUew9QikTO","intent":"threat","at":"2027-01-02T02:35:30.093559Z","roads":["Harcisk-Shahtersk"]},
+{"id":"Dp9_MGep_QuNqGvluAfthACxKvHiucy8","intent":"threat","at":"2027-01-02T02:35:32.927013Z","roads":["Mariupl-Volnovaha"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7279,5 +7285,11 @@
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
 {"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
 {"road":"Novoaidar-Starobelsk","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
+{"road":"Doneck-Gorlovka","status":"busy","from":"neutral","at":"2027-01-02T02:33:35.204Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2027-01-02T02:34:48.201Z"},
+{"road":"Doneck-Harcisk","status":"busy","from":"neutral","at":"2027-01-02T02:35:28.231Z"},
+{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2027-01-02T02:35:28.231Z"},
+{"road":"Harcisk-Shahtersk","status":"busy","from":"neutral","at":"2027-01-02T02:35:30.308Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T02:35:33.319Z"}
 ]}

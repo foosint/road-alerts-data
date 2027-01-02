@@ -2828,7 +2828,11 @@
 {"id":"BJB2rOxFBX-WysAEj095Pa0AGmQ5-3yc","intent":"clear","at":"2027-01-01T23:40:28.173166Z","roads":["Torez-Mius"]},
 {"id":"-baQtpBCwoGKA6NFM6PCkpjc8reMpQqH","intent":"threat","at":"2027-01-01T23:54:22.335780Z","roads":["Torez-KrasniyLuch"]},
 {"id":"y39VcwTA-jD6QehyicAVYsZ4os6jXt9s","intent":"clear","at":"2027-01-02T00:23:11.358202Z","roads":["Gorlovka-Debalcevo"]},
-{"id":"d9bOJQy2O47Z7L4Bes3IeW-JSSjcN8Ve","intent":"clear","at":"2027-01-02T00:23:35.711566Z","roads":["Debalcevo-Alchevsk"]}
+{"id":"d9bOJQy2O47Z7L4Bes3IeW-JSSjcN8Ve","intent":"clear","at":"2027-01-02T00:23:35.711566Z","roads":["Debalcevo-Alchevsk"]},
+{"id":"Qhu-Tq71wRGog5chKRvn6QTj5lEN62b7","intent":"clear","at":"2027-01-02T00:24:03.425208Z","roads":["Enakievo-Shahtersk"]},
+{"id":"P1H7OSAK7SscMpBsvtdvcfn7VG31x_UI","intent":"clear","at":"2027-01-02T00:24:23.285893Z","roads":["Lugansk-Schastye"]},
+{"id":"J5P96cNe9SNAL9Kjgt0CTKIiBwPepIEt","intent":"clear","at":"2027-01-02T00:24:35.898214Z","roads":["Schastye-Novoaidar"]},
+{"id":"gvzVbuBrQ1JQQsD5SS-zH68SAltdU_LU","intent":"clear","at":"2027-01-02T00:26:16.023453Z","roads":["Lugansk-Alchevsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7236,5 +7240,9 @@
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2027-01-02T00:09:00.005Z"},
 {"road":"Torez-Mius","status":"neutral","from":"clear","at":"2027-01-02T00:09:00.005Z"},
 {"road":"Gorlovka-Debalcevo","status":"clear","from":"busy","at":"2027-01-02T00:23:11.408Z"},
-{"road":"Debalcevo-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T00:23:36.419Z"}
+{"road":"Debalcevo-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T00:23:36.419Z"},
+{"road":"Enakievo-Shahtersk","status":"clear","from":"busy","at":"2027-01-02T00:24:04.440Z"},
+{"road":"Lugansk-Schastye","status":"clear","from":"busy","at":"2027-01-02T00:24:23.526Z"},
+{"road":"Schastye-Novoaidar","status":"clear","from":"busy","at":"2027-01-02T00:24:36.483Z"},
+{"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T00:26:16.504Z"}
 ]}

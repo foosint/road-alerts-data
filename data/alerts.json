@@ -7274,5 +7274,10 @@
 {"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2027-01-02T02:03:00.916Z"},
 {"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2027-01-02T02:09:00.132Z"},
 {"road":"Gorskoe-Stahanov","status":"clear","from":"busy","at":"2027-01-02T02:10:27.211Z"},
-{"road":"Novoaidar-Starobelsk","status":"clear","from":"busy","at":"2027-01-02T02:10:43.342Z"}
+{"road":"Novoaidar-Starobelsk","status":"clear","from":"busy","at":"2027-01-02T02:10:43.342Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
+{"road":"Gorskoe-Zhelobok","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
+{"road":"Novoaidar-Starobelsk","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"},
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T02:28:00.967Z"}
 ]}

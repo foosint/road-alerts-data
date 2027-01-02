@@ -7312,5 +7312,6 @@
 {"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2027-01-02T03:14:16.415Z"},
 {"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2027-01-02T03:14:26.428Z"},
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2027-01-02T03:14:33.570Z"},
-{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T03:14:36.494Z"}
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T03:14:36.494Z"},
+{"road":"Doneck-Gorlovka","status":"neutral","from":"clear","at":"2027-01-02T03:17:13.580Z"}
 ]}

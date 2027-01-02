@@ -7466,5 +7466,6 @@
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T19:23:15.457Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T19:23:15.457Z"},
+{"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2027-01-02T20:23:31.355Z"}
 ]}

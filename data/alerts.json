@@ -2912,7 +2912,8 @@
 {"id":"nTkXvRWn8D5XJ4JWICJfzN8iYzir58Kc","intent":"threat","at":"2027-01-02T12:41:46.258664Z","roads":["Mariupl-Volnovaha"]},
 {"id":"lzMoS-N7nNYQUkFieUwuqCpw8rgZkhUN","intent":"threat","at":"2027-01-02T12:41:48.146835Z","roads":["Volnovaha-Doneck"]},
 {"id":"7BN0LbRjoMJmS4y0O1VPz8eDIcGBPdKc","intent":"threat","at":"2027-01-02T14:56:45.949140Z","roads":["Shahtersk-Torez"]},
-{"id":"aPlxEdI2UyIjZMVONqplZo0JvrW1kiUX","intent":"clear","at":"2027-01-02T15:52:27.202030Z","roads":["Shahtersk-Torez"]}
+{"id":"aPlxEdI2UyIjZMVONqplZo0JvrW1kiUX","intent":"clear","at":"2027-01-02T15:52:27.202030Z","roads":["Shahtersk-Torez"]},
+{"id":"qnazqTHT8cCko_R1HFatpDDsxC1cHGf-","intent":"threat","at":"2027-01-02T19:23:14.890759Z","roads":["Gorlovka-Debalcevo"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7464,5 +7465,6 @@
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
-{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"}
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2027-01-02T16:28:00.610Z"},
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T19:23:15.457Z"}
 ]}

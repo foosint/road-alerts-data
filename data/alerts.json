@@ -7434,5 +7434,6 @@
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T10:46:56.071Z"},
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T11:01:55.589Z"},
 {"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2027-01-02T11:10:12.854Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T11:16:32.139Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T11:16:32.139Z"},
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T11:25:13.358Z"}
 ]}

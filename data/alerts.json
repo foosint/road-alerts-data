@@ -2859,7 +2859,11 @@
 {"id":"H_xl6IVs2MfhzC4ruzkFhlh_t2cbLuMN","intent":"threat","at":"2027-01-02T03:14:32.792958Z","roads":["Volnovaha-Doneck"]},
 {"id":"FzB8NsW-ztjd-t4aCK8PCgJU9uFNXjUo","intent":"threat","at":"2027-01-02T03:14:35.815622Z","roads":["Mariupl-Volnovaha"]},
 {"id":"9bs69oazjflIBHjlPYUW6jfYpgAB_dED","intent":"threat","at":"2027-01-02T03:35:06.706508Z","roads":["Volnovaha-Doneck"]},
-{"id":"TPhE8LDuLEmGQXrGSL2u7aB29AAS2Zr4","intent":"threat","at":"2027-01-02T03:35:10.800180Z","roads":["Mariupl-Volnovaha"]}
+{"id":"TPhE8LDuLEmGQXrGSL2u7aB29AAS2Zr4","intent":"threat","at":"2027-01-02T03:35:10.800180Z","roads":["Mariupl-Volnovaha"]},
+{"id":"_49CxslSeD-32XdRNP2_dvQhxxY4IGcy","intent":"threat","at":"2027-01-02T04:26:01.175466Z","roads":["Mariupl-Novoazovsk"]},
+{"id":"hxzrsweT5xEbbMySkmNdLei4e8wAotGO","intent":"threat","at":"2027-01-02T04:26:02.943548Z","roads":["Novoazovsk-Veselovoznesenka"]},
+{"id":"hgm-Zvxz-fgi5ah8S-D5zdkBbYZ8RAXa","intent":"threat","at":"2027-01-02T04:26:05.573117Z","roads":["Doneck-Telmanovo"]},
+{"id":"OK416HckGN9z4tioFx5a486I2g5apoQt","intent":"threat","at":"2027-01-02T04:26:07.361876Z","roads":["Telmanovo-Novoazovsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7322,5 +7326,9 @@
 {"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2027-01-02T03:29:33.017Z"},
 {"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2027-01-02T03:29:36.016Z"},
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2027-01-02T03:35:07.173Z"},
-{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T03:35:11.148Z"}
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T03:35:11.148Z"},
+{"road":"Mariupl-Novoazovsk","status":"busy","from":"neutral","at":"2027-01-02T04:26:01.802Z"},
+{"road":"Novoazovsk-Veselovoznesenka","status":"busy","from":"neutral","at":"2027-01-02T04:26:03.810Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2027-01-02T04:26:05.876Z"},
+{"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2027-01-02T04:26:07.832Z"}
 ]}

@@ -7247,5 +7247,8 @@
 {"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T00:26:16.504Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"clear","at":"2027-01-02T00:38:11.871Z"},
 {"road":"Debalcevo-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T00:38:35.888Z"},
-{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T00:39:03.899Z"}
+{"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T00:39:03.899Z"},
+{"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"},
+{"road":"Lugansk-Schastye","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"},
+{"road":"Schastye-Novoaidar","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"}
 ]}

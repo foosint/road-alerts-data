@@ -7269,5 +7269,6 @@
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2027-01-02T01:47:11.357Z"},
 {"road":"Lugansk-Zhelobok","status":"clear","from":"busy","at":"2027-01-02T02:02:37.864Z"},
 {"road":"Gorskoe-Zhelobok","status":"clear","from":"busy","at":"2027-01-02T02:02:49.950Z"},
-{"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2027-01-02T02:03:00.916Z"}
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"busy","at":"2027-01-02T02:03:00.916Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2027-01-02T02:09:00.132Z"}
 ]}

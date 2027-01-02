@@ -7230,5 +7230,7 @@
 {"road":"Lugansk-Alchevsk","status":"busy","from":"neutral","at":"2027-01-01T23:28:50.545Z"},
 {"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2027-01-01T23:40:06.091Z"},
 {"road":"Torez-Mius","status":"clear","from":"busy","at":"2027-01-01T23:40:29.094Z"},
-{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2027-01-01T23:54:22.511Z"}
+{"road":"Torez-KrasniyLuch","status":"busy","from":"neutral","at":"2027-01-01T23:54:22.511Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2027-01-02T00:09:00.005Z"},
+{"road":"Torez-Mius","status":"neutral","from":"clear","at":"2027-01-02T00:09:00.005Z"}
 ]}

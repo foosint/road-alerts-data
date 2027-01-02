@@ -2836,7 +2836,8 @@
 {"id":"21VF8kcvKcO_FrzlH4onKPgkwe7ct6yL","intent":"threat","at":"2027-01-02T00:46:31.524438Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"oxqPo1FZ6qXNYE0oOktyt5FyGKtnzB9l","intent":"threat","at":"2027-01-02T00:46:39.570078Z","roads":["Gorskoe-Zhelobok"]},
 {"id":"vYl4gzvDmGtaByK8s-2sJ2inVlxGecn3","intent":"clear","at":"2027-01-02T00:50:11.537801Z","roads":["Torez-KrasniyLuch"]},
-{"id":"oIP3eTV_NZszqa61bx51m7Tak8VMY7lu","intent":"threat","at":"2027-01-02T01:05:50.377641Z","roads":["Lugansk-Zhelobok"]}
+{"id":"oIP3eTV_NZszqa61bx51m7Tak8VMY7lu","intent":"threat","at":"2027-01-02T01:05:50.377641Z","roads":["Lugansk-Zhelobok"]},
+{"id":"BV0JiFneGDdJd7EIMC2kNaPafgg4AviJ","intent":"threat","at":"2027-01-02T01:31:23.238710Z","roads":["Shahtersk-Torez"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7259,5 +7260,6 @@
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2027-01-02T00:46:40.177Z"},
 {"road":"Torez-KrasniyLuch","status":"clear","from":"busy","at":"2027-01-02T00:50:12.280Z"},
 {"road":"Lugansk-Zhelobok","status":"busy","from":"neutral","at":"2027-01-02T01:05:50.947Z"},
-{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2027-01-02T01:09:00.041Z"}
+{"road":"Torez-KrasniyLuch","status":"neutral","from":"clear","at":"2027-01-02T01:09:00.041Z"},
+{"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2027-01-02T01:31:23.945Z"}
 ]}

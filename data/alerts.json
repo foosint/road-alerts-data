@@ -7358,5 +7358,7 @@
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2027-01-02T06:38:22.421Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2027-01-02T07:21:00.060Z"},
 {"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2027-01-02T07:21:04.952Z"},
-{"road":"Lugansk-Alchevsk","status":"busy","from":"neutral","at":"2027-01-02T07:24:40.043Z"}
+{"road":"Lugansk-Alchevsk","status":"busy","from":"neutral","at":"2027-01-02T07:24:40.043Z"},
+{"road":"Mariupl-Volnovaha","status":"neutral","from":"busy","at":"2027-01-02T07:28:00.110Z"},
+{"road":"Volnovaha-Doneck","status":"neutral","from":"busy","at":"2027-01-02T07:28:00.110Z"}
 ]}

@@ -7395,5 +7395,7 @@
 {"road":"Lugansk-Zhelobok","status":"clear","from":"busy","at":"2027-01-02T08:51:57.057Z"},
 {"road":"Debalcevo-Alchevsk","status":"busy","from":"neutral","at":"2027-01-02T08:52:56.086Z"},
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2027-01-02T08:53:39.100Z"},
-{"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T08:54:12.115Z"}
+{"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T08:54:12.115Z"},
+{"road":"Lugansk-Zhelobok","status":"neutral","from":"clear","at":"2027-01-02T08:57:24.195Z"},
+{"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T08:57:28.324Z"}
 ]}

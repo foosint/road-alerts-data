@@ -7415,5 +7415,6 @@
 {"road":"Artemovsk-ChasovYar","status":"busy","from":"neutral","at":"2027-01-02T09:32:32.417Z"},
 {"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T09:33:00.451Z"},
 {"road":"Debalcevo-Mius","status":"neutral","from":"busy","at":"2027-01-02T09:33:19.519Z"},
-{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T09:40:55.751Z"}
+{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T09:40:55.751Z"},
+{"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T09:43:00.824Z"}
 ]}

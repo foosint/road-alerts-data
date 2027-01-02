@@ -7371,5 +7371,6 @@
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2027-01-02T07:36:35.667Z"},
 {"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T07:36:55.468Z"},
 {"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T07:43:00.777Z"},
-{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2027-01-02T07:47:29.060Z"}
+{"road":"Gorskoe-Stahanov","status":"clear","from":"neutral","at":"2027-01-02T07:47:29.060Z"},
+{"road":"Gorskoe-Stahanov","status":"neutral","from":"clear","at":"2027-01-02T08:02:28.420Z"}
 ]}

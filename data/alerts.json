@@ -7378,5 +7378,6 @@
 {"road":"Mariupl-Novoazovsk","status":"neutral","from":"busy","at":"2027-01-02T08:09:00.643Z"},
 {"road":"Novoazovsk-Veselovoznesenka","status":"neutral","from":"busy","at":"2027-01-02T08:09:00.643Z"},
 {"road":"Telmanovo-Novoazovsk","status":"neutral","from":"busy","at":"2027-01-02T08:09:00.643Z"},
-{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2027-01-02T08:13:27.776Z"}
+{"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2027-01-02T08:13:27.776Z"},
+{"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2027-01-02T08:28:28.329Z"}
 ]}

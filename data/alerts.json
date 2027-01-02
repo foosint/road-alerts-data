@@ -2900,7 +2900,8 @@
 {"id":"WV22S_1oa73twBtQWihG-IirkCJs6q2-","intent":"clear","at":"2027-01-02T09:47:35.779385Z","roads":["Doneck-Harcisk"]},
 {"id":"eIcPASu-k2u9LMOFn18OYEacW-o0GIHa","intent":"threat","at":"2027-01-02T10:15:11.059406Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"Lju5RsNDjQQMYGdGc5D1XoYmcYCnYLqJ","intent":"clear","at":"2027-01-02T10:15:57.272164Z","roads":["Severodoneck-Gorskoe"]},
-{"id":"kEiGUCEa7WIYqT950XIaYpudTMwjGEyJ","intent":"threat","at":"2027-01-02T10:46:55.559883Z","roads":["Severodoneck-Gorskoe"]}
+{"id":"kEiGUCEa7WIYqT950XIaYpudTMwjGEyJ","intent":"threat","at":"2027-01-02T10:46:55.559883Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"871AUO64wdt43_b8Wgr2qhtptgrhEqXm","intent":"clear","at":"2027-01-02T11:10:12.622807Z","roads":["Severodoneck-Gorskoe"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7430,5 +7431,6 @@
 {"road":"Artemovsk-ChasovYar","status":"neutral","from":"busy","at":"2027-01-02T10:22:34.191Z"},
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T10:30:57.461Z"},
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T10:46:56.071Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T11:01:55.589Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T11:01:55.589Z"},
+{"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2027-01-02T11:10:12.854Z"}
 ]}

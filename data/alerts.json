@@ -7383,5 +7383,6 @@
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2027-01-02T08:13:27.776Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2027-01-02T08:28:28.329Z"},
 {"road":"Doneck-Gorlovka","status":"busy","from":"neutral","at":"2027-01-02T08:39:57.715Z"},
-{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T08:40:03.727Z"}
+{"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T08:40:03.727Z"},
+{"road":"Doneck-Gorlovka","status":"neutral","from":"busy","at":"2027-01-02T08:42:39.901Z"}
 ]}

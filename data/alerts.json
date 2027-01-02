@@ -2874,7 +2874,8 @@
 {"id":"ukTj4koo9K7Yqe-S8ofiSaZTkrwQkHTC","intent":"threat","at":"2027-01-02T06:12:30.548942Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"O5NYrUUnULgtO7LOITYvGqfdk2-cGA-s","intent":"threat","at":"2027-01-02T06:23:21.774266Z","roads":["Novogrigorovka-Melitopl"]},
 {"id":"dCAQL3RQfGNBO1TbwOzKFrm4tlT3PzSE","intent":"threat","at":"2027-01-02T07:20:59.759882Z","roads":["Gorskoe-Zhelobok"]},
-{"id":"apY--G6ARjFY5-rGSCJGru-BxZji83CP","intent":"threat","at":"2027-01-02T07:21:04.282767Z","roads":["Gorskoe-Stahanov"]}
+{"id":"apY--G6ARjFY5-rGSCJGru-BxZji83CP","intent":"threat","at":"2027-01-02T07:21:04.282767Z","roads":["Gorskoe-Stahanov"]},
+{"id":"EHkYljOs-j1jM5xYzbCO-44DcTIiy55E","intent":"threat","at":"2027-01-02T07:24:39.299109Z","roads":["Lugansk-Alchevsk"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7356,5 +7357,6 @@
 {"road":"Melitopl-Inzovka","status":"neutral","from":"busy","at":"2027-01-02T06:27:28.036Z"},
 {"road":"Novogrigorovka-Melitopl","status":"neutral","from":"busy","at":"2027-01-02T06:38:22.421Z"},
 {"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2027-01-02T07:21:00.060Z"},
-{"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2027-01-02T07:21:04.952Z"}
+{"road":"Gorskoe-Stahanov","status":"busy","from":"neutral","at":"2027-01-02T07:21:04.952Z"},
+{"road":"Lugansk-Alchevsk","status":"busy","from":"neutral","at":"2027-01-02T07:24:40.043Z"}
 ]}

@@ -2902,7 +2902,8 @@
 {"id":"Lju5RsNDjQQMYGdGc5D1XoYmcYCnYLqJ","intent":"clear","at":"2027-01-02T10:15:57.272164Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"kEiGUCEa7WIYqT950XIaYpudTMwjGEyJ","intent":"threat","at":"2027-01-02T10:46:55.559883Z","roads":["Severodoneck-Gorskoe"]},
 {"id":"871AUO64wdt43_b8Wgr2qhtptgrhEqXm","intent":"clear","at":"2027-01-02T11:10:12.622807Z","roads":["Severodoneck-Gorskoe"]},
-{"id":"Y9TKAduPPmKfsbWmsSSV3Ojpjfl9u-Lr","intent":"threat","at":"2027-01-02T11:16:31.544822Z","roads":["Gorlovka-Debalcevo"]}
+{"id":"Y9TKAduPPmKfsbWmsSSV3Ojpjfl9u-Lr","intent":"threat","at":"2027-01-02T11:16:31.544822Z","roads":["Gorlovka-Debalcevo"]},
+{"id":"oKZcqA_T2SjqxvhwW8QHQVRS-1VCg8El","intent":"threat","at":"2027-01-02T12:05:14.190587Z","roads":["Severodoneck-Gorskoe"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7435,5 +7436,6 @@
 {"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T11:01:55.589Z"},
 {"road":"Severodoneck-Gorskoe","status":"clear","from":"neutral","at":"2027-01-02T11:10:12.854Z"},
 {"road":"Gorlovka-Debalcevo","status":"busy","from":"neutral","at":"2027-01-02T11:16:32.139Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T11:25:13.358Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"clear","at":"2027-01-02T11:25:13.358Z"},
+{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T12:05:14.649Z"}
 ]}

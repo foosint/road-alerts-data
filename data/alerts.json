@@ -2853,7 +2853,11 @@
 {"id":"NQtMZmsNpw0ucJqR6N65tE4ADNYXLxwa","intent":"clear","at":"2027-01-02T02:52:47.482371Z","roads":["Doneck-Harcisk"]},
 {"id":"X8RCijM2HtR4mKyd3EJ8LysUFpNGT5Ah","intent":"clear","at":"2027-01-02T02:52:52.813392Z","roads":["Harcisk-Shahtersk"]},
 {"id":"vxzS8r9xysCbPMQtpveXBJ5p9b01oALZ","intent":"clear","at":"2027-01-02T03:02:13.119126Z","roads":["Doneck-Gorlovka"]},
-{"id":"pDfXNP2GHglpkS3Pxgmdlvzx48wxsVs-","intent":"threat","at":"2027-01-02T03:05:24.930639Z","roads":["Novogrigorovka-Melitopl"]}
+{"id":"pDfXNP2GHglpkS3Pxgmdlvzx48wxsVs-","intent":"threat","at":"2027-01-02T03:05:24.930639Z","roads":["Novogrigorovka-Melitopl"]},
+{"id":"Xed3ryrdlSVEy78sn7mXO5nNysDc9FtR","intent":"threat","at":"2027-01-02T03:14:16.293966Z","roads":["Doneck-Telmanovo"]},
+{"id":"sP_3yMYwvOudt-EH9Do07emxV7K3_5pf","intent":"threat","at":"2027-01-02T03:14:25.414740Z","roads":["Telmanovo-Novoazovsk"]},
+{"id":"H_xl6IVs2MfhzC4ruzkFhlh_t2cbLuMN","intent":"threat","at":"2027-01-02T03:14:32.792958Z","roads":["Volnovaha-Doneck"]},
+{"id":"FzB8NsW-ztjd-t4aCK8PCgJU9uFNXjUo","intent":"threat","at":"2027-01-02T03:14:35.815622Z","roads":["Mariupl-Volnovaha"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7304,5 +7308,9 @@
 {"road":"Doneck-Gorlovka","status":"clear","from":"busy","at":"2027-01-02T03:02:14.050Z"},
 {"road":"Novogrigorovka-Melitopl","status":"busy","from":"neutral","at":"2027-01-02T03:05:25.138Z"},
 {"road":"Doneck-Harcisk","status":"neutral","from":"clear","at":"2027-01-02T03:09:00.285Z"},
-{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T03:09:00.285Z"}
+{"road":"Harcisk-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T03:09:00.285Z"},
+{"road":"Doneck-Telmanovo","status":"busy","from":"neutral","at":"2027-01-02T03:14:16.415Z"},
+{"road":"Telmanovo-Novoazovsk","status":"busy","from":"neutral","at":"2027-01-02T03:14:26.428Z"},
+{"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2027-01-02T03:14:33.570Z"},
+{"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T03:14:36.494Z"}
 ]}

@@ -7420,5 +7420,6 @@
 {"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T09:40:55.751Z"},
 {"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T09:43:00.824Z"},
 {"road":"Doneck-Harcisk","status":"clear","from":"busy","at":"2027-01-02T09:47:35.940Z"},
-{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T09:47:40.940Z"}
+{"road":"Severodoneck-Gorskoe","status":"neutral","from":"busy","at":"2027-01-02T09:47:40.940Z"},
+{"road":"Debalcevo-Alchevsk","status":"neutral","from":"busy","at":"2027-01-02T09:50:33.014Z"}
 ]}

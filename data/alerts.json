@@ -7368,5 +7368,6 @@
 {"road":"Gorlovka-Debalcevo","status":"neutral","from":"busy","at":"2027-01-02T07:33:08.350Z"},
 {"road":"Gorskoe-Stahanov","status":"neutral","from":"busy","at":"2027-01-02T07:36:04.442Z"},
 {"road":"Gorskoe-Zhelobok","status":"neutral","from":"busy","at":"2027-01-02T07:36:35.667Z"},
-{"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T07:36:55.468Z"}
+{"road":"Lugansk-Alchevsk","status":"clear","from":"busy","at":"2027-01-02T07:36:55.468Z"},
+{"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T07:43:00.777Z"}
 ]}

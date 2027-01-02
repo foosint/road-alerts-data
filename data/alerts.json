@@ -7457,5 +7457,6 @@
 {"road":"Mariupl-Volnovaha","status":"busy","from":"neutral","at":"2027-01-02T12:41:46.912Z"},
 {"road":"Volnovaha-Doneck","status":"busy","from":"neutral","at":"2027-01-02T12:41:48.907Z"},
 {"road":"Shahtersk-Torez","status":"busy","from":"neutral","at":"2027-01-02T14:56:46.650Z"},
-{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2027-01-02T15:52:27.421Z"}
+{"road":"Shahtersk-Torez","status":"clear","from":"busy","at":"2027-01-02T15:52:27.421Z"},
+{"road":"Shahtersk-Torez","status":"neutral","from":"clear","at":"2027-01-02T16:07:27.975Z"}
 ]}

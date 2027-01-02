@@ -2832,7 +2832,9 @@
 {"id":"Qhu-Tq71wRGog5chKRvn6QTj5lEN62b7","intent":"clear","at":"2027-01-02T00:24:03.425208Z","roads":["Enakievo-Shahtersk"]},
 {"id":"P1H7OSAK7SscMpBsvtdvcfn7VG31x_UI","intent":"clear","at":"2027-01-02T00:24:23.285893Z","roads":["Lugansk-Schastye"]},
 {"id":"J5P96cNe9SNAL9Kjgt0CTKIiBwPepIEt","intent":"clear","at":"2027-01-02T00:24:35.898214Z","roads":["Schastye-Novoaidar"]},
-{"id":"gvzVbuBrQ1JQQsD5SS-zH68SAltdU_LU","intent":"clear","at":"2027-01-02T00:26:16.023453Z","roads":["Lugansk-Alchevsk"]}
+{"id":"gvzVbuBrQ1JQQsD5SS-zH68SAltdU_LU","intent":"clear","at":"2027-01-02T00:26:16.023453Z","roads":["Lugansk-Alchevsk"]},
+{"id":"21VF8kcvKcO_FrzlH4onKPgkwe7ct6yL","intent":"threat","at":"2027-01-02T00:46:31.524438Z","roads":["Severodoneck-Gorskoe"]},
+{"id":"oxqPo1FZ6qXNYE0oOktyt5FyGKtnzB9l","intent":"threat","at":"2027-01-02T00:46:39.570078Z","roads":["Gorskoe-Zhelobok"]}
 ],"changes":[
 {"road":"Doneck-Panteleimonovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
 {"road":"Panteleimonovka-Gorlovka","status":"busy","from":"neutral","at":"2026-11-18T16:01:39.949Z"},
@@ -7250,5 +7252,7 @@
 {"road":"Enakievo-Shahtersk","status":"neutral","from":"clear","at":"2027-01-02T00:39:03.899Z"},
 {"road":"Lugansk-Alchevsk","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"},
 {"road":"Lugansk-Schastye","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"},
-{"road":"Schastye-Novoaidar","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"}
+{"road":"Schastye-Novoaidar","status":"neutral","from":"clear","at":"2027-01-02T00:43:00.022Z"},
+{"road":"Severodoneck-Gorskoe","status":"busy","from":"neutral","at":"2027-01-02T00:46:32.173Z"},
+{"road":"Gorskoe-Zhelobok","status":"busy","from":"neutral","at":"2027-01-02T00:46:40.177Z"}
 ]}
